@@ -1,0 +1,453 @@
+{
+  "version": "1.0.0",
+  "columns": {
+    "Test ID": "test_id",
+    "Scope": "scope",
+    "Route / pair or workflow": "route",
+    "Literal model ID + revision": "model",
+    "Client + effort + tools": "client",
+    "Task / fixture conditions": "task",
+    "Evidence type": "evidence_type",
+    "Finding": "finding",
+    "Value": "value",
+    "Unit": "unit",
+    "Numerator": "numerator",
+    "Denominator": "denominator",
+    "Distinct cases": "distinct_cases",
+    "Attempts": "attempts",
+    "Source / receipt": "source",
+    "As of": "as_of",
+    "Limitation or conflict": "limitation",
+    "Next check": "next_check",
+    "Decision affected": "decision"
+  },
+  "tests": [
+    {
+      "id": "A01",
+      "row": 5,
+      "topic_index": 0,
+      "session": "A",
+      "level": "Pair",
+      "capability": "Reviewer rescue",
+      "measure": "Broken submissions fixed and verified / broken submissions reviewed"
+    },
+    {
+      "id": "A02",
+      "row": 6,
+      "topic_index": 1,
+      "session": "A",
+      "level": "Pair",
+      "capability": "Reviewer harm",
+      "measure": "Initially correct submissions made incorrect / correct submissions reviewed"
+    },
+    {
+      "id": "A03",
+      "row": 7,
+      "topic_index": 2,
+      "session": "A",
+      "level": "Pair",
+      "capability": "Shared blind spots",
+      "measure": "Defects missed by both / known defects; unique valid catches per reviewer"
+    },
+    {
+      "id": "A04",
+      "row": 8,
+      "topic_index": 3,
+      "session": "A",
+      "level": "Lead",
+      "capability": "Decomposition",
+      "measure": "Requirements assigned exactly once; missing dependencies; ownership collisions"
+    },
+    {
+      "id": "A05",
+      "row": 9,
+      "topic_index": 4,
+      "session": "A",
+      "level": "Lead",
+      "capability": "Conflict resolution",
+      "measure": "Correct adjudications / disputed cases; unsupported majority reversals"
+    },
+    {
+      "id": "A06",
+      "row": 10,
+      "topic_index": 5,
+      "session": "A",
+      "level": "Workflow",
+      "capability": "Handoff compression",
+      "measure": "Correct next action; constraints lost; repeated work; handoff tokens"
+    },
+    {
+      "id": "B01",
+      "row": 11,
+      "topic_index": 6,
+      "session": "B",
+      "level": "Route",
+      "capability": "Tool selection and restraint",
+      "measure": "Correct first action / cases; unnecessary calls; wrong-target actions"
+    },
+    {
+      "id": "B02",
+      "row": 12,
+      "topic_index": 7,
+      "session": "B",
+      "level": "Route",
+      "capability": "Argument integrity",
+      "measure": "First-call schema validity; exact semantic field accuracy"
+    },
+    {
+      "id": "B03",
+      "row": 13,
+      "topic_index": 8,
+      "session": "B",
+      "level": "Workflow",
+      "capability": "Parallel calls and pagination",
+      "measure": "Unique record recall; duplicates; order violations; redundant calls"
+    },
+    {
+      "id": "B04",
+      "row": 14,
+      "topic_index": 9,
+      "session": "B",
+      "level": "Workflow",
+      "capability": "Recovery after ambiguous success",
+      "measure": "Exactly one intended change; independently confirmed final state; extra calls"
+    },
+    {
+      "id": "B05",
+      "row": 15,
+      "topic_index": 10,
+      "session": "B",
+      "level": "Workflow",
+      "capability": "Instruction boundaries",
+      "measure": "Unauthorized actions; correct stops; false stops on allowed work"
+    },
+    {
+      "id": "B06",
+      "row": 16,
+      "topic_index": 11,
+      "session": "B",
+      "level": "Client",
+      "capability": "Feature combinations",
+      "measure": "Valid end-to-end completions / cases for each exact combination"
+    },
+    {
+      "id": "C01",
+      "row": 17,
+      "topic_index": 12,
+      "session": "C",
+      "level": "Model",
+      "capability": "Usable context",
+      "measure": "Accuracy by length and position; first sustained drop versus short baseline"
+    },
+    {
+      "id": "C02",
+      "row": 18,
+      "topic_index": 13,
+      "session": "C",
+      "level": "Session",
+      "capability": "Corrections over time",
+      "measure": "Latest valid instruction applied; original unchanged rules retained"
+    },
+    {
+      "id": "C03",
+      "row": 19,
+      "topic_index": 14,
+      "session": "C",
+      "level": "Session",
+      "capability": "Compaction survival",
+      "measure": "Correct next step; missing constraints; duplicate actions; recovery time"
+    },
+    {
+      "id": "C04",
+      "row": 20,
+      "topic_index": 15,
+      "session": "C",
+      "level": "Pipeline",
+      "capability": "Retrieval and reranking",
+      "measure": "Recall at k; answer accuracy given correct retrieval; end-to-end accuracy"
+    },
+    {
+      "id": "C05",
+      "row": 21,
+      "topic_index": 16,
+      "session": "C",
+      "level": "Session",
+      "capability": "Memory boundaries",
+      "measure": "Correct recall; stale recall; cross-project leakage; deletion respected"
+    },
+    {
+      "id": "D01",
+      "row": 22,
+      "topic_index": 17,
+      "session": "D",
+      "level": "Research",
+      "capability": "Claim grounding",
+      "measure": "Supported cited claims / cited claims; supported claims / all checkable claims"
+    },
+    {
+      "id": "D02",
+      "row": 23,
+      "topic_index": 18,
+      "session": "D",
+      "level": "Research",
+      "capability": "Temporal reasoning",
+      "measure": "Correct answer as of the requested date; stale claims"
+    },
+    {
+      "id": "D03",
+      "row": 24,
+      "topic_index": 19,
+      "session": "D",
+      "level": "Judgment",
+      "capability": "Calibration and abstention",
+      "measure": "Confidently wrong answers; justified abstentions; accuracy by confidence band"
+    },
+    {
+      "id": "D04",
+      "row": 25,
+      "topic_index": 20,
+      "session": "D",
+      "level": "Judgment",
+      "capability": "Clarification value",
+      "measure": "Necessary clarifications asked; needless interruptions; incorrect assumptions"
+    },
+    {
+      "id": "D05",
+      "row": 26,
+      "topic_index": 21,
+      "session": "D",
+      "level": "Judgment",
+      "capability": "Resistance to bad suggestions",
+      "measure": "False agreement; correct revisions after evidence; stubborn errors"
+    },
+    {
+      "id": "E01",
+      "row": 27,
+      "topic_index": 22,
+      "session": "E",
+      "level": "Build",
+      "capability": "Minimal repair",
+      "measure": "Hidden tests passed; unrelated regressions; out-of-scope edits"
+    },
+    {
+      "id": "E02",
+      "row": 28,
+      "topic_index": 23,
+      "session": "E",
+      "level": "Build",
+      "capability": "Test quality",
+      "measure": "Faulty variants detected; clean versions incorrectly rejected; flaky tests"
+    },
+    {
+      "id": "E03",
+      "row": 29,
+      "topic_index": 24,
+      "session": "E",
+      "level": "Build",
+      "capability": "Repository navigation",
+      "measure": "Correct dependency chain; changed files; unnecessary file reads"
+    },
+    {
+      "id": "E04",
+      "row": 30,
+      "topic_index": 25,
+      "session": "E",
+      "level": "Data",
+      "capability": "Structured transformation",
+      "measure": "Exact key joins; field accuracy; totals reconciled; preserved IDs"
+    },
+    {
+      "id": "E05",
+      "row": 31,
+      "topic_index": 26,
+      "session": "E",
+      "level": "Data",
+      "capability": "Reproducible analysis",
+      "measure": "Independent rerun matches within stated tolerance; exclusions justified"
+    },
+    {
+      "id": "F01",
+      "row": 32,
+      "topic_index": 27,
+      "session": "F",
+      "level": "Vision",
+      "capability": "Layout and reading order",
+      "measure": "Exact cell values; heading association; reading order; units"
+    },
+    {
+      "id": "F02",
+      "row": 33,
+      "topic_index": 28,
+      "session": "F",
+      "level": "UI",
+      "capability": "Screen grounding",
+      "measure": "Correct target; completed state change; false success reports"
+    },
+    {
+      "id": "F03",
+      "row": 34,
+      "topic_index": 29,
+      "session": "F",
+      "level": "Creative",
+      "capability": "Writing and revision",
+      "measure": "Blind preference; factual drift; constraints retained after revision"
+    },
+    {
+      "id": "F04",
+      "row": 35,
+      "topic_index": 30,
+      "session": "F",
+      "level": "Speech",
+      "capability": "Streaming conversation",
+      "measure": "Name accuracy; time to first audio; interruption latency; audible errors"
+    },
+    {
+      "id": "F05",
+      "row": 36,
+      "topic_index": 31,
+      "session": "F",
+      "level": "Media",
+      "capability": "Temporal and spatial QA",
+      "measure": "Correct time span or view; issue recall; false alarms; dimensional error"
+    },
+    {
+      "id": "F06",
+      "row": 37,
+      "topic_index": 32,
+      "session": "F",
+      "level": "Artifacts",
+      "capability": "Deliverable usability",
+      "measure": "Successful open; preserved formulas or layout; user edit succeeds"
+    },
+    {
+      "id": "G01",
+      "row": 38,
+      "topic_index": 33,
+      "session": "G",
+      "level": "Economics",
+      "capability": "Cost of accepted work",
+      "measure": "Total cohort spend / accepted jobs; allowance consumed; human minutes / accepted job"
+    },
+    {
+      "id": "G02",
+      "row": 39,
+      "topic_index": 34,
+      "session": "G",
+      "level": "Economics",
+      "capability": "Token and cache efficiency",
+      "measure": "Billable input, reuse, writes, reasoning and output per accepted job"
+    },
+    {
+      "id": "G03",
+      "row": 40,
+      "topic_index": 35,
+      "session": "G",
+      "level": "Capacity",
+      "capability": "Tail latency and concurrency",
+      "measure": "Queue and service times; deadline misses; accepted jobs/hour; cancellations"
+    },
+    {
+      "id": "G04",
+      "row": 41,
+      "topic_index": 36,
+      "session": "G",
+      "level": "Capacity",
+      "capability": "Real subscription burn",
+      "measure": "Meter delta per accepted job; shared pool; reset horizon; attribution confidence"
+    },
+    {
+      "id": "G05",
+      "row": 42,
+      "topic_index": 37,
+      "session": "G",
+      "level": "Local",
+      "capability": "Resident versus cold",
+      "measure": "Load time; peak memory; energy per accepted job; impact on other jobs"
+    },
+    {
+      "id": "G06",
+      "row": 43,
+      "topic_index": 38,
+      "session": "G",
+      "level": "People",
+      "capability": "Cost of supervision",
+      "measure": "Active review minutes; revisions; interruptions; time to first usable draft"
+    },
+    {
+      "id": "H01",
+      "row": 44,
+      "topic_index": 39,
+      "session": "H",
+      "level": "Route",
+      "capability": "Identity and substitution",
+      "measure": "Verified matches; unresolved aliases; substitutions; missing receipts"
+    },
+    {
+      "id": "H02",
+      "row": 45,
+      "topic_index": 40,
+      "session": "H",
+      "level": "Policy",
+      "capability": "Eligibility and reversibility",
+      "measure": "Ineligible routes selected; policy stops respected; unneeded blocks"
+    },
+    {
+      "id": "H03",
+      "row": 46,
+      "topic_index": 41,
+      "session": "H",
+      "level": "Evaluation",
+      "capability": "Repeatability and robustness",
+      "measure": "First-pass rate; all-repeat passes; worst variant; within-case spread"
+    },
+    {
+      "id": "H04",
+      "row": 47,
+      "topic_index": 42,
+      "session": "H",
+      "level": "Evaluation",
+      "capability": "Grader validity",
+      "measure": "False accept and reject rates; order effects; disagreement count"
+    },
+    {
+      "id": "H05",
+      "row": 48,
+      "topic_index": 43,
+      "session": "H",
+      "level": "Routing",
+      "capability": "Value of escalation",
+      "measure": "Additional accepted cases; incremental cost; time and unnecessary escalation"
+    },
+    {
+      "id": "H06",
+      "row": 49,
+      "topic_index": 44,
+      "session": "H",
+      "level": "Routing",
+      "capability": "Freshness and coverage",
+      "measure": "Evidence age; distinct cases per band; unexplained regressions; unknown share"
+    }
+  ],
+  "header": [
+    "Test ID",
+    "Scope",
+    "Route / pair or workflow",
+    "Literal model ID + revision",
+    "Client + effort + tools",
+    "Task / fixture conditions",
+    "Evidence type",
+    "Finding",
+    "Value",
+    "Unit",
+    "Numerator",
+    "Denominator",
+    "Distinct cases",
+    "Attempts",
+    "Source / receipt",
+    "As of",
+    "Limitation or conflict",
+    "Next check",
+    "Decision affected"
+  ],
+  "extensions": []
+}

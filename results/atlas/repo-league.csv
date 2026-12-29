@@ -1,0 +1,7 @@
+candidate,phase,accepted,n,wall_s,functional,verified_builds,rescued,lost,broken_by_review,tools,out,prompt,accepted_per_hour,gpu_wh
+Qwen4 SC117 Q3_K_XL · llama d3,primary,10,12,256.43,4,4,0,0,0,160,40915,184350,140.39,23.56741
+Glimmer 1.5 Atomic IQ4_XS · llama d6,primary,10,12,350.09,4,4,0,0,0,143,40993,180920,102.83,39.85716
+Qwen4 SC117 Q3_K_XL · basalt d8,primary,11,12,206.133,6,6,0,0,0,182,43967,205304,192.11,24.7718
+Qwen4 SC117 Q3_K_XL · llama d3,review,17,18,465.8,18,0,4,1,0,342,86138,290342,131.39,45.84627
+Glimmer 1.5 Atomic IQ4_XS · llama d6,review,4,18,1152.527,17,0,3,13,0,291,119597,266215,12.49,129.32484
+Qwen4 SC117 Q3_K_XL · basalt d8,review,18,18,469.847,18,0,4,0,0,353,96007,273751,137.92,55.06266

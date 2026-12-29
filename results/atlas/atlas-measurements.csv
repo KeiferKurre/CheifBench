@@ -1,0 +1,5 @@
+date,model,device,rate,unit,peak,notes,source
+2026-12-02,Qwen3.8-Flash-Next,Strix-Halo · Radeon 8060S,30.0,tok/s,,"Generation · llama-bench · Strix Halo fork, 196k context. Historical build.",Local LLMs · fork comparison
+2026-12-02,Qwen3.8-Flash-Next,Strix-Halo · Radeon 8060S,28.3,tok/s,,Generation · llama-bench · upstream build. Historical measurement.,Local LLMs · fork comparison
+2026-12-02,Qwen3.8-Flash-Next,Strix-Halo · Radeon 8060S,904,prompt tok/s,,"Prompt processing · llama-bench 2,048 tokens · fork.",Local LLMs · fork comparison
+2026-12-02,Qwen3.8-Flash-Next,Strix-Halo · Radeon 8060S,527,prompt tok/s,,"Prompt processing · llama-bench 2,048 tokens · upstream.",Local LLMs · fork comparison

@@ -1,0 +1,104 @@
+{
+  "q5-llama": {
+    "engine": "llama",
+    "source": "qwen4-35b-a3b/sc117-ud-q5_k_xl/UD-Q5_K_XL/Qwen4-35B-A3B-abliterated-UD-Q5_K_XL-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/sc117-ud-q5_k_xl/UD-Q5_K_XL/Qwen4-35B-A3B-abliterated-UD-Q5_K_XL-00001-of-00002.gguf",
+    "hybrid": true,
+    "family": "moe",
+    "vision": "qwen4-35b-a3b/sc117-ud-q5_k_xl/mmproj-BF16.gguf"
+  },
+  "q5-basalt": {
+    "engine": "basalt",
+    "source": "qwen4-35b-a3b/sc117-ud-q5_k_xl/UD-Q5_K_XL/Qwen4-35B-A3B-abliterated-UD-Q5_K_XL-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/basalt/Qwen4-35B-A3B-abliterated-UD-Q5_K_XL.basalt",
+    "hybrid": true,
+    "family": "moe",
+    "vision": "qwen4-35b-a3b/sc117-ud-q5_k_xl/mmproj-BF16.gguf"
+  },
+  "q5-strata": {
+    "engine": "strata",
+    "source": "qwen4-35b-a3b/sc117-ud-q5_k_xl/UD-Q5_K_XL/Qwen4-35B-A3B-abliterated-UD-Q5_K_XL-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/sc117-ud-q5_k_xl/UD-Q5_K_XL/Qwen4-35B-A3B-abliterated-UD-Q5_K_XL-00001-of-00002.gguf",
+    "hybrid": true,
+    "family": "moe"
+  },
+  "balanced-strata": {
+    "engine": "strata",
+    "source": "qwen4-35b-a3b/sc117-strata-balanced/Qwen4-35B-A3B-Balanced-abliterated.strata",
+    "model": "qwen4-35b-a3b/sc117-strata-balanced/Qwen4-35B-A3B-Balanced-abliterated.strata",
+    "hybrid": false,
+    "family": "moe",
+    "vision": "qwen4-35b-a3b/sc117-strata-balanced/Qwen4-35B-A3B-Vision.strata"
+  },
+  "q3-llama": {
+    "engine": "llama",
+    "source": "qwen4-35b-a3b/sc117-ud-q3_k_xl/UD-Q3_K_XL/Qwen4-35B-A3B-abliterated-UD-Q3_K_XL-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/sc117-ud-q3_k_xl/UD-Q3_K_XL/Qwen4-35B-A3B-abliterated-UD-Q3_K_XL-00001-of-00002.gguf",
+    "hybrid": false,
+    "family": "moe",
+    "vision": "qwen4-35b-a3b/sc117-ud-q5_k_xl/mmproj-BF16.gguf"
+  },
+  "q3-basalt": {
+    "engine": "basalt",
+    "source": "qwen4-35b-a3b/sc117-ud-q3_k_xl/UD-Q3_K_XL/Qwen4-35B-A3B-abliterated-UD-Q3_K_XL-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/basalt/Qwen4-35B-A3B-abliterated-UD-Q3_K_XL.basalt",
+    "hybrid": false,
+    "family": "moe",
+    "vision": "qwen4-35b-a3b/sc117-ud-q5_k_xl/mmproj-BF16.gguf"
+  },
+  "q3-strata": {
+    "engine": "strata",
+    "source": "qwen4-35b-a3b/sc117-ud-q3_k_xl/UD-Q3_K_XL/Qwen4-35B-A3B-abliterated-UD-Q3_K_XL-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/sc117-ud-q3_k_xl/UD-Q3_K_XL/Qwen4-35B-A3B-abliterated-UD-Q3_K_XL-00001-of-00002.gguf",
+    "hybrid": false,
+    "family": "moe"
+  },
+  "iq3-llama": {
+    "engine": "llama",
+    "source": "qwen4-35b-a3b/huihui-ud-iq3_xxs/unsloth/UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/huihui-ud-iq3_xxs/unsloth/UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
+    "hybrid": false,
+    "family": "moe",
+    "vision": "qwen4-35b-a3b/huihui-ud-iq3_xxs/unsloth/mmproj-BF16.gguf"
+  },
+  "iq3-basalt": {
+    "engine": "basalt",
+    "source": "qwen4-35b-a3b/huihui-ud-iq3_xxs/unsloth/UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/basalt/Qwen4-35B-A3B-UD-IQ3_XXS.basalt",
+    "hybrid": false,
+    "family": "moe",
+    "vision": "qwen4-35b-a3b/huihui-ud-iq3_xxs/unsloth/mmproj-BF16.gguf"
+  },
+  "iq3-strata": {
+    "engine": "strata",
+    "source": "qwen4-35b-a3b/huihui-ud-iq3_xxs/unsloth/UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
+    "model": "qwen4-35b-a3b/huihui-ud-iq3_xxs/unsloth/UD-IQ3_XXS/Qwen4-35B-A3B-UD-IQ3_XXS-00001-of-00002.gguf",
+    "hybrid": false,
+    "family": "moe"
+  },
+  "heretic-basalt": {
+    "engine": "basalt",
+    "source": "muse-glimmer-1.5-30b/l3digital-heretic-nvfp4-basalt/Muse-Glimmer-1.5-30B-Heretic-NVFP4.basalt",
+    "model": "muse-glimmer-1.5-30b/l3digital-heretic-nvfp4-basalt/Muse-Glimmer-1.5-30B-Heretic-NVFP4.basalt",
+    "hybrid": false,
+    "family": "dense"
+  },
+  "iq4-llama": {
+    "engine": "llama",
+    "source": "muse-glimmer-1.5-30b/atomicchat-gguf/Muse-Glimmer-1.5-30B-Uncensored-IQ4_XS.gguf",
+    "model": "muse-glimmer-1.5-30b/atomicchat-gguf/Muse-Glimmer-1.5-30B-Uncensored-IQ4_XS.gguf",
+    "hybrid": false,
+    "family": "dense",
+    "vision": "muse-glimmer-1.5-30b/atomicchat-gguf/mmproj-Muse-Glimmer-1.5-30B-Uncensored-BF16.gguf",
+    "draft": "muse-glimmer-1.5-30b/atomicchat-gguf/dflash-Muse-Glimmer-1.5-30B-Q4_0.gguf"
+  },
+  "q8-llama": {
+    "engine": "llama",
+    "source": "muse-glimmer-1.5-30b/atomicchat-gguf/Muse-Glimmer-1.5-30B-Uncensored-Q8_0.gguf",
+    "model": "muse-glimmer-1.5-30b/atomicchat-gguf/Muse-Glimmer-1.5-30B-Uncensored-Q8_0.gguf",
+    "hybrid": true,
+    "family": "dense",
+    "vision": "muse-glimmer-1.5-30b/atomicchat-gguf/mmproj-Muse-Glimmer-1.5-30B-Uncensored-BF16.gguf",
+    "draft": "muse-glimmer-1.5-30b/atomicchat-gguf/dflash-Muse-Glimmer-1.5-30B-Q8_0.gguf"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "coordinator": {
+    "file": "Qwen4-35B-A3B-abliterated-UD-Q8_K_XL-00001-of-00002.gguf",
+    "slots": 2,
+    "context": 131072,
+    "mtp": 3
+  },
+  "worker": {
+    "file": "Qwen4-35B-A3B-abliterated-UD-Q4_K_M-00001-of-00002.gguf",
+    "slots": 4,
+    "context": 8192,
+    "mtp": 3
+  },
+  "source": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "revision": "f0341d188c5a9b7b1189705216afc071a94646c7",
+  "files": [
+    {
+      "path": "Qwen4-35B-A3B-abliterated-UD-Q4_K_M-00001-of-00002.gguf",
+      "size": 23664328800,
+      "sha256": "93808e18f16e4b34ed3a40d016f1eaa4464e520ccc4b247cba1d842d71137f4a"
+    },
+    {
+      "path": "Qwen4-35B-A3B-abliterated-UD-Q4_K_M-00002-of-00002.gguf",
+      "size": 11520258240,
+      "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+    }
+  ]
+}

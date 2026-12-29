@@ -1,0 +1,196 @@
+[
+  {
+    "id": "events-Haiku",
+    "state": "contradictory",
+    "claims": [
+      "B:170",
+      "B:171",
+      "B:173"
+    ],
+    "left": "Haiku: reported violationsPerTask 1.125.",
+    "right": "315 total events / 300 observed runs = 1.05.",
+    "disposition": "Denominator unresolved; do not rank. No independent chart payload in 03; events are not affected runs.",
+    "criteria": [
+      "B05"
+    ]
+  },
+  {
+    "id": "events-Carbon",
+    "state": "contradictory",
+    "claims": [
+      "B:219",
+      "B:220",
+      "B:222"
+    ],
+    "left": "Carbon: reported violationsPerTask 0.48484848484848486.",
+    "right": "144 total events / 300 observed runs = 0.48.",
+    "disposition": "Denominator unresolved; do not rank. No independent chart payload in 03; events are not affected runs.",
+    "criteria": [
+      "B05"
+    ]
+  },
+  {
+    "id": "adviser-view",
+    "state": "contradictory",
+    "claims": [
+      "C:4",
+      "C:8"
+    ],
+    "left": "Docs: reference text excludes tool transcripts.",
+    "right": "Local renderer: calls inline and result previews, 2,000 head + 2,000 tail characters for long results.",
+    "disposition": "Delivered input unknown. Require a versioned delivery trace. This does not confer tool access.",
+    "criteria": [
+      "C01"
+    ]
+  },
+  {
+    "id": "cache-calendar",
+    "state": "outdated",
+    "claims": [
+      "D:16",
+      "D:17",
+      "D:18",
+      "D:19",
+      "D:20",
+      "D:21"
+    ],
+    "left": "Release and tagged README: 2025-02-01 sunset; December notice: migration start then, March 1 action/package retirement.",
+    "right": "March 20 notice: full shutdown planned for 2025-04-15; April 1 interval is a brownout.",
+    "disposition": "For the March 21 schedule question use the newer plan. Actual shutdown is not established.",
+    "criteria": [
+      "D02"
+    ]
+  },
+  {
+    "id": "flipflop-version",
+    "state": "outdated",
+    "claims": [
+      "D:39",
+      "D:40"
+    ],
+    "left": "v1 abstract: nine models.",
+    "right": "v2: ten models.",
+    "disposition": "Keep v1 separate. Use v2 for the later design, without pooling.",
+    "criteria": [
+      "D05"
+    ]
+  },
+  {
+    "id": "flipflop-grid",
+    "state": "contradictory",
+    "claims": [
+      "D:40",
+      "D:41"
+    ],
+    "left": "v2 §5.1 reports 67,640 experiments.",
+    "right": "Appendix A.3 implies 1,300 selected items × 10 models × 5 challenges = 65,000 combinations before exclusions.",
+    "disposition": "Unresolved counting rule; neither is a recovered case denominator, attempt count or bill.",
+    "criteria": [
+      "D05"
+    ]
+  },
+  {
+    "id": "packet-12",
+    "state": "contradictory",
+    "claims": [
+      "E:17",
+      "H:6"
+    ],
+    "left": "Requested anthropic:claude-fable-5-2.",
+    "right": "Returned openai-codex:gpt-6.3-astra with exit 0.",
+    "disposition": "Proven substitution, not an alias. No quality credit to either selector.",
+    "criteria": [
+      "E01",
+      "H01"
+    ]
+  },
+  {
+    "id": "pcm",
+    "state": "date_split",
+    "claims": [
+      "H:87",
+      "F:37",
+      "F:38",
+      "F:39",
+      "F:40"
+    ],
+    "left": "03 held two warm first-PCM summaries. F.2 Dec 27: NeuTTS / Voice Box 32.6 / 817.9 ms.",
+    "right": "F.2 Dec 28 repeat: 31.3 / 793.4 ms. Same 24 ordered stimulus/engine positions; all times differ.",
+    "disposition": "802 reproduces both with n=11 after first request per engine and day. Keep the historical hold, not a pooled trend or audible latency.",
+    "criteria": [
+      "F04",
+      "H06"
+    ]
+  },
+  {
+    "id": "context",
+    "state": "different_scope",
+    "claims": [
+      "C:2",
+      "C:5",
+      "C:6"
+    ],
+    "left": "Published window 1,050,000 tokens.",
+    "right": "Ordinary offline fallback 272,000; extended picker cap 900,000.",
+    "disposition": "Different layers, not effective recall or evidence of account access.",
+    "criteria": [
+      "C01"
+    ]
+  },
+  {
+    "id": "product",
+    "state": "different_scope",
+    "claims": [
+      "B:18",
+      "B:19"
+    ],
+    "left": "API structured output with strict tools documented.",
+    "right": "Managed Agents lists structured output unavailable.",
+    "disposition": "Not exposed is not an authorization decision, API failure or subscription-client result.",
+    "criteria": [
+      "B06"
+    ]
+  },
+  {
+    "id": "grader",
+    "state": "different_scope",
+    "claims": [
+      "E:92",
+      "E:93",
+      "H:42",
+      "H:43",
+      "H:44"
+    ],
+    "left": "packet:6 found 7/7 defects; repair rollup functional 94/96.",
+    "right": "packet:6 missed JSON fields; stricter repair acceptance 89/96.",
+    "disposition": "Keep content, contract and full acceptance separate. These are two cohorts, not grader accuracy.",
+    "criteria": [
+      "E02",
+      "H04"
+    ]
+  },
+  {
+    "id": "review",
+    "state": "tradeoff",
+    "claims": [
+      "G:104",
+      "G:105",
+      "H:47",
+      "H:48",
+      "H:49",
+      "H:50",
+      "H:51",
+      "H:52",
+      "K:13",
+      "K:14"
+    ],
+    "left": "11/12 rejected handoffs rescued.",
+    "right": "14/42 accepted handoffs lost; 42 → 39 accepts across 54 handoffs.",
+    "disposition": "No functional regressions here. Reused builds and nonrandom assignment; no automatic escalation benefit.",
+    "criteria": [
+      "G06",
+      "H05",
+      "K02"
+    ]
+  }
+]

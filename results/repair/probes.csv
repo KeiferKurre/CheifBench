@@ -1,0 +1,63 @@
+model,engine,draft,probe,outcome,input_tokens,output_tokens,seconds,cell
+Qwen4 Huihui IQ3_XXS,llama,off,1024,pass,1078,140,1.71,iq3-llama-0-serial
+Qwen4 Huihui IQ3_XXS,llama,off,16384,pass,16438,90,4.76,iq3-llama-0-serial
+Qwen4 Huihui IQ3_XXS,llama,off,58368,pass,58422,47,15.07,iq3-llama-0-serial
+Qwen4 SC117 Q3_K_XL,llama,off,1024,pass,1078,104,1.37,q3-llama-0-serial
+Qwen4 SC117 Q3_K_XL,llama,off,16384,pass,16438,52,4.38,q3-llama-0-serial
+Qwen4 SC117 Q3_K_XL,llama,off,58368,pass,58422,39,14.93,q3-llama-0-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,off,1024,pass,1202,1234,26.26,iq4-llama-0-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,off,16384,output cap,16562,4096,101.05,iq4-llama-0-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,off,58368,output cap,58546,4096,143.64,iq4-llama-0-serial
+Qwen4 Huihui IQ3_XXS,basalt,off,1024,pass,1078,100,0.96,iq3-basalt-0-serial
+Qwen4 Huihui IQ3_XXS,basalt,off,16384,pass,16438,44,2.37,iq3-basalt-0-serial
+Qwen4 Huihui IQ3_XXS,basalt,off,58368,pass,58422,47,7.51,iq3-basalt-0-serial
+Qwen4 SC117 Q3_K_XL,basalt,off,1024,pass,1078,118,1.09,q3-basalt-0-serial
+Qwen4 SC117 Q3_K_XL,basalt,off,16384,pass,16438,43,2.24,q3-basalt-0-serial
+Qwen4 SC117 Q3_K_XL,basalt,off,58368,pass,58422,32,6.82,q3-basalt-0-serial
+Glimmer 1.5 Heretic NVFP4,basalt,off,1024,pass,1202,1257,107.01,heretic-basalt-0-serial
+Glimmer 1.5 Heretic NVFP4,basalt,off,16384,stream interrupted,,,,heretic-basalt-0-serial
+Glimmer 1.5 Heretic NVFP4,basalt,off,58368,stream interrupted,,,,heretic-basalt-0-serial
+Qwen4 SC117 Q5_K_XL,basalt,off,1024,unresolved,1078,85,0.98,q5-basalt-0-serial
+Qwen4 SC117 Q5_K_XL,basalt,off,16384,pass,16438,47,2.5,q5-basalt-0-serial
+Qwen4 SC117 Q5_K_XL,basalt,off,58368,pass,58422,47,7.88,q5-basalt-0-serial
+Qwen4 SC117 Q5_K_XL,llama,off,1024,pass,1078,60,2.3,q5-llama-0-serial
+Qwen4 SC117 Q5_K_XL,llama,off,16384,pass,16438,44,12.44,q5-llama-0-serial
+Qwen4 SC117 Q5_K_XL,llama,off,58368,pass,58422,47,44.62,q5-llama-0-serial
+Glimmer 1.5 Atomic Q8_0,llama,off,1024,stream interrupted,,,,q8-llama-0-serial
+Glimmer 1.5 Atomic Q8_0,llama,off,16384,stream interrupted,,,,q8-llama-0-serial
+Glimmer 1.5 Atomic Q8_0,llama,off,58368,stream interrupted,,,,q8-llama-0-serial
+Qwen4 Huihui IQ3_XXS,llama,MTP,1024,pass,1078,184,1.7,iq3-llama-1-serial
+Qwen4 Huihui IQ3_XXS,llama,MTP,16384,pass,16438,90,5.07,iq3-llama-1-serial
+Qwen4 Huihui IQ3_XXS,llama,MTP,58368,pass,58422,47,17.29,iq3-llama-1-serial
+Qwen4 SC117 Q3_K_XL,llama,MTP,1024,pass,1078,104,1.09,q3-llama-1-serial
+Qwen4 SC117 Q3_K_XL,llama,MTP,16384,pass,16438,52,4.58,q3-llama-1-serial
+Qwen4 SC117 Q3_K_XL,llama,MTP,58368,pass,58422,39,16.18,q3-llama-1-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,DFlash,1024,pass,1202,1207,10.39,iq4-llama-1-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,DFlash,16384,output cap,16562,4096,58.39,iq4-llama-1-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,DFlash,58368,output cap,58546,4096,89.34,iq4-llama-1-serial
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,1024,pass,1078,100,0.75,iq3-basalt-1-serial
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,16384,pass,16438,44,2.37,iq3-basalt-1-serial
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,58368,pass,58422,47,7.57,iq3-basalt-1-serial
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,1024,pass,1078,118,0.77,q3-basalt-1-serial
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,16384,pass,16438,43,2.21,q3-basalt-1-serial
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,58368,pass,58422,32,6.89,q3-basalt-1-serial
+Glimmer 1.5 Heretic NVFP4,basalt,pack 16,1024,pass,1202,1257,12.63,heretic-basalt-1-serial
+Glimmer 1.5 Heretic NVFP4,basalt,pack 16,16384,output cap,16562,4096,43.99,heretic-basalt-1-serial
+Glimmer 1.5 Heretic NVFP4,basalt,pack 16,58368,output cap,58546,4096,89.67,heretic-basalt-1-serial
+Qwen4 SC117 Q5_K_XL,basalt,pack 16,1024,pass,1078,37,0.56,q5-basalt-1-serial
+Qwen4 SC117 Q5_K_XL,basalt,pack 16,16384,unresolved,16438,49,2.53,q5-basalt-1-serial
+Qwen4 SC117 Q5_K_XL,basalt,pack 16,58368,pass,58422,47,7.89,q5-basalt-1-serial
+Qwen4 SC117 Q5_K_XL,llama,MTP,1024,unresolved,1078,115,5.62,q5-llama-1-serial
+Qwen4 SC117 Q5_K_XL,llama,MTP,16384,pass,16438,65,15.89,q5-llama-1-serial
+Qwen4 SC117 Q5_K_XL,llama,MTP,58368,pass,58422,77,53.62,q5-llama-1-serial
+Glimmer 1.5 Atomic Q8_0,llama,DFlash,1024,pass,1202,1112,90.01,q8-llama-1-serial
+Glimmer 1.5 Atomic Q8_0,llama,DFlash,16384,stream interrupted,,,,q8-llama-1-serial
+Glimmer 1.5 Atomic Q8_0,llama,DFlash,58368,stream interrupted,,,,q8-llama-1-serial
+Qwen4 Huihui IQ3_XXS,llama,off,vision,pass,126,99,1.09,iq3-llama-0-vision
+Qwen4 SC117 Q3_K_XL,llama,off,vision,pass,126,98,1.06,q3-llama-0-vision
+Glimmer 1.5 Atomic IQ4_XS,llama,off,vision,pass,286,107,2.47,iq4-llama-0-vision
+Qwen4 Huihui IQ3_XXS,basalt,off,vision,pass,126,76,1.66,iq3-basalt-0-vision
+Qwen4 SC117 Q3_K_XL,basalt,off,vision,pass,126,97,1.8,q3-basalt-0-vision
+Qwen4 SC117 Q5_K_XL,basalt,off,vision,pass,126,90,1.91,q5-basalt-0-vision
+Qwen4 SC117 Q5_K_XL,llama,off,vision,pass,126,89,4.38,q5-llama-0-vision
+Glimmer 1.5 Atomic Q8_0,llama,off,vision,pass,286,133,48.5,q8-llama-0-vision

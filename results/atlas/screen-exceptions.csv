@@ -1,0 +1,7 @@
+Setup,Build,Review,Audit,Handoff,Partial,Cap hits,Bad replies,Minutes,GPU Wh,Record status
+Loyal Puli 1.5 Q4_K_M,2/10,4/4,0/2,,6/16,4,0,24.7,167,Skipped: over the 25-minute budget in judge
+"Dory2.0 4B BF16, four loops",,,,,,,,,,Skipped: over the 25-minute budget in first
+"Cascade-3 30B-A3B Q3_K_M, thinking off",,,,,,,,,,Skipped: failed the tool-call check
+Sabi Noema 1.5 Q4_K_M,,,,,,,,,,Skipped: over the 25-minute budget in first
+"Dory2.0 4B BF16, two loops",0/10,0/4,0/2,,0/16,16,0,17.9,109,Not run: runs after the deeper rounds
+Fable distill · startup attempt,,,,,,,,,,Startup exit; scored variants separate

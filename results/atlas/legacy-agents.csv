@@ -1,0 +1,13 @@
+Setup,Area,Passed,Attempts,Distinct IDs,Seconds,Timeouts
+IQ4_XS,agent,24,24,8,673,0
+IQ4_XS,creative,12,12,6,131,0
+IQ4_XS,delegate,8,8,4,839,0
+IQ4_XS,hard,27,27,9,1179,0
+IQ4_XS,tool,36,36,12,994,0
+IQ4_XS,vault,20,21,7,1114,0
+Q4_K_XL,agent,24,24,8,976,0
+Q4_K_XL,creative,12,12,6,156,0
+Q4_K_XL,delegate,8,8,4,1095,0
+Q4_K_XL,hard,27,27,9,1941,0
+Q4_K_XL,tool,36,36,12,1094,0
+Q4_K_XL,vault,21,21,7,1310,0

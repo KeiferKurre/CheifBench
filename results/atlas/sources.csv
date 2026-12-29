@@ -1,0 +1,37 @@
+Code,Test period,Coverage
+D,2026-12-23 to 26,"RTX-3090 · verified full runs and nested screens, 10:37 CST"
+X,2026-12-24 to 26,Candidate queue and partial results; separate from completed scores
+V,2026-12-22 to 23,"Repair, exact extraction and vision · DDR4-3000"
+V2,2026-12-22 to 23,"Engine labels and probes, resource use and NLP overlay"
+J,2026-12-23,Round 2 with matched MTP addendum
+H,2026-12-23,Hard tier · functional versus accepted
+C,2026-12-23,Repository competition and review transfers
+R,2026-12-22 to 26,"Campaign controls, Inkling baseline, stops and limitations"
+A,2026-12-26,"A37 · original verified matched subset, not an additional 16 trials"
+A2,2026-12-26,Continuation summary · provisional unless closed and verified
+L,2026-11-19 to 12-21,"Local hardware, retired models, scaling and agent trials"
+L2,2026-12-03,Earlier agent test records; exclude smoke and development attempts
+I,2026-12-16,One-turn trial and independent reviews
+U,2026-12-16 to 21,"Controlled comparison, restrictions, reviewed outcomes"
+U2,2026-12-16,Controlled run including excluded substitution and timeout
+Y,2026-12-21,Claude 5.6 rerun
+F,2026-12-22,Fable-only verified retest after reset
+G,2026-12-16 to 17,"Gemini standalone, Orchestrator and native edit"
+Gk,2026-12-20,Reviewed Grok 4.7 card batch; version in adjacent batch.py
+Gr,2026-12-10,Grok 4.6 execution path
+T,2026-12-17 to 18,"OpenRouter card totals, USD excluding reviewer"
+T2,2026-12-17 to 18,Card outcomes and rework · no prose exported
+M,2026-12-17 to 18,"Carbon grading, costs and incidents · cheap worker section only"
+B,2026-12-24,"Small free battery · latest corrected scores, null where quota blocked"
+P,2026-12-24 to 25,"Real game work · RP-39a/b and RP-41, worker notes"
+Z,2026-12-24,Vault log · Cronlite and Kiro trials
+K,2026-12-24,Kiro smoke · metadata only
+Ops,Rolling,Operational attempts · aggregate by version and class only
+N,2026-12-26,Synthetic and public NLP evaluation · corrections incorporated
+E,2026-12-23,Rerankers · same 220 SciFact queries and separate replays
+O,2026-12-15 to 26,Shared language and vision tools · offline and pilot results
+S,2026-12-16,"Speech recognition · GPU, clean files, selective routing"
+S2,2026-12-16,"Speech results by model and condition; Base, Small, Medium in roles.json under night-voice-2upZGD"
+W2,2026-12-07,"TTS CLI timing logs · cli06 and cli17, two runs each"
+Rg,2026-12-14 to 15,Classifier parity and CPU pipeline checks
+At,2026-12-02,Built-in Atlas measurements; excludes browser-only scratchpad

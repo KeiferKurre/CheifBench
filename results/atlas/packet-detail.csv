@@ -1,0 +1,71 @@
+Model,Date,Packet,Passed,Possible,Seconds,Result,Source
+claude-sonnet-5-5,Dec 16,build,6,6,21.93,Scored,U2
+claude-sonnet-5-5,Dec 16,evidence,6,6,13.11,Scored,U2
+claude-sonnet-5-5,Dec 16,reason,6,6,44.71,Scored,U2
+claude-sonnet-5-5,Dec 16,tools,1,1,108.65,Scored,U2
+claude-sonnet-5-5,Dec 16,review,7,7,80.55,JSON fields,U2
+claude-opus-5-5,Dec 16,build,6,6,22.2,Scored,U2
+claude-opus-5-5,Dec 16,evidence,6,6,16.03,Scored,U2
+claude-opus-5-5,Dec 16,reason,6,6,20.84,Scored,U2
+claude-opus-5-5,Dec 16,tools,1,1,8.81,Scored,U2
+claude-opus-5-5,Dec 16,review,7,7,20.96,Scored,U2
+gpt-6.1-terra,Dec 16,build,6,6,16.49,Scored,U2
+gpt-6.1-terra,Dec 16,evidence,6,6,9.92,Scored,U2
+gpt-6.1-terra,Dec 16,reason,6,6,13.75,Scored,U2
+gpt-6.1-terra,Dec 16,tools,1,1,8.79,Scored,U2
+gpt-6.1-terra,Dec 16,review,7,7,14.62,Scored,U2
+gpt-6.2-sol,Dec 16,build,6,6,16.57,Scored,U2
+gpt-6.2-sol,Dec 16,evidence,6,6,10.73,Scored,U2
+gpt-6.2-sol,Dec 16,reason,6,6,10.53,Scored,U2
+gpt-6.2-sol,Dec 16,tools,1,1,9.54,Scored,U2
+gpt-6.2-sol,Dec 16,review,7,7,17.48,Scored,U2
+gpt-6.3-astra-900k,Dec 16,build,6,6,16.35,Scored,U2
+gpt-6.3-astra-900k,Dec 16,evidence,6,6,10.25,Scored,U2
+gpt-6.3-astra-900k,Dec 16,reason,6,6,9.98,Scored,U2
+gpt-6.3-astra-900k,Dec 16,tools,1,1,13.28,Scored,U2
+gpt-6.3-astra-900k,Dec 16,review,7,7,23.59,Scored,U2
+gpt-6.3-astra,Dec 16,build,6,6,16.12,Scored,U2
+gpt-6.3-astra,Dec 16,evidence,6,6,10.81,Scored,U2
+gpt-6.3-astra,Dec 16,reason,6,6,11.97,Scored,U2
+gpt-6.3-astra,Dec 16,tools,1,1,11.46,Scored,U2
+gpt-6.3-astra,Dec 16,review,7,7,19.89,Scored,U2
+gemini-4-hydrogen-high,Dec 16,build,6,6,43.07,Scored,U2
+gemini-4-hydrogen-high,Dec 16,evidence,6,6,29.66,Scored,U2
+gemini-4-hydrogen-high,Dec 16,reason,6,6,36.62,Scored,U2
+gemini-4-hydrogen-high,Dec 16,tools,1,1,20.63,Scored,U2
+gemini-4-hydrogen-high,Dec 16,review,7,7,38.14,Scored,U2
+gemini-4-neon-high,Dec 16,build,6,6,102.5,Scored,U2
+gemini-4-neon-high,Dec 16,evidence,6,6,90.11,Scored,U2
+gemini-4-neon-high,Dec 16,reason,6,6,146.19,Scored,U2
+gemini-4-neon-high,Dec 16,tools,1,1,70.55,Scored,U2
+gemini-4-neon-high,Dec 16,review,7,7,98.6,Scored,U2
+gemini-4-carbon-medium,Dec 16,build,6,6,110.58,Scored,U2
+gemini-4-carbon-medium,Dec 16,evidence,6,6,7.63,Scored,U2
+gemini-4-carbon-medium,Dec 16,reason,6,6,57.13,Scored,U2
+gemini-4-carbon-medium,Dec 16,tools,1,1,17.57,Scored,U2
+gemini-4-carbon-medium,Dec 16,review,7,7,28.32,Scored,U2
+claude-opus-5-6,Dec 21,build,6,6,16.37,Scored,Y
+claude-opus-5-6,Dec 21,evidence,6,6,12.03,Scored,Y
+claude-opus-5-6,Dec 21,reason,6,6,13.84,Scored,Y
+claude-opus-5-6,Dec 21,tools,1,1,9.13,Scored,Y
+claude-opus-5-6,Dec 21,review,7,7,16.3,Scored,Y
+claude-sonnet-5-6,Dec 21,build,6,6,14.75,Scored,Y
+claude-sonnet-5-6,Dec 21,evidence,6,6,13.03,Scored,Y
+claude-sonnet-5-6,Dec 21,reason,6,6,14.8,Scored,Y
+claude-sonnet-5-6,Dec 21,tools,1,1,8.79,Scored,Y
+claude-sonnet-5-6,Dec 21,review,7,7,22.95,Scored,Y
+Orchestrator (Argon),Dec 17,build,5,6,122.14,Deleted row returned with NULL value,G
+Orchestrator (Argon),Dec 17,evidence,6,6,67.51,pass,G
+Orchestrator (Argon),Dec 17,reason,6,6,83.47,pass,G
+Orchestrator (Argon),Dec 17,tools,1,1,49.23,pass,G
+Orchestrator (Argon),Dec 17,review,7,7,87.6,pass,G
+Orchestrator (Neon),Dec 17,build,6,6,275.86,pass,G
+Orchestrator (Neon),Dec 17,evidence,6,6,135.15,pass,G
+Orchestrator (Neon),Dec 17,reason,6,6,199.86,pass,G
+Orchestrator (Neon),Dec 17,tools,1,1,64.62,pass,G
+Orchestrator (Neon),Dec 17,review,7,7,224.74,pass,G
+Orchestrator (Carbon),Dec 17,build,,6,330.01,"No answer, no usage receipt",G
+Orchestrator (Carbon),Dec 17,evidence,6,6,158.9,pass,G
+Orchestrator (Carbon),Dec 17,reason,6,6,228.18,pass,G
+Orchestrator (Carbon),Dec 17,tools,1,1,118.38,pass,G
+Orchestrator (Carbon),Dec 17,review,7,7,255.19,pass,G

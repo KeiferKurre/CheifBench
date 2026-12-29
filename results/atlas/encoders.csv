@@ -1,0 +1,4 @@
+Test,Notes held-out (66): top 1 / 4 / 10,All 120,SciFact 220: top 1 / 4 / 10,ms per query
+Today (all-MiniLM-L6-v2),28 / 35 / 38,52 / 60 / 68,104 / 138 / 166,4
+LFM2.5-Embedding-350M,50 / 57 / 63,88 / 104 / 112,108 / 151 / 176,13
+Qwen3-Embedding-0.6B,57 / 61 / 64,100 / 111 / 116,108 / 148 / 170,31

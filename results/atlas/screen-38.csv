@@ -1,0 +1,43 @@
+Setup,Accepted,Build,Review,Audit,Handoff,Min,GPU Wh,Rate,Cap,Cap hits
+"Inkling low, mrfakename UD-Q4_K_XL",38/38,10/10,20/20,8/8,,13.3,83.8,171.1,4096,0
+Inkling low,38/38,10/10,20/20,8/8,,13.6,85.2,167.7,4096,0
+"Inkling low, mrfakename UD-Q4_K_XL, 16K cap (control)",38/38,10/10,20/20,8/8,,13.6,85.8,168.2,16384,0
+Glimmer Heretic NVFP4 (Basalt),38/38,10/10,20/20,8/8,,39.9,232.0,57.1,,0
+Qwen4 Q5 Basalt d8,37/38,10/10,19/20,8/8,,11.4,74.4,194.7,4096,0
+Inkling minimal,37/38,9/10,20/20,8/8,,11.7,74.6,189.0,4096,0
+"Inkling low, mrfakename IQ4_NL",37/38,9/10,20/20,8/8,,12.4,80.6,179.0,4096,0
+"Inkling low, SC117 IQ3_S",37/38,9/10,20/20,8/8,,12.6,82.4,176.2,4096,0
+"Inkling minimal, mrfakename UD-Q4_K_XL",37/38,10/10,19/20,8/8,,13.4,83.2,166.2,4096,0
+"Sabi Noema 1.5 Q4_K_M, shell harness",37/38,10/10,19/20,8/8,,174.0,1160.6,12.8,16384,0
+Qwen4 Q3 Basalt d8,36/38,10/10,18/20,8/8,,10.7,75.7,201.9,4096,0
+Inkling Uncensored NVFP4 (Basalt),36/38,9/10,20/20,7/8,,12.3,80.7,176.1,4096,0
+"Inkling low, SC117 IQ3_XXS",36/38,8/10,20/20,8/8,,14.3,95.0,150.6,4096,1
+"Sabi Noema 1.5 Q4_K_M, 16K cap",36/38,9/10,19/20,8/8,,111.8,743.1,19.3,16384,0
+Inkling Unbound v3.1 (Basalt),35/38,8/10,19/20,8/8,,5.0,34.5,421.2,4096,0
+"Qwen4 Q3 llama.cpp MTP3, 8,192 cap",35/38,10/10,17/20,8/8,,12.1,68.8,173.8,8192,0
+"Inkling low, mrfakename UD-Q4_K_XL, shell harness (control)",35/38,9/10,18/20,8/8,,20.4,124.7,103.0,16384,0
+Qwen4 Q5 llama.cpp,35/38,9/10,18/20,8/8,,34.1,130.9,61.6,4096,1
+Qwen4 Q3 llama.cpp MTP3,34/38,10/10,16/20,8/8,,12.8,75.0,160.0,4096,2
+Qwen4 IQ3_XXS Basalt d8,34/38,9/10,17/20,8/8,,12.9,91.0,157.6,4096,0
+Glimmer IQ4 DFlash6,34/38,7/10,19/20,8/8,,13.7,93.6,149.1,4096,1
+"Inkling low, mrfakename UD-Q2_K_XL",34/38,8/10,19/20,7/8,,14.5,89.4,141.0,4096,0
+Qwen4 IQ3_XXS llama.cpp,33/38,9/10,16/20,8/8,,14.3,85.2,138.4,4096,1
+"Inkling low, SC117 IQ2_XXS",33/38,9/10,18/20,6/8,,16.0,102.5,123.8,4096,1
+Inkling medium,33/38,9/10,16/20,8/8,,26.9,168.3,73.7,4096,5
+"Inkling minimal, SC117 IQ3_S",32/38,7/10,18/20,7/8,,12.6,82.6,153.0,4096,1
+"Dory2.0 4B, four loops, 16K cap, reasoning kept",32/38,6/10,20/20,6/8,,82.3,507.7,23.3,16384,0
+"Inkling high (8,192 cap)",30/38,9/10,13/20,8/8,,44.8,283.0,40.2,8192,8
+"Loyal Puli 1.5 Q4_K_M, 16K cap",30/38,7/10,20/20,3/8,,79.2,535.9,22.7,16384,0
+"Neutrino-2 (Fermion runtime 0.3.30), low effort",29/38,8/10,13/20,8/8,,12.1,74.4,143.7,4096,0
+"Dory2.0 4B, two loops, 16K cap, reasoning kept",29/38,7/10,20/20,2/8,,67.1,405.1,25.9,16384,5
+"Ornith-1.5 35B-A3B IQ4_XS, 16K cap",25/38,4/10,16/20,5/8,,38.1,255.6,39.3,16384,5
+Qwen4 Fable-5 distill IQ4_XS,20/38,3/10,10/20,7/8,,8.8,51.4,136.4,4096,0
+"Cascade-3 Q3_K_M, shell harness",19/38,7/10,12/20,0/8,,73.6,493.5,15.5,16384,14
+"Ornith-1.5 35B-A3B IQ4_XS, shell harness",18/38,1/10,11/20,6/8,,80.7,530.1,13.4,16384,8
+"Qwen4 Fable-5 distill Q3_K_M, Q4 engram table",9/38,0/10,6/20,3/8,,9.0,51.4,60.1,4096,2
+"Qwen4 Fable-5 distill Q3_K_M, IQ4_NL engram table",8/38,0/10,5/20,3/8,,8.4,48.8,57.1,4096,0
+"Cascade-3 Q3_K_M, 16K cap, reasoning kept",8/38,0/10,8/20,0/8,,50.6,337.5,9.5,16384,21
+"Cascade-3 Q3_K_M, 16K cap, reasoning kept, absolute paths resolved",6/38,0/10,6/20,0/8,,51.5,344.5,7.0,16384,20
+Ornith-1.5 35B-A3B IQ4_XS,4/38,0/10,1/20,3/8,,14.2,95.4,16.9,4096,32
+Cascade-3 30B-A3B Q3_K_M,1/38,0/10,1/20,0/8,,10.4,70.9,5.7,4096,21
+"Cascade-3 Q3_K_M, 16K cap, NVIDIA sampling",0/38,0/10,0/20,0/8,,22.5,149.1,0.0,16384,9

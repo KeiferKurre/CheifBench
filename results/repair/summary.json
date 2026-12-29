@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "complete": 43,
+    "interrupted": 1,
+    "unrun": 18,
+    "plan only": 13,
+    "rejected plan": 12,
+    "paired_improved": 8,
+    "pairs": 9,
+    "scored_modes": 44,
+    "attempts": 630,
+    "probes": 62,
+    "sampled_gpu_hours": 4.591,
+    "estimated_board_kwh": 1.24,
+    "input_tokens": 7617009,
+    "output_tokens": 676876,
+    "reported_calls": 2970,
+    "calls_missing_usage": 0,
+    "profiles": 18,
+    "repair_attempts": 528,
+    "extraction_attempts": 102,
+    "extraction_input_pct_of_scored": 73.0
+  },
+  "engine_presets": {
+    "llama": {
+      "version": "b13595",
+      "preset": "split none, fit on 1536 MiB, FA on, Q8 K/V, separate slots, MoE lazy on"
+    },
+    "basalt": {
+      "version": "v0.10.0-ampere.1",
+      "preset": "INT8 KV, spec 0 or 16, 8192 MiB RAM reserve"
+    },
+    "strata": {
+      "version": "0.2.37 / engine 0.1.84",
+      "preset": "plan only, split off, local access"
+    }
+  },
+  "requested_output_limit": 4096,
+  "config_sha256": "47b4cfdecd665dfd1dfa83f2534aade73c92711a7d8a6de0ac783db7603409c3",
+  "weight_manifest_sha256": "a2890fa3b70640a4fa8a504a0d6772b7230fec5afe9905cd3a63e2cb3fe2b4d8",
+  "snapshot_sha256": "c3cf718ce9a598fd3274af6e0622ef39ebb9922cc085e0531a71d9bad57afd46"
+}

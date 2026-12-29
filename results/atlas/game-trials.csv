@@ -1,0 +1,9 @@
+Model,Route,RP-39a,RP-39b,RP-41 hidden,RP-41 min,Limits and outcome
+Muse Ember 1.1,OpenCode,,,192/192,12,Used
+DeepSeek V4.1 Flash,OpenCode,,Passed · 13 min,191/192,29,RP-39b used
+Hy4 Flash,OpenCode,,,189/192,35,Project checks passed
+MiMo V2.6 Flash,OpenCode,,,191/192,90,Time limit; complete code
+Qwen4 35B,NVIDIA,142/146,No screen code,190/192,70,RP-39b output budget exhausted
+Inkling 2 Mini,NVIDIA,142/146,503s · unfinished,,120,RP-41 unfinished
+Particle 1,OpenRouter,,,,,Six RP-41 rate limits
+Solar Mini 4.5,Kilo,,,,,RP-41 did not load; unrelated edits

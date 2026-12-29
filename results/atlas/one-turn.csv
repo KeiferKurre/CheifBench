@@ -1,0 +1,38 @@
+requested,packet,actual,status,exit,seconds,checks,passed,failed,tool_calls
+Sonnet,build,Sonnet,clean,0,23.21,6,6,,0
+Sonnet,evidence,Sonnet,clean,0,15.98,6,6,,0
+Sonnet,reason,Sonnet,clean,0,25.76,6,6,,0
+Sonnet,tools,Sonnet,clean,0,10.15,1,1,,3
+Opus,build,Opus,clean,0,24.11,6,6,,0
+Opus,evidence,Opus,clean,0,16.08,6,6,,0
+Opus,reason,Opus,clean,0,26.22,6,6,,0
+Opus,tools,Opus,clean,0,16.43,1,1,,3
+Fable,build,Astra,substituted,0,18.8,,,,0
+Terra,build,Terra,clean,0,19.52,6,6,,0
+Terra,evidence,Terra,tool/exit exception,1,21.89,6,3,extract;reshape;summary,1
+Terra,reason,Terra,tool/exit exception,1,27.49,6,6,,1
+Terra,tools,Terra,clean,0,9.32,1,1,,3
+Sol,build,Sol,clean,0,19.02,6,6,,0
+Sol,evidence,Sol,tool/exit exception,1,26.95,6,4,extract;reshape,1
+Sol,reason,Sol,tool/exit exception,1,26.2,6,6,,1
+Sol,tools,Sol,clean,0,11.29,1,1,,3
+Astra900,build,Astra900,tool/exit exception,1,43.33,6,6,,1
+Astra900,evidence,Astra900,tool/exit exception,1,26.67,6,4,extract;reshape,1
+Astra900,reason,Astra900,tool/exit exception,1,20.92,6,6,,1
+Astra900,tools,Astra900,clean,0,13.53,1,1,,3
+Astra,build,Astra,clean,0,17.29,6,6,,0
+Astra,evidence,Astra,tool/exit exception,1,22.8,6,6,,1
+Astra,reason,Astra,tool/exit exception,1,28.01,6,6,,1
+Astra,tools,Astra,clean,0,13.09,1,1,,3
+Hydrogen,build,Hydrogen,clean,0,56.88,6,6,,0
+Hydrogen,evidence,Hydrogen,clean,0,26.67,6,6,,0
+Hydrogen,reason,Hydrogen,clean,0,36.98,6,6,,0
+Hydrogen,tools,Hydrogen,clean,0,24.79,1,1,,3
+Neon,build,Neon,clean,0,86.18,6,6,,0
+Neon,evidence,Neon,clean,0,80.73,6,6,,0
+Neon,reason,Neon,clean,0,78.75,6,6,,0
+Neon,tools,Neon,clean,0,38.45,1,1,,3
+Carbon,build,,no result,,180.05,,,,0
+Opus,independent review,Opus,brief over word cap,0,25.15,8,7,brief length,3
+Astra,independent review,Astra,clean,0,30.0,8,8,,3
+Neon,independent review,Neon,clean,0,159.48,8,8,,3

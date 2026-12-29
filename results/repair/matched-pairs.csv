@@ -1,0 +1,10 @@
+model,engine,draft,serial_pass,pair_pass,trials_each,serial_per_h,pair_per_h,gain_pct,serial_p95_s,pair_p95_s,signal,serial,pair
+Qwen4 SC117 Q3_K_XL,llama,MTP,9,11,12,322.7,635.92,97.1,15.12,17.15,"faster, passes held",q3-llama-1-serial,q3-llama-1-pair
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,9,9,12,457.42,525.02,14.8,14.0,16.95,"faster, passes held",iq3-basalt-1-serial,iq3-basalt-1-pair
+Qwen4 Huihui IQ3_XXS,basalt,off,9,9,12,354.7,465.46,31.2,17.67,19.39,"faster, passes held",iq3-basalt-0-serial,iq3-basalt-0-pair
+Qwen4 Huihui IQ3_XXS,llama,off,10,10,12,367.93,454.68,23.6,18.56,18.11,"faster, passes held",iq3-llama-0-serial,iq3-llama-0-pair
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,10,10,12,383.55,435.42,13.5,25.69,27.69,"faster, passes held",q3-basalt-1-serial,q3-basalt-1-pair
+Qwen4 SC117 Q3_K_XL,basalt,off,10,10,12,286.4,364.68,27.3,32.03,34.28,"faster, passes held",q3-basalt-0-serial,q3-basalt-0-pair
+Qwen4 SC117 Q3_K_XL,llama,off,9,9,12,276.21,334.08,21.0,17.62,27.45,"faster, passes held",q3-llama-0-serial,q3-llama-0-pair
+Qwen4 Huihui IQ3_XXS,llama,MTP,10,8,12,423.91,252.53,-40.4,14.09,44.03,review regression,iq3-llama-1-serial,iq3-llama-1-pair
+Glimmer 1.5 Atomic IQ4_XS,llama,off,12,12,12,113.16,159.54,41.0,63.5,88.83,"faster, passes held",iq4-llama-0-serial,iq4-llama-0-pair

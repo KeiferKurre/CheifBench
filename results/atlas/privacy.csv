@@ -1,0 +1,6 @@
+Test,Set 1 held-out: missed,false alarms,Set 2: missed,false alarms
+Today's rules,61/82 (74%),3/37 (8%),116/140 (83%),11/100 (11%)
+Rules + LFM2.5 PII,19/82 (23%),5/37 (14%),46/140 (33%),45/100 (45%)
+Rules + GLiNER2 PII,25/82 (30%),7/37 (19%),34/140 (24%),41/100 (41%)
+"Rules + LFM, names ignored (chosen after seeing set 2)",,,74/140 (53%),17/100 (17%)
+"Rules + GLiNER2, names ignored (chosen after seeing set 2)",,,54/140 (39%),21/100 (21%)

@@ -1,0 +1,415 @@
+case,kind,depth,lazy,fixture,profile,seed,outcome,fields_ok,fenced,wrong_keys,finish,prompt,out,wall_s,batch,run
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,short,original,410,format,6,True,,stop,743,200,2.077,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,short,schema,410,pass,6,False,,stop,743,195,1.685,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,short,low,410,format,6,True,,stop,743,126,1.358,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,short,low-schema,410,pass,6,False,,stop,743,121,1.068,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,410,format,6,True,,stop,46558,227,13.622,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,410,pass,6,False,,stop,46558,196,1.819,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low,410,format,6,True,,stop,46558,157,13.069,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,410,pass,6,False,,stop,46558,126,1.211,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,411,format,6,True,,stop,46546,244,13.883,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,411,pass,6,False,,stop,46546,213,1.972,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,411,pass,6,False,,stop,46546,93,12.632,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,repeat,original,411,format,6,True,,stop,46580,203,13.582,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,lexical,original,411,format,6,True,,stop,163,162,1.475,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,412,format,6,True,,stop,46581,153,13.165,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,412,pass,6,False,,stop,46581,122,1.178,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,412,pass,6,False,,stop,46581,69,12.485,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,repeat,original,412,format,6,True,,stop,46615,204,13.655,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,lexical,original,412,format,6,True,,stop,163,168,1.546,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,710,format,6,True,,stop,46610,168,13.316,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,710,pass,6,False,,stop,46610,137,1.296,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,710,pass,6,False,,stop,46610,92,12.742,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,repeat,original,710,format,6,True,,stop,46644,181,13.52,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,lexical,original,710,format,6,True,,stop,165,163,1.481,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,711,format,6,True,,stop,46527,272,14.26,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,711,pass,6,False,,stop,46527,241,2.211,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,711,pass,6,False,,stop,46527,72,12.574,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,repeat,original,711,pass,6,False,,stop,46561,124,13.035,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,lexical,original,711,format,6,True,,stop,165,140,1.313,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,712,format,6,True,,stop,46568,164,13.367,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,712,pass,6,False,,stop,46568,133,1.274,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,712,pass,6,False,,stop,46568,68,12.564,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,repeat,original,712,format,6,True,,stop,46602,135,13.119,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,lexical,original,712,format,6,True,,stop,165,189,1.715,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,713,format,6,True,,stop,46506,154,13.273,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,713,pass,6,False,,stop,46506,149,1.419,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,713,pass,6,False,,stop,46506,108,12.962,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,repeat,original,713,format,6,True,,stop,46540,124,13.025,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,lexical,original,713,format,6,True,,stop,165,186,1.696,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,714,format,6,True,,stop,46530,161,13.337,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,714,pass,6,False,,stop,46530,130,1.25,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,714,pass,6,False,,stop,46530,109,12.929,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,repeat,original,714,format,6,True,,stop,46564,123,13.023,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,lexical,original,714,format,6,True,,stop,164,182,1.668,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,original,715,format,6,True,,stop,46598,170,13.429,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,schema,715,pass,6,False,,stop,46598,139,1.333,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,full,low-schema,715,pass,6,False,,stop,46598,48,12.387,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,repeat,original,715,format,6,True,,stop,46632,261,14.286,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,extract,0,on,lexical,original,715,format,6,True,,stop,163,181,1.648,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-1024,low,42,format,1,False,,stop,1202,44,1.624,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-1024,original,42,pass,1,False,,stop,1202,1207,25.725,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-16384,low,42,format,1,False,,stop,16562,60,10.719,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-16384,bounded,42,format,1,False,,stop,16562,60,1.376,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-16384,original,42,cap,0,False,marker,length,16562,4096,101.091,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-16384,sampled,42,format,1,False,,stop,16562,44,10.415,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-58368,low,42,format,1,False,,stop,58546,50,37.698,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-58368,bounded,42,format,1,False,,stop,58546,50,1.44,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,trace-58368,original,42,cap,0,False,marker,length,58546,4096,143.553,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,log-10,low,42,pass,1,False,,stop,13978,57,9.208,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,log-10,bounded,42,pass,1,False,,stop,13978,57,1.288,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,log-50,low,42,pass,1,False,,stop,13966,62,9.226,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,log-50,bounded,42,pass,1,False,,stop,13966,63,1.42,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,log-90,low,42,format,1,False,,stop,13966,35,8.61,,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,recall,0,on,log-90,bounded,42,format,1,False,,stop,13966,35,0.817,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,short,original,410,format,6,True,,stop,743,207,1.676,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,short,schema,410,pass,6,False,,stop,743,202,1.423,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,short,low,410,format,6,True,,stop,743,156,1.295,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,short,low-schema,410,pass,6,False,,stop,743,151,1.083,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,410,format,6,True,,stop,46558,82,5.864,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,410,pass,6,False,,stop,46558,103,0.767,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low,410,format,6,True,,stop,46558,155,6.423,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,410,pass,6,False,,stop,46558,150,1.127,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,411,format,6,True,,stop,46546,160,6.493,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,411,pass,6,False,,stop,46546,155,1.166,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,411,pass,6,False,,stop,46546,145,6.395,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,repeat,original,411,format,6,True,,stop,46580,193,6.73,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,lexical,original,411,format,6,True,,stop,163,201,1.622,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,412,format,6,True,,stop,46581,194,6.717,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,412,pass,6,False,,stop,46581,189,1.409,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,412,pass,6,False,,stop,46581,78,5.921,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,repeat,original,412,format,6,True,,stop,46615,247,7.156,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,lexical,original,412,format,6,True,,stop,163,167,1.392,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,710,format,6,True,,stop,46610,161,6.504,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,710,pass,6,False,,stop,46610,156,1.175,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,710,pass,6,False,,stop,46610,141,6.41,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,repeat,original,710,format,6,True,,stop,46644,165,6.609,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,lexical,original,710,format,6,True,,stop,165,190,1.555,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,711,format,6,True,,stop,46527,175,6.612,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,711,pass,6,False,,stop,46527,170,1.268,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,711,pass,6,False,,stop,46527,160,6.552,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,repeat,original,711,format,6,True,,stop,46561,102,6.153,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,lexical,original,711,format,6,True,,stop,165,174,1.447,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,712,format,6,True,,stop,46568,207,6.878,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,712,pass,6,False,,stop,46568,202,1.51,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,712,pass,6,False,,stop,46568,130,6.36,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,repeat,original,712,format,6,True,,stop,46602,199,6.891,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,lexical,original,712,format,6,True,,stop,165,188,1.543,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,713,format,6,True,,stop,46506,156,6.506,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,713,pass,6,False,,stop,46506,151,1.144,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,713,pass,6,False,,stop,46506,119,6.315,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,repeat,original,713,format,6,True,,stop,46540,102,6.192,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,lexical,original,713,format,6,True,,stop,165,192,1.573,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,714,format,6,True,,stop,46530,192,6.802,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,714,pass,6,False,,stop,46530,187,1.411,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,714,pass,6,False,,stop,46530,243,7.17,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,repeat,original,714,format,6,True,,stop,46564,179,6.761,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,lexical,original,714,format,6,True,,stop,164,185,1.547,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,original,715,format,6,True,,stop,46598,173,6.671,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,schema,715,pass,6,False,,stop,46598,168,1.26,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,full,low-schema,715,pass,6,False,,stop,46598,103,6.182,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,repeat,original,715,format,6,True,,stop,46632,149,6.534,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,extract,0,on,lexical,original,715,format,6,True,,stop,163,193,1.579,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,short,original,410,format,6,True,,stop,743,185,2.005,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,short,schema,410,pass,6,False,,stop,743,180,1.613,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,short,low,410,format,6,True,,stop,743,90,1.104,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,short,low-schema,410,pass,6,False,,stop,743,111,1.044,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,410,format,6,True,,stop,46558,201,13.854,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,410,pass,6,False,,stop,46558,170,1.662,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low,410,format,6,True,,stop,46558,156,13.5,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,410,pass,6,False,,stop,46558,125,1.258,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,411,format,6,True,,stop,46546,183,13.753,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,411,pass,6,False,,stop,46546,152,1.479,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,411,pass,6,False,,stop,46546,93,13.013,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,repeat,original,411,format,6,True,,stop,46580,196,13.929,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,lexical,original,411,format,6,True,,stop,163,253,2.314,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,412,format,6,True,,stop,46581,172,13.698,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,412,pass,6,False,,stop,46581,141,1.393,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,412,pass,6,False,,stop,46581,95,13.054,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,repeat,original,412,format,6,True,,stop,46615,158,13.605,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,lexical,original,412,format,6,True,,stop,163,256,2.313,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,710,format,6,True,,stop,46610,182,13.801,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,710,pass,6,False,,stop,46610,151,1.46,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,710,pass,6,False,,stop,46610,131,13.388,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,repeat,original,710,format,6,True,,stop,46644,134,13.429,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,lexical,original,710,format,6,True,,stop,165,336,2.984,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,711,format,6,True,,stop,46527,152,13.521,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,711,pass,6,False,,stop,46527,147,1.446,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,711,pass,6,False,,stop,46527,97,13.085,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,repeat,original,711,format,6,True,,stop,46561,178,13.781,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,lexical,original,711,format,6,True,,stop,165,185,1.705,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,712,format,6,True,,stop,46568,187,13.842,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,712,pass,6,False,,stop,46568,156,1.529,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,712,pass,6,False,,stop,46568,68,12.811,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,repeat,original,712,format,6,True,,stop,46602,126,13.311,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,lexical,original,712,format,6,True,,stop,165,160,1.494,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,713,format,6,True,,stop,46506,188,13.851,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,713,pass,6,False,,stop,46506,157,1.534,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,713,pass,6,False,,stop,46506,82,12.937,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,repeat,original,713,format,6,True,,stop,46540,109,13.171,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,lexical,original,713,format,6,True,,stop,165,246,2.221,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,714,format,6,True,,stop,46530,184,13.795,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,714,pass,6,False,,stop,46530,179,1.737,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,714,pass,6,False,,stop,46530,71,12.843,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,repeat,original,714,format,6,True,,stop,46564,123,13.301,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,lexical,original,714,format,6,True,,stop,164,177,1.641,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,original,715,format,6,True,,stop,46598,168,13.668,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,schema,715,pass,6,False,,stop,46598,163,1.577,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,full,low-schema,715,pass,6,False,,stop,46598,105,13.162,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,repeat,original,715,format,6,True,,stop,46632,148,13.545,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · llama,extract,0,on,lexical,original,715,format,6,True,,stop,163,226,2.054,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,short,original,410,format,6,True,,stop,743,193,1.579,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,short,schema,410,pass,6,False,,stop,743,188,1.325,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,short,low,410,format,6,True,,stop,743,153,1.308,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,short,low-schema,410,pass,6,False,,stop,743,148,1.072,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,410,format,6,True,,stop,46558,177,7.189,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,410,pass,6,False,,stop,46558,172,1.278,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low,410,format,6,True,,stop,46558,162,6.993,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,410,pass,6,False,,stop,46558,157,1.182,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,411,format,6,True,,stop,46546,215,7.442,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,411,pass,6,False,,stop,46546,210,1.539,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,411,pass,6,False,,stop,46546,75,6.418,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,repeat,original,411,format,6,True,,stop,46580,147,6.949,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,lexical,original,411,format,6,True,,stop,163,258,2.024,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,412,format,6,True,,stop,46581,217,7.411,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,412,pass,6,False,,stop,46581,212,1.551,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,412,pass,6,False,,stop,46581,162,7.025,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,repeat,original,412,format,6,True,,stop,46615,197,7.314,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,lexical,original,412,format,6,True,,stop,163,157,1.322,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,710,format,6,True,,stop,46610,243,7.601,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,710,pass,6,False,,stop,46610,238,1.752,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,710,pass,6,False,,stop,46610,93,6.545,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,repeat,original,710,format,6,True,,stop,46644,152,7.012,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,lexical,original,710,format,6,True,,stop,165,236,1.868,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,711,format,6,True,,stop,46527,207,7.353,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,711,pass,6,False,,stop,46527,202,1.501,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,711,pass,6,False,,stop,46527,131,6.804,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,repeat,original,711,format,6,True,,stop,46561,140,6.932,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,lexical,original,711,format,6,True,,stop,165,180,1.472,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,712,format,6,True,,stop,46568,120,6.729,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,712,pass,6,False,,stop,46568,115,0.881,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,712,pass,6,False,,stop,46568,110,6.667,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,repeat,original,712,format,6,True,,stop,46602,170,7.13,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,lexical,original,712,format,6,True,,stop,165,158,1.342,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,713,format,6,True,,stop,46506,178,7.149,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,713,pass,6,False,,stop,46506,173,1.299,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,713,pass,6,False,,stop,46506,77,6.421,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,repeat,original,713,pass,6,False,,stop,46540,71,6.425,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,lexical,original,713,format,6,True,,stop,165,172,1.422,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,714,format,6,True,,stop,46530,187,7.224,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,714,pass,6,False,,stop,46530,182,1.366,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,714,pass,6,False,,stop,46530,74,6.401,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,repeat,original,714,format,6,True,,stop,46564,178,7.205,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,lexical,original,714,format,6,True,,stop,164,269,2.101,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,original,715,format,6,True,,stop,46598,245,7.663,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,schema,715,pass,6,False,,stop,46598,240,1.774,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,full,low-schema,715,pass,6,False,,stop,46598,95,6.558,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,repeat,original,715,format,6,True,,stop,46632,144,6.987,,round2-20261223-115701
+Qwen4 Huihui IQ3_XXS · basalt,extract,0,on,lexical,original,715,format,6,True,,stop,163,216,1.729,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-1024,low,42,pass,1,False,,stop,1202,117,3.801,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-1024,original,42,pass,1,False,,stop,1202,1257,12.72,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-16384,low,42,format,1,False,,stop,16562,47,16.822,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-16384,bounded,42,format,1,False,,stop,16562,47,1.767,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-16384,original,42,cap,0,False,marker,length,16562,4096,44.205,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-16384,sampled,42,format,1,False,,stop,16562,78,2.557,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-58368,low,42,pass,1,False,,stop,58546,92,63.458,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-58368,bounded,42,pass,1,False,,stop,58546,92,3.487,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,trace-58368,original,42,cap,0,False,marker,length,58546,4096,89.926,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,log-10,low,42,pass,1,False,,stop,13978,36,14.082,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,log-10,bounded,42,pass,1,False,,stop,13978,36,1.773,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,log-50,low,42,pass,1,False,,stop,13966,43,14.277,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,log-50,bounded,42,pass,1,False,,stop,13966,43,1.898,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,log-90,low,42,format,1,False,,stop,13966,44,14.117,,round2-20261223-115701
+Glimmer 1.5 Heretic NVFP4 · basalt,recall,16,on,log-90,bounded,42,format,1,False,,stop,13966,44,2.032,,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,0,,,pass,,,,,1903,503,3.341,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,1,,,pass,,,,,3783,932,6.098,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,2,,,pass,,,,,1823,1845,12.616,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,3,,,pass,,,,,2001,1072,7.514,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,2,,,pass,,,,,4647,1553,10.655,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,3,,,no-pass,,,,,5748,1252,8.88,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,0,,,pass,,,,,1897,508,3.522,6,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,1,,,pass,,,,,2124,704,4.653,7,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,0,,,pass,,,,,1903,584,4.11,8,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,1,,,pass,,,,,1900,779,5.3,9,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,2,,,no-pass,,,,,1840,4925,33.154,10,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,on,3,,,pass,,,,,2138,1688,11.287,11,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,0,,,pass,,,,,1903,944,8.638,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,1,,,pass,,,,,1902,1020,9.19,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,2,,,pass,,,,,5477,2744,20.87,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,3,,,no-pass,,,,,5425,920,8.499,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,2,,,no-pass,,,,,5540,2475,23.577,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,3,,,no-pass,,,,,5916,2523,24.072,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,0,,,pass,,,,,2614,1162,10.697,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,1,,,pass,,,,,4906,1081,9.859,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,0,,,pass,,,,,1897,342,3.467,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,1,,,pass,,,,,1900,575,5.026,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,2,,,pass,,,,,1809,1047,10.034,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,on,3,,,pass,,,,,3433,1310,11.474,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,0,,,pass,,,,,1905,764,5.15,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,1,,,pass,,,,,2053,903,6.101,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,2,,,pass,,,,,3988,1310,9.11,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,3,,,pass,,,,,3313,1641,10.875,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,2,,,pass,,,,,4677,1799,12.351,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,3,,,no-pass,,,,,5958,1041,7.044,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,0,,,pass,,,,,1903,564,3.706,6,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,1,,,no-pass,,,,,6164,1779,11.678,7,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,0,,,no-pass,,,,,5610,1000,6.699,8,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,1,,,pass,,,,,4479,777,5.421,9,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,2,,,pass,,,,,2425,2210,15.162,10,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,on,3,,,pass,,,,,2134,986,6.645,11,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,0,,,pass,,,,,1905,611,5.685,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,1,,,pass,,,,,1926,482,4.876,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,2,,,pass,,,,,3126,777,7.891,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,3,,,pass,,,,,3405,1368,11.363,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,2,,,pass,,,,,1835,1432,12.764,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,3,,,no-pass,,,,,5874,914,8.652,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,0,,,pass,,,,,1897,751,6.367,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,1,,,pass,,,,,1904,506,5.101,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,0,,,pass,,,,,1897,550,5.263,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,1,,,pass,,,,,3411,670,6.038,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,2,,,pass,,,,,1823,1436,11.887,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,3,on,3,,,pass,,,,,1991,702,6.348,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,0,,,pass,,,,,1903,503,3.272,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,1,,,pass,,,,,3783,932,6.013,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,2,,,pass,,,,,1823,1845,12.4,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,3,,,pass,,,,,2001,1072,7.371,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,2,,,pass,,,,,4647,1553,10.559,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,3,,,no-pass,,,,,5748,1252,8.778,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,0,,,pass,,,,,1897,508,3.431,6,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,1,,,pass,,,,,2124,704,4.612,7,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,0,,,pass,,,,,1903,584,4.075,8,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,1,,,pass,,,,,1900,779,5.285,9,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,2,,,no-pass,,,,,1840,4925,32.966,10,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,2,off,3,,,pass,,,,,2138,1688,11.19,11,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,0,,,pass,,,,,4141,1188,10.119,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,1,,,pass,,,,,1904,571,5.871,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,2,,,pass,,,,,3190,1073,10.423,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,3,,,pass,,,,,2003,920,9.439,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,2,,,pass,,,,,3106,1455,14.888,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,3,,,pass,,,,,3890,1797,17.529,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,0,,,pass,,,,,1897,512,5.526,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,1,,,pass,,,,,3869,628,6.452,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,0,,,pass,,,,,1899,586,6.07,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,1,,,pass,,,,,1880,588,5.978,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,2,,,pass,,,,,1827,1292,13.079,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,pair,2,off,3,,,pass,,,,,3368,1485,14.08,5,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,0,,,pass,,,,,4007,709,6.833,0,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,1,,,pass,,,,,3982,761,6.788,1,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,2,,,pass,,,,,6709,3297,36.522,2,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,3,,,pass,,,,,6735,2482,24.564,3,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,2,,,pass,,,,,3985,1790,18.774,4,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,3,,,pass,,,,,4096,1317,12.347,5,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,0,,,pass,,,,,3991,812,6.941,6,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,1,,,pass,,,,,4033,954,8.51,7,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,0,,,pass,,,,,3960,717,5.51,8,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,1,,,pass,,,,,4021,717,6.058,9,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,2,,,pass,,,,,9761,4452,49.764,10,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,6,on,3,,,pass,,,,,6901,1581,15.071,11,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,0,,,pass,,,,,3947,568,7.707,0,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,1,,,pass,,,,,4034,893,10.733,0,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,2,,,pass,,,,,6639,2470,32.755,1,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,3,,,pass,,,,,4093,1693,25.763,1,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,2,,,pass,,,,,6599,1328,16.27,2,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,3,,,pass,,,,,6857,1787,22.967,2,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,0,,,pass,,,,,3965,812,10.322,3,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,1,,,pass,,,,,3973,832,10.286,3,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,0,,,pass,,,,,3961,764,9.561,4,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,1,,,pass,,,,,4041,927,11.583,4,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,2,,,pass,,,,,6625,1596,22.534,5,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,6,on,3,,,pass,,,,,4126,2014,28.077,5,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,0,,,pass,,,,,3979,533,5.741,0,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,1,,,pass,,,,,4052,753,7.946,1,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,2,,,pass,,,,,9659,3762,45.953,2,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,3,,,pass,,,,,4127,2317,28.146,3,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,2,,,pass,,,,,3999,1352,15.238,4,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,3,,,pass,,,,,6841,2015,23.084,5,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,0,,,pass,,,,,4001,1027,11.302,6,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,1,,,pass,,,,,4027,760,7.848,7,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,0,,,pass,,,,,3977,496,5.269,8,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,1,,,pass,,,,,4019,1072,12.449,9,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,2,,,pass,,,,,3969,2518,30.362,10,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,3,on,3,,,pass,,,,,4102,1782,20.64,11,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,0,,,pass,,,,,4027,610,8.885,0,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,1,,,pass,,,,,3958,656,9.646,0,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,2,,,pass,,,,,9721,3427,47.652,1,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,3,,,pass,,,,,4038,1926,28.369,1,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,2,,,pass,,,,,3983,2050,29.726,2,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,3,,,pass,,,,,4098,2343,34.057,2,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,0,,,pass,,,,,3973,600,7.491,3,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,1,,,pass,,,,,4002,833,10.806,3,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,0,,,pass,,,,,3981,630,8.128,4,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,1,,,pass,,,,,4053,800,10.884,4,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,2,,,pass,,,,,3983,2112,31.735,5,round2-20261223-115701
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,3,on,3,,,pass,,,,,6857,2481,36.598,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,0,,,pass,,,,,1897,633,3.475,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,1,,,pass,,,,,2023,839,4.633,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,2,,,no-pass,,,,,5051,1766,10.437,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,3,,,pass,,,,,1959,905,4.841,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,2,,,no-pass,,,,,4904,2305,13.089,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,3,,,pass,,,,,2262,1281,6.5,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,0,,,pass,,,,,3218,1496,7.597,6,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,1,,,pass,,,,,1920,750,4.046,7,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,0,,,pass,,,,,1905,665,3.519,8,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,1,,,pass,,,,,1910,1029,5.463,9,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,2,,,pass,,,,,3840,4470,25.687,10,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,8,on,3,,,pass,,,,,2184,821,4.389,11,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,0,,,pass,,,,,1897,633,5.777,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,1,,,pass,,,,,2023,839,6.974,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,2,,,no-pass,,,,,5051,1766,13.381,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,3,,,pass,,,,,1959,905,7.293,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,2,,,no-pass,,,,,4904,2305,16.975,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,3,,,pass,,,,,2262,1281,10.003,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,0,,,pass,,,,,3218,1496,10.145,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,1,,,pass,,,,,1920,750,6.707,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,0,,,pass,,,,,1905,665,5.381,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,1,,,pass,,,,,1910,1029,7.68,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,2,,,pass,,,,,3840,4470,27.76,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,8,on,3,,,pass,,,,,2184,821,6.568,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,0,,,pass,,,,,1897,633,3.458,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,1,,,pass,,,,,2023,839,4.611,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,2,,,no-pass,,,,,5051,1766,10.413,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,3,,,pass,,,,,1959,905,4.844,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,2,,,no-pass,,,,,4904,2305,13.061,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,3,,,pass,,,,,2262,1281,6.486,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,0,,,pass,,,,,3218,1496,7.602,6,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,1,,,pass,,,,,1920,750,4.018,7,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,0,,,pass,,,,,1905,665,3.491,8,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,1,,,pass,,,,,1910,1029,5.476,9,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,2,,,pass,,,,,3840,4470,25.687,10,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,serial,16,on,3,,,pass,,,,,2184,821,4.377,11,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,0,,,pass,,,,,1897,633,5.697,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,1,,,pass,,,,,2023,839,6.868,0,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,2,,,no-pass,,,,,5051,1766,13.42,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,3,,,pass,,,,,1959,905,7.194,1,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,2,,,no-pass,,,,,4904,2305,16.978,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,3,,,pass,,,,,2262,1281,9.995,2,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,0,,,pass,,,,,3218,1496,10.172,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,1,,,pass,,,,,1920,750,6.791,3,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,0,,,pass,,,,,1905,665,5.359,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,1,,,pass,,,,,1910,1029,7.706,4,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,2,,,pass,,,,,3840,4470,27.758,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · basalt,pair,16,on,3,,,pass,,,,,2184,821,6.601,5,round2-20261223-115701
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,0,,,pass,,,,,1905,764,5.125,0,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,1,,,pass,,,,,2053,903,6.021,1,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,2,,,pass,,,,,3988,1310,9.016,2,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,3,,,pass,,,,,3313,1641,10.723,3,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,2,,,pass,,,,,4677,1799,12.22,4,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,3,,,no-pass,,,,,5958,1041,6.91,5,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,0,,,pass,,,,,1903,564,3.661,6,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,1,,,no-pass,,,,,6164,1779,11.584,7,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,0,,,no-pass,,,,,5610,1000,6.668,8,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,1,,,pass,,,,,4479,777,5.393,9,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,2,,,pass,,,,,2425,2210,15.01,10,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,serial,3,off,3,,,pass,,,,,2134,986,6.585,11,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,0,,,pass,,,,,1903,1149,8.86,0,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,1,,,pass,,,,,1874,443,4.535,0,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,2,,,pass,,,,,1813,1368,13.338,1,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,3,,,pass,,,,,3437,989,10.613,1,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,2,,,no-pass,,,,,4943,1020,10.777,2,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,3,,,pass,,,,,1975,976,9.717,2,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,0,,,pass,,,,,1897,687,5.919,3,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,1,,,pass,,,,,1902,487,4.873,3,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,0,,,pass,,,,,1903,718,6.417,4,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,1,,,pass,,,,,1904,444,4.712,4,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,2,,,pass,,,,,1875,971,8.744,5,round2-20261223-134044
+Qwen4 SC117 Q3_K_XL · llama,pair,3,off,3,,,pass,,,,,1953,567,5.189,5,round2-20261223-134044

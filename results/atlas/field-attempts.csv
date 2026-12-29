@@ -1,0 +1,17 @@
+Model,Work class,Attempts,Pass,Model fail,Environment,Other
+anthropic:claude-opus-5-5@high,code-feature,2,2,0,0,0
+anthropic:claude-opus-5-5@high,other,1,1,0,0,0
+anthropic:claude-opus-5-5@high,review,8,8,0,0,0
+anthropic:claude-opus-5-6@high,code-bugfix,1,1,0,0,0
+anthropic:claude-opus-5-6@high,review,7,5,1,1,0
+antigravity-subscription-directsdk:gemini-4-carbon-medium@medium,review,12,3,0,8,1
+antigravity-subscription-directsdk:gemini-4-neon-high@high,code-bugfix,2,2,0,0,0
+antigravity-subscription-directsdk:gemini-4-neon-high@high,code-feature,3,1,2,0,0
+antigravity-subscription-directsdk:gemini-4-neon-high@high,other,2,2,0,0,0
+antigravity-subscription-directsdk:gemini-4-neon-high@high,review,1,1,0,0,0
+antigravity-subscription-directsdk:gemini-4-neon-high@high,ui-frontend,1,1,0,0,0
+muse-code-cli:muse-wonder-full-1.0@high,config-ops,1,1,0,0,0
+openai-codex:gpt-6.3-astra@high,code-feature,2,2,0,0,0
+openai-codex:gpt-6.3-astra@high,code-tests,1,1,0,0,0
+openai-codex:gpt-6.3-astra@high,other,3,3,0,0,0
+openai-codex:gpt-6.3-astra@high,review,3,3,0,0,0

@@ -1,0 +1,7 @@
+Model,4 lower quartile,4 median,10 lower quartile,10 median,"Mean ms, 10 lower quartile"
+NVIDIA ACARe 4B,118 / 44,123 / 128,127 / 63,128 / 121,1142.5
+Jina v3.5,123 / 63,121 / 115,127 / 75,129 / 111,472.6
+GTE ModernBERT base,120 / 61,121 / 129,129 / 73,129 / 119,364.8
+Qwen3 Reranker 0.6B,117 / 54,122 / 111,126 / 55,128 / 116,416.4
+BGE v2 M3,117 / 64,123 / 127,119 / 53,127 / 129,294.0
+MiniLM L6 v2 (control),113 / 59,121 / 129,115 / 53,126 / 130,245.1

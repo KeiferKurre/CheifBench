@@ -1,0 +1,16 @@
+Model / route,Core,Defects,Total s,Build s,Evidence s,Plan s,Files s,Review s,Date,Caveat
+gpt-6.1-terra,19/19,7/7,63.57,16.49,9.92,13.75,8.79,14.62,Dec 16,All checks
+gpt-6.2-sol,19/19,7/7,64.85,16.57,10.73,10.53,9.54,17.48,Dec 16,All checks
+claude-opus-5-6,19/19,7/7,67.67,16.37,12.03,13.84,9.13,16.3,Dec 21,All checks
+gpt-6.3-astra,19/19,7/7,70.25,16.12,10.81,11.97,11.46,19.89,Dec 16,All checks
+gpt-6.3-astra-900k,19/19,7/7,73.45,16.35,10.25,9.98,13.28,23.59,Dec 16,All checks
+claude-sonnet-5-6,19/19,7/7,74.32,14.75,13.03,14.8,8.79,22.95,Dec 21,All checks
+claude-opus-5-5,19/19,7/7,88.84,22.2,16.03,20.84,8.81,20.96,Dec 16,All checks
+Claude Fable 5.2,18/19,7/7,145.11,,,,,42.68,Dec 22,evidence: extract
+gemini-4-hydrogen-high,19/19,7/7,168.12,43.07,29.66,36.62,20.63,38.14,Dec 16,All checks
+gemini-4-carbon-medium,19/19,7/7,221.23,110.58,7.63,57.13,17.57,28.32,Dec 16,All checks
+claude-sonnet-5-5,19/19,7/7,268.95,21.93,13.11,44.71,108.65,80.55,Dec 16,Extra JSON key
+Orchestrator (Argon),18/19,7/7,409.95,122.14,67.51,83.47,49.23,87.6,Dec 17,SQL deletion missed
+gemini-4-neon-high,19/19,7/7,507.95,102.5,90.11,146.19,70.55,98.6,Dec 16,All checks
+Orchestrator (Neon),19/19,7/7,900.23,275.86,135.15,199.86,64.62,224.74,Dec 17,All checks
+Orchestrator (Carbon),13/13,7/7,1090.66,330.01,158.9,228.18,118.38,255.19,Dec 17,Build timeout; 6 not scored

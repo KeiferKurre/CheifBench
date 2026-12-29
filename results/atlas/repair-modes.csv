@@ -1,0 +1,54 @@
+Setup,Mode,Draft,Status,Pass,Attempts,Fixes/h,p95 s,First p95 s,Exact,Extract n,Aux p95 s,Free MiB,Peak W
+Glimmer 1.5 Heretic NVFP4 · basalt,pair,False,Interrupted,11,12,45.84,266.2,2.2654278999980306,0,0,,7347.0,450.18
+Glimmer 1.5 Heretic NVFP4 · basalt,serial,False,Completed,10,12,21.71,262.82,1.9072490999997171,0,0,,7299.0,448.04
+Glimmer 1.5 Heretic NVFP4 · basalt,serial,True,Completed,12,12,90.44,112.74,1.1461156999994273,0,0,,5192.0,448.11
+Qwen4 Huihui IQ3_XXS · basalt,pair,False,Completed,9,12,465.46,19.39,0.39716149999912886,0,0,,2871.0,417.54
+Qwen4 Huihui IQ3_XXS · basalt,queued,False,Completed,9,12,324.68,24.72,0.39243460000034247,0,6,17.63281780000034,2871.0,417.54
+Qwen4 Huihui IQ3_XXS · basalt,serial,False,Completed,9,12,354.7,17.67,0.23425919999999678,0,0,,2926.0,414.72
+Qwen4 Huihui IQ3_XXS · basalt,third,False,Completed,9,12,298.16,25.71,6.163060400000177,0,6,10.486232999999629,2428.0,419.05
+Qwen4 Huihui IQ3_XXS · basalt,vision,False,Vision pass,,,,,,,,,,
+Qwen4 Huihui IQ3_XXS · basalt,pair,True,Completed,9,12,525.02,16.95,0.36039069999969797,0,0,,2581.0,420.53
+Qwen4 Huihui IQ3_XXS · basalt,queued,True,Completed,9,12,323.95,23.25,2.0672310999998444,0,6,17.162072799999805,2581.0,420.53
+Qwen4 Huihui IQ3_XXS · basalt,serial,True,Completed,9,12,457.42,14.0,0.2377515999996831,0,0,,2653.0,418.76
+Qwen4 Huihui IQ3_XXS · basalt,third,True,Completed,9,12,319.55,23.72,6.364405199998146,0,6,10.315689000002749,2319.0,418.84
+Qwen4 Huihui IQ3_XXS · llama,pair,False,Completed,10,12,454.68,18.11,0.28575290000003406,0,0,,5410.0,420.12
+Qwen4 Huihui IQ3_XXS · llama,queued,False,Completed,9,12,190.19,39.61,0.35040470000012647,0,6,33.78733349999993,5410.0,420.12
+Qwen4 Huihui IQ3_XXS · llama,serial,False,Completed,10,12,367.93,18.56,0.2106059999999843,0,0,,6562.0,413.8
+Qwen4 Huihui IQ3_XXS · llama,third,False,Completed,10,12,314.1,25.96,12.912124100000256,0,6,18.3023776,4332.0,419.92
+Qwen4 Huihui IQ3_XXS · llama,vision,False,Vision pass,,,,,,,,,,
+Qwen4 Huihui IQ3_XXS · llama,pair,True,Completed,8,12,252.53,44.03,0.3303140000007261,0,0,,4727.0,421.98
+Qwen4 Huihui IQ3_XXS · llama,queued,True,Completed,10,12,244.96,30.8,0.4564122000010684,0,6,29.10697919999984,4727.0,421.98
+Qwen4 Huihui IQ3_XXS · llama,serial,True,Completed,10,12,423.91,14.09,0.1998834000005445,0,0,,5855.0,414.13
+Qwen4 Huihui IQ3_XXS · llama,third,True,Completed,9,12,286.27,27.65,14.325517600002058,0,6,16.89094390000173,3479.0,421.8
+Glimmer 1.5 Atomic IQ4_XS · llama,pair,False,Completed,12,12,159.54,88.83,0.39713639999899897,0,0,,8623.0,433.49
+Glimmer 1.5 Atomic IQ4_XS · llama,queued,False,Completed,12,12,114.44,93.75,0.8098668999991787,6,6,77.59096819999831,8623.0,433.49
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,False,Completed,12,12,113.16,63.5,0.26065749999997934,0,0,,8924.0,431.52
+Glimmer 1.5 Atomic IQ4_XS · llama,vision,False,Vision pass,,,,,,,,,,
+Glimmer 1.5 Atomic IQ4_XS · llama,serial,True,Completed,12,12,200.52,46.34,0.2323273000001791,0,0,,6885.0,431.92
+Qwen4 SC117 Q3_K_XL · basalt,pair,False,Completed,10,12,364.68,34.28,0.4465060000002268,0,0,,2295.0,421.44
+Qwen4 SC117 Q3_K_XL · basalt,queued,False,Completed,10,12,264.87,40.31,0.4534216000010929,0,6,19.91767240000081,2295.0,421.44
+Qwen4 SC117 Q3_K_XL · basalt,serial,False,Completed,10,12,286.4,32.03,0.24031560000003083,0,0,,1361.0,418.63
+Qwen4 SC117 Q3_K_XL · basalt,third,False,Completed,10,12,257.35,41.02,3.3122535000002244,0,6,11.906254399998943,2486.0,416.19
+Qwen4 SC117 Q3_K_XL · basalt,vision,False,Vision pass,,,,,,,,,,
+Qwen4 SC117 Q3_K_XL · basalt,pair,True,Completed,10,12,435.42,27.69,0.3949764999997569,0,0,,2724.0,422.49
+Qwen4 SC117 Q3_K_XL · basalt,queued,True,Completed,10,12,292.3,34.86,0.4084467999982735,0,6,18.258417400000326,2724.0,422.49
+Qwen4 SC117 Q3_K_XL · basalt,serial,True,Completed,10,12,383.55,25.69,0.2516321999992215,0,0,,1104.0,417.78
+Qwen4 SC117 Q3_K_XL · basalt,third,True,Completed,10,12,295.33,33.86,5.962864100001752,0,6,11.221061699998245,2472.0,421.47
+Qwen4 SC117 Q3_K_XL · llama,pair,False,Completed,9,12,334.08,27.45,0.3454501999999593,0,0,,3382.0,419.4
+Qwen4 SC117 Q3_K_XL · llama,queued,False,Completed,11,12,254.33,32.27,0.40961939999988317,0,6,30.754069799999797,3382.0,419.4
+Qwen4 SC117 Q3_K_XL · llama,serial,False,Completed,9,12,276.21,17.62,0.23323200000004363,0,0,,4532.0,413.08
+Qwen4 SC117 Q3_K_XL · llama,third,False,Completed,10,12,294.24,25.86,12.866166700000122,0,6,17.572611399999914,2284.0,419.49
+Qwen4 SC117 Q3_K_XL · llama,vision,False,Vision pass,,,,,,,,,,
+Qwen4 SC117 Q3_K_XL · llama,pair,True,Completed,11,12,635.92,17.15,0.35403839999889897,0,0,,2681.0,420.68
+Qwen4 SC117 Q3_K_XL · llama,queued,True,Completed,6,12,138.34,32.73,0.5102822000008018,0,6,28.378568300000552,2681.0,420.68
+Qwen4 SC117 Q3_K_XL · llama,serial,True,Completed,9,12,322.7,15.12,0.21991659999912372,0,0,,3809.0,414.74
+Qwen4 SC117 Q3_K_XL · llama,third,True,Completed,10,12,281.96,33.21,17.272936599998502,0,6,20.252845300001354,1867.0,396.61
+Qwen4 SC117 Q5_K_XL · basalt,serial,False,Completed,9,12,342.89,13.98,0.3172253000002456,0,0,,813.0,412.53
+Qwen4 SC117 Q5_K_XL · basalt,vision,False,Vision pass,,,,,,,,,,
+Qwen4 SC117 Q5_K_XL · basalt,serial,True,Completed,10,12,501.79,17.44,0.3093692000002193,0,0,,477.0,412.12
+Qwen4 SC117 Q5_K_XL · llama,serial,False,Completed,11,12,263.3,25.49,0.6342645000004268,0,0,,1827.0,273.45
+Qwen4 SC117 Q5_K_XL · llama,vision,False,Vision pass,,,,,,,,,,
+Qwen4 SC117 Q5_K_XL · llama,serial,True,Completed,10,12,218.83,20.33,0.7118598000015481,0,0,,1761.0,257.67
+Glimmer 1.5 Atomic Q8_0 · llama,serial,False,Completed,6,12,8.09,274.52,2.385850999999093,0,0,,1759.0,261.92
+Glimmer 1.5 Atomic Q8_0 · llama,vision,False,Vision pass,,,,,,,,,,
+Glimmer 1.5 Atomic Q8_0 · llama,serial,True,Completed,9,12,17.32,252.34,1.831216200000199,0,0,,153.0,258.33

@@ -1,0 +1,10 @@
+author,reviewer,jobs,before,after,regressions,rescues,edits
+Qwen4 SC117 Q3_K_XL · llama d3,Qwen4 SC117 Q3_K_XL · llama d3,6,4,6,0,2,3
+Glimmer 1.5 Atomic IQ4_XS · llama d6,Qwen4 SC117 Q3_K_XL · llama d3,6,4,5,0,2,2
+Qwen4 SC117 Q3_K_XL · basalt d8,Qwen4 SC117 Q3_K_XL · llama d3,6,6,6,0,0,0
+Qwen4 SC117 Q3_K_XL · llama d3,Glimmer 1.5 Atomic IQ4_XS · llama d6,6,4,2,0,2,2
+Glimmer 1.5 Atomic IQ4_XS · llama d6,Glimmer 1.5 Atomic IQ4_XS · llama d6,6,4,2,0,1,1
+Qwen4 SC117 Q3_K_XL · basalt d8,Glimmer 1.5 Atomic IQ4_XS · llama d6,6,6,0,0,0,0
+Qwen4 SC117 Q3_K_XL · llama d3,Qwen4 SC117 Q3_K_XL · basalt d8,6,4,6,0,2,2
+Glimmer 1.5 Atomic IQ4_XS · llama d6,Qwen4 SC117 Q3_K_XL · basalt d8,6,4,6,0,2,2
+Qwen4 SC117 Q3_K_XL · basalt d8,Qwen4 SC117 Q3_K_XL · basalt d8,6,6,6,0,0,0

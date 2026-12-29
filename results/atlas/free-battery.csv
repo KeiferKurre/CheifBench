@@ -1,0 +1,25 @@
+model,job,score,end,seconds,walls,when
+deepseek-v4.1-flash,bugs,100.0,finished,38,0,2026-12-24 14:18
+deepseek-v4.1-flash,tests,100.0,finished,60,0,2026-12-24 14:19
+solar-mini-4.5,bugs,,service failed: Kilo daily limit,62,0,2026-12-24 14:19
+particle-1,bugs,100.0,finished,89,0,2026-12-24 14:20
+solar-mini-4.5,tests,,service failed: Kilo daily limit,61,0,2026-12-24 14:21
+inkling-2-mini,bugs,87.5,finished,290,0,2026-12-24 14:23
+solar-mini-4.5,page,,service failed: Kilo daily limit,62,0,2026-12-24 14:23
+solar-mini-4.5,facts,,service failed: Kilo daily limit,63,0,2026-12-24 14:25
+deepseek-v4.1-flash,page,100.0,finished,401,0,2026-12-24 14:25
+deepseek-v4.1-flash,facts,100.0,finished,42,0,2026-12-24 14:26
+hy4-flash,bugs,100.0,finished,84,0,2026-12-24 14:28
+hy4-flash,tests,100.0,finished,150,0,2026-12-24 14:30
+inkling-2-mini,tests,91.7,finished,435,0,2026-12-24 14:32
+hy4-flash,page,100.0,finished,109,0,2026-12-24 14:32
+hy4-flash,facts,100.0,finished,60,0,2026-12-24 14:33
+muse-ember-1.1,bugs,100.0,finished,60,0,2026-12-24 14:34
+particle-1,tests,100.0,rate limited 3 times,307,3,2026-12-24 14:36
+muse-ember-1.1,tests,100.0,finished,158,0,2026-12-24 14:37
+inkling-2-mini,page,100.0,finished,364,0,2026-12-24 14:39
+muse-ember-1.1,page,100.0,finished,94,0,2026-12-24 14:39
+muse-ember-1.1,facts,100.0,finished,38,0,2026-12-24 14:39
+mimo-v2.6-flash,bugs,100.0,finished,338,0,2026-12-24 14:45
+inkling-2-mini,facts,100.0,finished,386,0,2026-12-24 14:46
+mimo-v2.6-flash,tests,,service failed: OpenCode free limit,658,0,2026-12-24 14:56

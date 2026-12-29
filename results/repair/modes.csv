@@ -1,0 +1,45 @@
+model,engine,draft,mode,passed,trials,correct_per_h,p95_s,exact_json,extract_trials,aux_p95_s,wall_s,input_tokens,output_tokens,reported_calls,draft_tokens,accepted_draft,cell
+Qwen4 Huihui IQ3_XXS,llama,off,serial,10,12,367.93,18.56,,,,97.844,35630,10684,62,0,0,iq3-llama-0-serial
+Qwen4 SC117 Q3_K_XL,llama,off,serial,9,12,276.21,17.62,,,,117.302,48160,13034,78,0,0,q3-llama-0-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,off,serial,12,12,113.16,63.5,,,,381.75,56367,18109,54,0,0,iq4-llama-0-serial
+Qwen4 Huihui IQ3_XXS,basalt,off,serial,9,12,354.7,17.67,,,,91.345,35548,12123,64,0,0,iq3-basalt-0-serial
+Qwen4 SC117 Q3_K_XL,basalt,off,serial,10,12,286.4,32.03,,,,125.7,33073,16960,60,0,0,q3-basalt-0-serial
+Glimmer 1.5 Heretic NVFP4,basalt,off,serial,10,12,21.71,262.82,,,,1658.501,45099,16495,45,0,0,heretic-basalt-0-serial
+Qwen4 SC117 Q5_K_XL,basalt,off,serial,9,12,342.89,13.98,,,,94.49,38754,10954,67,0,0,q5-basalt-0-serial
+Qwen4 SC117 Q5_K_XL,llama,off,serial,11,12,263.3,25.49,,,,150.401,35425,9084,62,0,0,q5-llama-0-serial
+Glimmer 1.5 Atomic Q8_0,llama,off,serial,6,12,8.09,274.52,,,,2669.928,32885,8010,34,0,0,q8-llama-0-serial
+Qwen4 Huihui IQ3_XXS,llama,MTP,serial,10,12,423.91,14.09,,,,84.924,47811,12036,75,13218,7591,iq3-llama-1-serial
+Qwen4 SC117 Q3_K_XL,llama,MTP,serial,9,12,322.7,15.12,,,,100.403,44609,14774,73,16380,9271,q3-llama-1-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,DFlash,serial,12,12,200.52,46.34,,,,215.442,56752,18387,54,20193,11616,iq4-llama-1-serial
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,serial,9,12,457.42,14.0,,,,70.833,35548,12123,64,11082,7393,iq3-basalt-1-serial
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,serial,10,12,383.55,25.69,,,,93.859,33073,16960,60,12937,8675,q3-basalt-1-serial
+Glimmer 1.5 Heretic NVFP4,basalt,pack 16,serial,12,12,90.44,112.74,,,,477.64,54199,18553,52,56282,14743,heretic-basalt-1-serial
+Qwen4 SC117 Q5_K_XL,basalt,pack 16,serial,10,12,501.79,17.44,,,,71.743,36635,11251,65,10393,7033,q5-basalt-1-serial
+Qwen4 SC117 Q5_K_XL,llama,MTP,serial,10,12,218.83,20.33,,,,164.512,35187,10297,63,11025,6586,q5-llama-1-serial
+Glimmer 1.5 Atomic Q8_0,llama,DFlash,serial,9,12,17.32,252.34,,,,1870.558,49556,12807,48,13188,8375,q8-llama-1-serial
+Qwen4 Huihui IQ3_XXS,llama,off,pair,10,12,454.68,18.11,,,,79.177,33556,12439,62,0,0,iq3-llama-0-pair
+Qwen4 Huihui IQ3_XXS,llama,off,queued,9,12,190.19,39.61,0,6,33.79,170.356,319356,14348,74,0,0,iq3-llama-0-pair
+Qwen4 SC117 Q3_K_XL,llama,off,pair,9,12,334.08,27.45,,,,96.983,43853,14861,72,0,0,q3-llama-0-pair
+Qwen4 SC117 Q3_K_XL,llama,off,queued,11,12,254.33,32.27,0,6,30.75,155.705,309208,13230,63,0,0,q3-llama-0-pair
+Glimmer 1.5 Atomic IQ4_XS,llama,off,pair,12,12,159.54,88.83,,,,270.778,59142,18919,56,0,0,iq4-llama-0-pair
+Glimmer 1.5 Atomic IQ4_XS,llama,off,queued,12,12,114.44,93.75,6,6,77.59,377.504,250930,20243,64,0,0,iq4-llama-0-pair
+Qwen4 Huihui IQ3_XXS,basalt,off,pair,9,12,465.46,19.39,,,,69.609,35548,12123,64,0,0,iq3-basalt-0-pair
+Qwen4 Huihui IQ3_XXS,basalt,off,queued,9,12,324.68,24.72,0,6,17.63,99.791,313593,11352,68,0,0,iq3-basalt-0-pair
+Qwen4 SC117 Q3_K_XL,basalt,off,pair,10,12,364.68,34.28,,,,98.717,33073,16960,60,0,0,q3-basalt-0-pair
+Qwen4 SC117 Q3_K_XL,basalt,off,queued,10,12,264.87,40.31,0,6,19.92,135.917,312443,17996,66,0,0,q3-basalt-0-pair
+Qwen4 Huihui IQ3_XXS,llama,MTP,pair,8,12,252.53,44.03,,,,114.044,32057,18756,57,21680,11494,iq3-llama-1-pair
+Qwen4 Huihui IQ3_XXS,llama,MTP,queued,10,12,244.96,30.8,0,6,29.11,146.962,311572,11397,66,12408,7223,iq3-llama-1-pair
+Qwen4 SC117 Q3_K_XL,llama,MTP,pair,11,12,635.92,17.15,,,,62.272,33338,11422,63,12762,7138,q3-llama-1-pair
+Qwen4 SC117 Q3_K_XL,llama,MTP,queued,6,12,138.34,32.73,0,6,28.38,156.134,324068,13399,81,14670,8461,q3-llama-1-pair
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,pair,9,12,525.02,16.95,,,,61.712,35548,12123,64,11136,7360,iq3-basalt-1-pair
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,queued,9,12,323.95,23.25,0,6,17.16,100.016,314918,13050,70,11935,8108,iq3-basalt-1-pair
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,pair,10,12,435.42,27.69,,,,82.679,33073,16810,60,12881,8622,q3-basalt-1-pair
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,queued,10,12,292.3,34.86,0,6,18.26,123.16,312443,18001,66,13965,9538,q3-basalt-1-pair
+Qwen4 Huihui IQ3_XXS,llama,off,third,10,12,314.1,25.96,0,6,18.3,114.613,312182,11459,67,0,0,iq3-llama-0-third
+Qwen4 SC117 Q3_K_XL,llama,off,third,10,12,294.24,25.86,0,6,17.57,122.35,315874,12384,71,0,0,q3-llama-0-third
+Qwen4 Huihui IQ3_XXS,basalt,off,third,9,12,298.16,25.71,0,6,10.49,108.668,314918,13094,70,0,0,iq3-basalt-0-third
+Qwen4 SC117 Q3_K_XL,basalt,off,third,10,12,257.35,41.02,0,6,11.91,139.89,312443,17987,66,0,0,q3-basalt-0-third
+Qwen4 Huihui IQ3_XXS,llama,MTP,third,9,12,286.27,27.65,0,6,16.89,113.179,314851,12975,69,14478,8105,iq3-llama-1-third
+Qwen4 SC117 Q3_K_XL,llama,MTP,third,10,12,281.96,33.21,0,6,20.25,127.676,317977,11749,74,12369,7584,q3-llama-1-third
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,third,9,12,319.55,23.72,0,6,10.32,101.393,314918,13148,70,12131,8120,iq3-basalt-1-third
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,third,10,12,295.33,33.86,0,6,11.22,121.896,312443,18000,66,13943,9464,q3-basalt-1-third

@@ -1,0 +1,7 @@
+route,elapsed_s,checks_passed,checks_offered,result,model
+Hydrogen High,43.1,157,157,pass,gemini-4-hydrogen-high
+Orchestrator (Neon),103.65,157,157,pass,gemini-pro-orchestrator-neon
+Neon High,105.7,157,157,pass,gemini-4-neon-high
+Orchestrator (Carbon),118.36,157,157,pass,gemini-pro-orchestrator
+Orchestrator (Argon),153.44,157,157,pass,gemini-pro-orchestrator-argon
+Carbon Medium,187.41,157,157,pass,gemini-4-carbon-medium

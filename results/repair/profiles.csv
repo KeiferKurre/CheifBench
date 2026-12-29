@@ -1,0 +1,19 @@
+model,engine,draft,single_of_12,pair_of_12,single_per_h,pair_per_h,recall_1k,recall_16k,recall_58k,JSON_pass,JSON_trials,distinct_logs,downstream_review,routing,baseline
+Qwen4 Huihui IQ3_XXS,llama,off,10,10,367.93,454.68,pass,pass,pass,0,12,3,untested,screen only,iq3-llama-0-serial
+Qwen4 SC117 Q3_K_XL,llama,off,9,9,276.21,334.08,pass,pass,pass,0,12,3,untested,screen only,q3-llama-0-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,off,12,12,113.16,159.54,pass,output cap,output cap,6,6,3,untested,screen only,iq4-llama-0-serial
+Qwen4 Huihui IQ3_XXS,basalt,off,9,9,354.7,465.46,pass,pass,pass,0,12,3,untested,screen only,iq3-basalt-0-serial
+Qwen4 SC117 Q3_K_XL,basalt,off,10,10,286.4,364.68,pass,pass,pass,0,12,3,untested,screen only,q3-basalt-0-serial
+Glimmer 1.5 Heretic NVFP4,basalt,off,10,,21.71,,pass,stream interrupted,stream interrupted,,,,untested,screen only,heretic-basalt-0-serial
+Qwen4 SC117 Q5_K_XL,basalt,off,9,,342.89,,unresolved,pass,pass,,,,untested,screen only,q5-basalt-0-serial
+Qwen4 SC117 Q5_K_XL,llama,off,11,,263.3,,pass,pass,pass,,,,untested,screen only,q5-llama-0-serial
+Glimmer 1.5 Atomic Q8_0,llama,off,6,,8.09,,stream interrupted,stream interrupted,stream interrupted,,,,untested,screen only,q8-llama-0-serial
+Qwen4 Huihui IQ3_XXS,llama,MTP,10,8,423.91,252.53,pass,pass,pass,0,12,3,untested,screen only,iq3-llama-1-serial
+Qwen4 SC117 Q3_K_XL,llama,MTP,9,11,322.7,635.92,pass,pass,pass,0,12,3,untested,screen only,q3-llama-1-serial
+Glimmer 1.5 Atomic IQ4_XS,llama,DFlash,12,,200.52,,pass,output cap,output cap,,,,untested,screen only,iq4-llama-1-serial
+Qwen4 Huihui IQ3_XXS,basalt,pack 16,9,9,457.42,525.02,pass,pass,pass,0,12,3,untested,screen only,iq3-basalt-1-serial
+Qwen4 SC117 Q3_K_XL,basalt,pack 16,10,10,383.55,435.42,pass,pass,pass,0,12,3,untested,screen only,q3-basalt-1-serial
+Glimmer 1.5 Heretic NVFP4,basalt,pack 16,12,,90.44,,pass,output cap,output cap,,,,untested,screen only,heretic-basalt-1-serial
+Qwen4 SC117 Q5_K_XL,basalt,pack 16,10,,501.79,,pass,unresolved,pass,,,,untested,screen only,q5-basalt-1-serial
+Qwen4 SC117 Q5_K_XL,llama,MTP,10,,218.83,,unresolved,pass,pass,,,,untested,screen only,q5-llama-1-serial
+Glimmer 1.5 Atomic Q8_0,llama,DFlash,9,,17.32,,pass,stream interrupted,stream interrupted,,,,untested,screen only,q8-llama-1-serial
