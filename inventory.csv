@@ -1,8 +1,9 @@
 file,data_rows_if_csv,bytes
 METHODOLOGY.md,,9534
-README.md,,3409
+README.md,,3490
 assets/cheifbench.svg,,7907
 assets/league.svg,,22475
+assets/scientist-calli.jpg,,574731
 environment/README.md,,4932
 environment/league-presets.json,,12622
 environment/repair-cases.json,,4764
@@ -46,7 +47,7 @@ hive-matrix/evidence/M/report.md,,14307
 hive-matrix/evidence/N/findings.csv,36,17364
 hive-matrix/evidence/N/report.md,,16370
 hive-matrix/findings.csv,992,522163
-results/README.md,,7480
+results/README.md,,7553
 results/atlas/atlas-measurements.csv,4,721
 results/atlas/card-detail.csv,24,1383
 results/atlas/card-trial.csv,6,294

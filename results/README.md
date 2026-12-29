@@ -1,3 +1,5 @@
+![CheifBench — model and agent evaluations](../assets/cheifbench.svg)
+
 # Results index
 
 [CheifBench](../README.md) / [Methods](../METHODOLOGY.md) / [Test systems](../environment/README.md) / [Hive Matrix](../hive-matrix/README.md)

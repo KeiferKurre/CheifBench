@@ -1,4 +1,4 @@
-![CheifBench — model and agent evaluations](assets/cheifbench.svg)
+![CheifBench — Scientist Calli presents two 142/144 results: Inkling low in 50.4 minutes and Qwen4 Q5 in 58.0 minutes.](assets/scientist-calli.jpg)
 
 <p align="center"><a href="results/README.md"><strong>Browse results</strong></a>　 · 　<a href="hive-matrix/README.md"><strong>Hive Matrix</strong></a>　 · 　<a href="METHODOLOGY.md"><strong>Methods</strong></a>　 · 　<a href="environment/README.md"><strong>Hardware &amp; drivers</strong></a></p>
 
