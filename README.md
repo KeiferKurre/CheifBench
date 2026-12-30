@@ -1,8 +1,14 @@
 ![CheifBench — Scientist Calli presents two 142/144 results: Inkling low in 50.4 minutes and Qwen4 Q5 in 58.0 minutes.](assets/scientist-calli.jpg)
 
-<p align="center"><a href="results/README.md"><strong>Browse results</strong></a>　 · 　<a href="hive-matrix/README.md"><strong>Hive Matrix</strong></a>　 · 　<a href="METHODOLOGY.md"><strong>Methods</strong></a>　 · 　<a href="environment/README.md"><strong>Hardware &amp; drivers</strong></a></p>
+<p align="center"><a href="rankings/README.md"><strong>Top 5</strong></a>　 · 　<a href="results/README.md"><strong>Browse results</strong></a>　 · 　<a href="hive-matrix/README.md"><strong>Hive Matrix</strong></a>　 · 　<a href="METHODOLOGY.md"><strong>Methods</strong></a>　 · 　<a href="environment/README.md"><strong>Hardware &amp; drivers</strong></a></p>
 
 CheifBench tracks what AI models and agents finish, how long they take, and where they fail. The December 2026 snapshot covers local hardware, hosted tools and multi-agent workflows. Each comparison keeps its own scoring rules.
+
+## [Local vs. cloud · Five Top 5s](rankings/README.md)
+
+[![Calli presents the overall coding leaders. Local and cloud results are ranked separately.](rankings/01-overall.jpg)](rankings/README.md)
+
+[Builds](rankings/README.md#code-builds) · [Review](rankings/README.md#code-review) · [Evidence](rankings/README.md#evidence-checks) · [Speed](rankings/README.md#median-response-time) · [Full standings](rankings/standings.csv)
 
 ## What a tie hides
 

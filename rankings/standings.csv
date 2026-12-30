@@ -1,0 +1,123 @@
+category,track,rank,card_label,setup_or_route,passed,possible,score_unit,seconds,timed_items,timing
+overall,Local,1,Inkling Q4 XL,"Inkling low, mrfakename UD-Q4_K_XL",142,144,assignments,3024.985000,144,total
+overall,Local,2,Qwen4 Q5 d8,Qwen4 Q5 Basalt d8,142,144,assignments,3480.501000,144,total
+overall,Local,3,Inkling XL 16K,"Inkling low, mrfakename UD-Q4_K_XL, 16K cap (control)",141,144,assignments,3209.580000,144,total
+overall,Local,4,Inkling minimal,Inkling minimal,140,144,assignments,2926.664000,144,total
+overall,Local,5,Inkling low,Inkling low,140,144,assignments,3125.049000,144,total
+overall,Local,6,Inkling IQ3 S,"Inkling low, SC117 IQ3_S",139,144,assignments,2854.111000,144,total
+overall,Local,7,Qwen4 MTP 8K,"Qwen4 Q3 llama.cpp MTP3, 8,192 cap",139,144,assignments,3927.381000,144,total
+overall,Local,8,Inkling IQ4 NL,"Inkling low, mrfakename IQ4_NL",138,144,assignments,2831.137000,144,total
+overall,Local,9,Qwen4 Q3 d8,Qwen4 Q3 Basalt d8,137,144,assignments,3171.018000,144,total
+overall,Local,10,Inkling Unbound,Inkling Unbound v3.1 (Basalt),136,144,assignments,1218.705000,144,total
+overall,Local,11,Inkling IQ3 XXS,"Inkling low, SC117 IQ3_XXS",133,144,assignments,2801.239000,144,total
+overall,Local,12,Qwen4 MTP 4K,Qwen4 Q3 llama.cpp MTP3,129,144,assignments,3593.877000,144,total
+overall,Local,13,Inkling medium,Inkling medium,99,144,assignments,7565.627000,144,total
+overall,Local,14,Glimmer IQ4,Glimmer IQ4 DFlash6,71,144,assignments,6433.169000,144,total
+overall,Cloud,1,GPT-6.1 Terra,gpt-6.1-terra,26,26,checks,63.570000,5,total
+overall,Cloud,2,GPT-6.2 Sol,gpt-6.2-sol,26,26,checks,64.850000,5,total
+overall,Cloud,3,Opus 5.6,claude-opus-5-6,26,26,checks,67.670000,5,total
+overall,Cloud,4,GPT-6.3 Astra,gpt-6.3-astra,26,26,checks,70.250000,5,total
+overall,Cloud,5,Astra 900K,gpt-6.3-astra-900k,26,26,checks,73.450000,5,total
+overall,Cloud,6,Sonnet 5.6,claude-sonnet-5-6,26,26,checks,74.320000,5,total
+overall,Cloud,7,Opus 5.5,claude-opus-5-5,26,26,checks,88.840000,5,total
+overall,Cloud,8,Hydrogen High,gemini-4-hydrogen-high,26,26,checks,168.120000,5,total
+overall,Cloud,9,Carbon Med,gemini-4-carbon-medium,26,26,checks,221.230000,5,total
+overall,Cloud,10,Neon High,gemini-4-neon-high,26,26,checks,507.950000,5,total
+overall,Cloud,11,Orch. Neon,Orchestrator (Neon),26,26,checks,900.230000,5,total
+build,Local,1,Qwen4 Q5 d8,Qwen4 Q5 Basalt d8,50,50,assignments,39.738413,50,median
+build,Local,2,Qwen4 MTP 4K,Qwen4 Q3 llama.cpp MTP3,49,50,assignments,39.502629,50,median
+build,Local,3,Qwen4 MTP 8K,"Qwen4 Q3 llama.cpp MTP3, 8,192 cap",49,50,assignments,41.944138,50,median
+build,Local,4,Inkling Q4 XL,"Inkling low, mrfakename UD-Q4_K_XL",48,50,assignments,36.650317,50,median
+build,Local,5,Inkling minimal,Inkling minimal,47,50,assignments,35.201372,50,median
+build,Local,6,Inkling XL 16K,"Inkling low, mrfakename UD-Q4_K_XL, 16K cap (control)",47,50,assignments,36.505805,50,median
+build,Local,7,Qwen4 Q3 d8,Qwen4 Q3 Basalt d8,47,50,assignments,38.680226,50,median
+build,Local,8,Inkling low,Inkling low,46,50,assignments,35.654484,50,median
+build,Local,9,Inkling IQ3 S,"Inkling low, SC117 IQ3_S",45,50,assignments,31.533133,50,median
+build,Local,10,Inkling Unbound,Inkling Unbound v3.1 (Basalt),44,50,assignments,15.797689,50,median
+build,Local,11,Inkling IQ4 NL,"Inkling low, mrfakename IQ4_NL",44,50,assignments,32.487037,50,median
+build,Local,12,Inkling medium,Inkling medium,43,50,assignments,66.551450,50,median
+build,Local,13,Inkling IQ3 XXS,"Inkling low, SC117 IQ3_XXS",40,50,assignments,36.620435,50,median
+build,Local,14,Glimmer IQ4,Glimmer IQ4 DFlash6,31,50,assignments,37.563248,50,median
+build,Cloud,1,Sonnet 5.6,claude-sonnet-5-6,6,6,checks,14.750000,1,single packet
+build,Cloud,2,GPT-6.3 Astra,gpt-6.3-astra,6,6,checks,16.120000,1,single packet
+build,Cloud,3,Astra 900K,gpt-6.3-astra-900k,6,6,checks,16.350000,1,single packet
+build,Cloud,4,Opus 5.6,claude-opus-5-6,6,6,checks,16.370000,1,single packet
+build,Cloud,5,GPT-6.1 Terra,gpt-6.1-terra,6,6,checks,16.490000,1,single packet
+build,Cloud,6,GPT-6.2 Sol,gpt-6.2-sol,6,6,checks,16.570000,1,single packet
+build,Cloud,7,Opus 5.5,claude-opus-5-5,6,6,checks,22.200000,1,single packet
+build,Cloud,8,Hydrogen High,gemini-4-hydrogen-high,6,6,checks,43.070000,1,single packet
+build,Cloud,9,Neon High,gemini-4-neon-high,6,6,checks,102.500000,1,single packet
+build,Cloud,10,Carbon Med,gemini-4-carbon-medium,6,6,checks,110.580000,1,single packet
+build,Cloud,11,Orch. Neon,Orchestrator (Neon),6,6,checks,275.860000,1,single packet
+review,Local,1,Inkling minimal,Inkling minimal,24,24,assignments,20.960240,24,median
+review,Local,2,Inkling Q4 XL,"Inkling low, mrfakename UD-Q4_K_XL",24,24,assignments,24.568179,24,median
+review,Local,3,Inkling IQ3 S,"Inkling low, SC117 IQ3_S",24,24,assignments,27.563141,24,median
+review,Local,4,Inkling IQ4 NL,"Inkling low, mrfakename IQ4_NL",24,24,assignments,28.671669,24,median
+review,Local,5,Inkling XL 16K,"Inkling low, mrfakename UD-Q4_K_XL, 16K cap (control)",24,24,assignments,29.321125,24,median
+review,Local,6,Inkling low,Inkling low,24,24,assignments,31.469128,24,median
+review,Local,7,Inkling Unbound,Inkling Unbound v3.1 (Basalt),23,24,assignments,10.848385,24,median
+review,Local,8,Inkling IQ3 XXS,"Inkling low, SC117 IQ3_XXS",23,24,assignments,28.657859,24,median
+review,Local,9,Qwen4 Q5 d8,Qwen4 Q5 Basalt d8,23,24,assignments,32.719766,24,median
+review,Local,10,Glimmer IQ4,Glimmer IQ4 DFlash6,23,24,assignments,36.060851,24,median
+review,Local,11,Qwen4 Q3 d8,Qwen4 Q3 Basalt d8,21,24,assignments,29.452737,24,median
+review,Local,12,Qwen4 MTP 8K,"Qwen4 Q3 llama.cpp MTP3, 8,192 cap",20,24,assignments,26.069177,24,median
+review,Local,13,Qwen4 MTP 4K,Qwen4 Q3 llama.cpp MTP3,19,24,assignments,29.067927,24,median
+review,Local,14,Inkling medium,Inkling medium,19,24,assignments,68.473281,24,median
+review,Cloud,1,GPT-6.1 Terra,gpt-6.1-terra,7,7,checks,14.620000,1,single packet
+review,Cloud,2,Opus 5.6,claude-opus-5-6,7,7,checks,16.300000,1,single packet
+review,Cloud,3,GPT-6.2 Sol,gpt-6.2-sol,7,7,checks,17.480000,1,single packet
+review,Cloud,4,GPT-6.3 Astra,gpt-6.3-astra,7,7,checks,19.890000,1,single packet
+review,Cloud,5,Opus 5.5,claude-opus-5-5,7,7,checks,20.960000,1,single packet
+review,Cloud,6,Sonnet 5.6,claude-sonnet-5-6,7,7,checks,22.950000,1,single packet
+review,Cloud,7,Astra 900K,gpt-6.3-astra-900k,7,7,checks,23.590000,1,single packet
+review,Cloud,8,Carbon Med,gemini-4-carbon-medium,7,7,checks,28.320000,1,single packet
+review,Cloud,9,Hydrogen High,gemini-4-hydrogen-high,7,7,checks,38.140000,1,single packet
+review,Cloud,10,Neon High,gemini-4-neon-high,7,7,checks,98.600000,1,single packet
+review,Cloud,11,Orch. Neon,Orchestrator (Neon),7,7,checks,224.740000,1,single packet
+evidence,Local,1,Qwen4 Q5 d8,Qwen4 Q5 Basalt d8,10,10,assignments,13.350647,10,median
+evidence,Local,2,Inkling Unbound,Inkling Unbound v3.1 (Basalt),10,10,assignments,16.217575,10,median
+evidence,Local,3,Qwen4 MTP 4K,Qwen4 Q3 llama.cpp MTP3,10,10,assignments,23.357274,10,median
+evidence,Local,4,Qwen4 MTP 8K,"Qwen4 Q3 llama.cpp MTP3, 8,192 cap",10,10,assignments,23.607148,10,median
+evidence,Local,5,Inkling IQ3 S,"Inkling low, SC117 IQ3_S",10,10,assignments,34.166064,10,median
+evidence,Local,6,Inkling IQ4 NL,"Inkling low, mrfakename IQ4_NL",10,10,assignments,34.250570,10,median
+evidence,Local,7,Inkling IQ3 XXS,"Inkling low, SC117 IQ3_XXS",10,10,assignments,35.108190,10,median
+evidence,Local,8,Inkling minimal,Inkling minimal,10,10,assignments,36.885338,10,median
+evidence,Local,9,Inkling XL 16K,"Inkling low, mrfakename UD-Q4_K_XL, 16K cap (control)",10,10,assignments,38.132267,10,median
+evidence,Local,10,Inkling Q4 XL,"Inkling low, mrfakename UD-Q4_K_XL",10,10,assignments,39.226099,10,median
+evidence,Local,11,Inkling low,Inkling low,10,10,assignments,40.250263,10,median
+evidence,Local,12,Inkling medium,Inkling medium,10,10,assignments,41.252192,10,median
+evidence,Local,13,Glimmer IQ4,Glimmer IQ4 DFlash6,10,10,assignments,43.185853,10,median
+evidence,Local,14,Qwen4 Q3 d8,Qwen4 Q3 Basalt d8,9,10,assignments,11.334279,10,median
+evidence,Cloud,1,Carbon Med,gemini-4-carbon-medium,6,6,checks,7.630000,1,single packet
+evidence,Cloud,2,GPT-6.1 Terra,gpt-6.1-terra,6,6,checks,9.920000,1,single packet
+evidence,Cloud,3,Astra 900K,gpt-6.3-astra-900k,6,6,checks,10.250000,1,single packet
+evidence,Cloud,4,GPT-6.2 Sol,gpt-6.2-sol,6,6,checks,10.730000,1,single packet
+evidence,Cloud,5,GPT-6.3 Astra,gpt-6.3-astra,6,6,checks,10.810000,1,single packet
+evidence,Cloud,6,Opus 5.6,claude-opus-5-6,6,6,checks,12.030000,1,single packet
+evidence,Cloud,7,Sonnet 5.6,claude-sonnet-5-6,6,6,checks,13.030000,1,single packet
+evidence,Cloud,8,Opus 5.5,claude-opus-5-5,6,6,checks,16.030000,1,single packet
+evidence,Cloud,9,Hydrogen High,gemini-4-hydrogen-high,6,6,checks,29.660000,1,single packet
+evidence,Cloud,10,Neon High,gemini-4-neon-high,6,6,checks,90.110000,1,single packet
+evidence,Cloud,11,Orch. Neon,Orchestrator (Neon),6,6,checks,135.150000,1,single packet
+speed,Local,1,Inkling Unbound,Inkling Unbound v3.1 (Basalt),136,144,assignments,12.783971,144,median
+speed,Local,2,Inkling IQ3 XXS,"Inkling low, SC117 IQ3_XXS",133,144,assignments,24.495059,144,median
+speed,Local,3,Inkling minimal,Inkling minimal,140,144,assignments,29.457164,144,median
+speed,Local,4,Inkling IQ3 S,"Inkling low, SC117 IQ3_S",139,144,assignments,30.071617,144,median
+speed,Local,5,Inkling IQ4 NL,"Inkling low, mrfakename IQ4_NL",138,144,assignments,30.310117,144,median
+speed,Local,6,Inkling low,Inkling low,140,144,assignments,31.998399,144,median
+speed,Local,7,Inkling Q4 XL,"Inkling low, mrfakename UD-Q4_K_XL",142,144,assignments,32.156573,144,median
+speed,Local,8,Inkling XL 16K,"Inkling low, mrfakename UD-Q4_K_XL, 16K cap (control)",141,144,assignments,34.053874,144,median
+speed,Local,9,Qwen4 Q3 d8,Qwen4 Q3 Basalt d8,137,144,assignments,34.642746,144,median
+speed,Local,10,Qwen4 Q5 d8,Qwen4 Q5 Basalt d8,142,144,assignments,37.499756,144,median
+speed,Local,11,Qwen4 MTP 8K,"Qwen4 Q3 llama.cpp MTP3, 8,192 cap",139,144,assignments,40.176160,144,median
+speed,Cloud,1,GPT-6.2 Sol,gpt-6.2-sol,26,26,checks,10.730000,5,median
+speed,Cloud,2,GPT-6.3 Astra,gpt-6.3-astra,26,26,checks,11.970000,5,median
+speed,Cloud,3,Astra 900K,gpt-6.3-astra-900k,26,26,checks,13.280000,5,median
+speed,Cloud,4,GPT-6.1 Terra,gpt-6.1-terra,26,26,checks,13.750000,5,median
+speed,Cloud,5,Opus 5.6,claude-opus-5-6,26,26,checks,13.840000,5,median
+speed,Cloud,6,Sonnet 5.6,claude-sonnet-5-6,26,26,checks,14.750000,5,median
+speed,Cloud,7,Opus 5.5,claude-opus-5-5,26,26,checks,20.840000,5,median
+speed,Cloud,8,Carbon Med,gemini-4-carbon-medium,26,26,checks,28.320000,5,median
+speed,Cloud,9,Hydrogen High,gemini-4-hydrogen-high,26,26,checks,36.620000,5,median
+speed,Cloud,10,Neon High,gemini-4-neon-high,26,26,checks,98.600000,5,median
+speed,Cloud,11,Orch. Neon,Orchestrator (Neon),26,26,checks,199.860000,5,median

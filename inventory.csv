@@ -1,6 +1,6 @@
 file,data_rows_if_csv,bytes
 METHODOLOGY.md,,9534
-README.md,,5044
+README.md,,5539
 assets/calli-01-network-stopwatch.jpg,,646573
 assets/calli-02-linus-review.jpg,,665982
 assets/calli-03-network-audio.jpg,,568361
@@ -51,7 +51,14 @@ hive-matrix/evidence/M/report.md,,14307
 hive-matrix/evidence/N/findings.csv,36,17364
 hive-matrix/evidence/N/report.md,,16370
 hive-matrix/findings.csv,992,522163
-results/README.md,,7553
+rankings/01-overall.jpg,,652789
+rankings/02-ltt-build.jpg,,625532
+rankings/03-review.jpg,,606917
+rankings/04-evidence.jpg,,681158
+rankings/05-speed.jpg,,673762
+rankings/README.md,,7146
+rankings/standings.csv,122,10890
+results/README.md,,7602
 results/atlas/atlas-measurements.csv,4,721
 results/atlas/card-detail.csv,24,1383
 results/atlas/card-trial.csv,6,294
