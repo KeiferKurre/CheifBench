@@ -32,6 +32,49 @@ const assert = require("node:assert/strict"),
     };
     await go("battle");
     await snap("battle");
+    const counts = await p.evaluate(() => {
+      const counts = [];
+      for (const list of [localList(), cloudList()]) {
+        let pairs = 0;
+        for (let i = 0; i < list.length; i++)
+          for (const b of list.slice(i + 1)) {
+            const a = list[i],
+              data = duel(a, b, !a.local);
+            if (a.local) {
+              const ca = D.jobs.filter((j) => j.setup === a.id).length,
+                cb = D.jobs.filter((j) => j.setup === b.id).length;
+              if (
+                data.length !== Math.min(ca, cb) ||
+                ![38, 144].includes(data.length)
+              )
+                throw Error(a.id + " / " + b.id);
+              for (const [r, key] of [
+                [a, "a"],
+                [b, "b"],
+              ]) {
+                const expected = (data.length === 38 ? D.screen : D.full).find(
+                  (x) => x.Setup === r.name,
+                ).Accepted;
+                if (sum(data, (x) => x[key]) + "/" + data.length !== expected)
+                  throw Error("score mismatch: " + r.id);
+              }
+            } else if (
+              data.length !== 5 ||
+              sum(data, (x) => x.n) !== 26 ||
+              sum(data, (x) => x.a) !== 26 ||
+              sum(data, (x) => x.b) !== 26
+            )
+              throw Error("cloud coverage");
+            pairs++;
+          }
+        counts.push(pairs);
+      }
+      return counts;
+    });
+    console.log("Distinct local and hosted pairs:", counts);
+    await p.check("#delta");
+    assert.equal(await p.locator("#ledger tbody tr").count(), 4);
+    await p.uncheck("#delta");
     assert.equal(await p.locator("#ledger tr").count(), 145);
     assert.match(await text(), /142\/144/);
     assert.equal(
@@ -76,12 +119,31 @@ const assert = require("node:assert/strict"),
     assert.match(await text(), /0\.309/);
     await p.fill("#api", "-8");
     assert.match(await text(), /nonnegative/);
+    await p.selectOption("#unit", "custom");
+    await p.fill("#api", "1.65");
+    await p.fill("#attempts", "5");
+    await p.fill("#passes", "3");
+    assert.match(await text(), /0\.550000/);
+    await p.fill("#passes", "0");
+    assert.match(await text(), /Undefined/);
     await go("reports");
     assert.match(await text(), /plugins/);
+    await p.selectOption("#report", "c0");
+    await p.waitForFunction(
+      () =>
+        location.hash === "#arena/reports/c0" &&
+        document
+          .querySelector("#arena")
+          .innerText.includes("provider hardware"),
+    );
     await go("history");
     assert.match(await text(), /driver/i);
+    await p.selectOption("#newer", "q5b");
+    assert.match(await text(), /2 gained · 2 lost/);
     await go("misses");
     assert.match(await text(), /blind22/);
+    await p.selectOption("#caseFilter", "q5b");
+    assert.equal(await p.locator("#rejects tbody tr").count(), 2);
     await go("submit");
     assert.match(await text(), /verify/);
     for (const width of [320, 390, 768, 1024, 1360]) {
@@ -98,6 +160,12 @@ const assert = require("node:assert/strict"),
         "submit",
       ]) {
         await go(s);
+        if (process.env.ILLUSTRATED === "1")
+          await p.evaluate(async () => {
+            const im = document.querySelector("img.portrait");
+            await im.decode();
+            if (!im.naturalWidth) throw Error("missing art");
+          });
         assert.ok(
           await p.evaluate(
             () => document.documentElement.scrollWidth <= innerWidth,
