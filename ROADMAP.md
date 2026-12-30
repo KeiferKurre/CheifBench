@@ -2,7 +2,9 @@
 
 [Current release](CHANGELOG.md) · [Request a benchmark](https://github.com/KeiferKurre/CheifBench/issues/new?template=request.yml) · [Discuss methods](https://github.com/KeiferKurre/CheifBench/discussions)
 
-## Now · v1.1
+## Now · v1.2
+
+- [Qwen4 budget sweep](budget/README.md): compare generation caps and reasoning modes on the original Code Duel tasks.
 
 - Inspect [Code Duel 01](coding/README.md): matched, single-turn coding on fresh assignments with repeated attempts, per-task intervals and a common sandbox grader.
 

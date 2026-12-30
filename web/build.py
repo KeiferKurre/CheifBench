@@ -48,6 +48,7 @@ def load():
     data['relay']['prompt']=read('../challenge/packet.txt')
     data['engines']={k:cfg.get('case') or cfg['kind'] for k,cfg in configs.items()}
     data['duel']={key:json.loads(read('../coding/'+file+'.json')) for key,file in [('rows','receipts'),('summary','summary'),('prompts','prompts')]}
+    data['budget']={key:json.loads(read('../budget/'+file+'.json')) for key,file in [('rows','receipts'),('summary','summary')]}
     return data
 
 def build(out,plain=True):
