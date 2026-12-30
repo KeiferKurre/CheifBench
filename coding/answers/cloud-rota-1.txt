@@ -1,0 +1,60 @@
+```python
+def solve(data):
+    travel, jobs = data
+    jobs = sorted(jobs, key=lambda j: j[1])
+    n = len(jobs)
+    size = 1 << n
+
+    # Each feasible set is built in chronological order.
+    # Entry: (negated value, negated count, ids), so smaller is better.
+    keys = [None] * size
+    keys[0] = (0, 0, [])
+    sets = [(0, None, None)]
+    for i, (ident, start, end, site, value) in enumerate(jobs):
+        bit = 1 << i
+        added = []
+        for mask, last_end, last_site in sets:
+            if last_end is not None:
+                if start - last_end < (travel if site != last_site else 0):
+                    continue
+            v, c, ids = keys[mask]
+            new = mask | bit
+            keys[new] = (v - value, c - 1, ids + [ident])
+            added.append((new, end, site))
+        sets += added
+
+    # best[m] is the best feasible set contained in m.
+    best = keys[:]
+    for mask in range(1, size):
+        current = best[mask]
+        rest = mask
+        while rest:
+            low = rest & -rest
+            rest -= low
+            other = best[mask - low]
+            if current is None or other < current:
+                current = other
+        best[mask] = current
+
+    full = size - 1
+    result = None
+    top_value = top_count = 0
+    for mask, _, _ in sets:
+        v, c, ids = keys[mask]
+        w, d, other = best[full ^ mask]
+        v += w
+        c += d
+        if (
+            result is None
+            or v < top_value
+            or (v == top_value and (
+                c < top_count
+                or (c == top_count and ids < result[0])
+            ))
+        ):
+            top_value = v
+            top_count = c
+            result = (ids, other)
+
+    return [-top_value, result[0], result[1][:]]
+```

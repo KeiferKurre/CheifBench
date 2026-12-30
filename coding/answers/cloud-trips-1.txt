@@ -1,0 +1,24 @@
+def solve(data):
+    origin, destination, earliest, latest, transfer, legs = data
+    if origin == destination:
+        return [0, earliest, []]
+    best = None
+    path = []
+
+    def search(station, ready, total, saving):
+        nonlocal best
+        for leg_id, start, end, depart, arrive, fare in legs:
+            if start != station or depart < ready or arrive > latest:
+                continue
+            new_total = total + fare
+            new_saving = max(saving, fare - fare // 2)
+            path.append(leg_id)
+            if end == destination:
+                candidate = [new_total - new_saving, arrive, path.copy()]
+                if best is None or candidate < best:
+                    best = candidate
+            search(end, arrive + transfer, new_total, new_saving)
+            path.pop()
+
+    search(origin, earliest, 0, 0)
+    return best if best is not None else []

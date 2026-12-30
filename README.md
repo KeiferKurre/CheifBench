@@ -6,11 +6,15 @@
   <a href="hive-matrix/README.md"><img src="assets/hive-matrix.jpg" width="32%" alt="Hive Matrix: explore 14 studies"></a>
 </p>
 
-CheifBench tests what AI models and agents can finish, how long they take, and where they fail. **[Open the leaderboard](https://keiferkurre.github.io/CheifBench/)** to compare setups, or follow the results below back to the individual assignments. Local and cloud runs use different tests, so we rank them separately.
+CheifBench tests what AI models and agents can finish, how long they take, and where they fail. **[Open the leaderboard](https://keiferkurre.github.io/CheifBench/)** to compare setups, or follow the results below back to the individual assignments. The historical local and cloud leagues use different tests. Code Duel compares both on the same assignments, separately from those rankings.
 
 [Top 5](rankings/README.md) · [Model Atlas](results/README.md) · [Hive Matrix](hive-matrix/README.md) · [Test methods](METHODOLOGY.md) · [Hardware & drivers](environment/README.md)
 
-## [Hive Arena](https://keiferkurre.github.io/CheifBench/#arena/team) · v1.0
+## [Code Duel 01 · local vs cloud](https://keiferkurre.github.io/CheifBench/#arena/coding)
+
+**Claude Sonnet passed 12/12; local Qwen4 passed 3/12.** Both solved inventory replay. Qwen reached its generation limit without returning code on all nine other attempts. The two routes received identical tasks but had different generation budgets. [Inspect the paired outcomes](coding/README.md) · [Frozen protocol](coding/PROTOCOL.md) · [Exact prompts](coding/prompts.json) · [Replay the grading](coding/README.md#verify-offline)
+
+## [Hive Arena](https://keiferkurre.github.io/CheifBench/#arena/team) · v1.1
 
 <a href="https://keiferkurre.github.io/CheifBench/#arena/team"><img src="web/media/queen.webp" width="32%" alt="Hive Arena"></a> <a href="https://keiferkurre.github.io/CheifBench/#arena/gpu"><img src="web/media/gamer.webp" width="32%" alt="GPU finder"></a> <a href="https://keiferkurre.github.io/CheifBench/#arena/cost"><img src="web/media/finance.webp" width="32%" alt="Cost calculator"></a>
 

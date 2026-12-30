@@ -1,0 +1,177 @@
+{
+  "pairs": 12,
+  "tasks": {
+    "stock": {
+      "local": {
+        "passes": 3,
+        "interval_pct": [
+          43.9,
+          100
+        ],
+        "distinct_sources": 1
+      },
+      "cloud": {
+        "passes": 3,
+        "interval_pct": [
+          43.9,
+          100
+        ],
+        "distinct_sources": 3
+      }
+    },
+    "slots": {
+      "local": {
+        "passes": 0,
+        "interval_pct": [
+          0.0,
+          56.1
+        ],
+        "distinct_sources": 1
+      },
+      "cloud": {
+        "passes": 3,
+        "interval_pct": [
+          43.9,
+          100
+        ],
+        "distinct_sources": 3
+      }
+    },
+    "trips": {
+      "local": {
+        "passes": 0,
+        "interval_pct": [
+          0.0,
+          56.1
+        ],
+        "distinct_sources": 1
+      },
+      "cloud": {
+        "passes": 3,
+        "interval_pct": [
+          43.9,
+          100
+        ],
+        "distinct_sources": 3
+      }
+    },
+    "rota": {
+      "local": {
+        "passes": 0,
+        "interval_pct": [
+          0.0,
+          56.1
+        ],
+        "distinct_sources": 1
+      },
+      "cloud": {
+        "passes": 3,
+        "interval_pct": [
+          43.9,
+          100
+        ],
+        "distinct_sources": 3
+      }
+    }
+  },
+  "routes": {
+    "local": {
+      "model": "qwen4-35b-a3b",
+      "passes": 3,
+      "median_s": 122.301,
+      "completed": 12
+    },
+    "cloud": {
+      "model": "claude-sonnet-5-6",
+      "passes": 12,
+      "median_s": 3.938,
+      "completed": 12
+    }
+  },
+  "paired": [
+    {
+      "task": "stock",
+      "repeat": 1,
+      "local": 1,
+      "cloud": 1,
+      "cloud_minus_local": 0
+    },
+    {
+      "task": "slots",
+      "repeat": 1,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    },
+    {
+      "task": "trips",
+      "repeat": 1,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    },
+    {
+      "task": "rota",
+      "repeat": 1,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    },
+    {
+      "task": "stock",
+      "repeat": 2,
+      "local": 1,
+      "cloud": 1,
+      "cloud_minus_local": 0
+    },
+    {
+      "task": "slots",
+      "repeat": 2,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    },
+    {
+      "task": "trips",
+      "repeat": 2,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    },
+    {
+      "task": "rota",
+      "repeat": 2,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    },
+    {
+      "task": "stock",
+      "repeat": 3,
+      "local": 1,
+      "cloud": 1,
+      "cloud_minus_local": 0
+    },
+    {
+      "task": "slots",
+      "repeat": 3,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    },
+    {
+      "task": "trips",
+      "repeat": 3,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    },
+    {
+      "task": "rota",
+      "repeat": 3,
+      "local": 0,
+      "cloud": 1,
+      "cloud_minus_local": 1
+    }
+  ]
+}

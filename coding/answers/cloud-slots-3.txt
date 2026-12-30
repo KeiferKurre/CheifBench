@@ -1,0 +1,16 @@
+def solve(data):
+    finish, duration, step, quorum, calendars = data
+    free = []
+    for intervals in calendars:
+        minutes = set()
+        for start, end in intervals:
+            minutes.update(range(max(0, start), min(finish, end)))
+        free.append(minutes)
+
+    result = []
+    for start in range(0, finish - duration + 1, step):
+        needed = range(start, start + duration)
+        people = [i for i, minutes in enumerate(free) if minutes.issuperset(needed)]
+        if len(people) >= quorum:
+            result.append([start, people])
+    return result

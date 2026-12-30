@@ -1,0 +1,34 @@
+```python
+def solve(data):
+    best = {}
+    for i, rec in enumerate(data):
+        rid, rev, sku, minute, delta = rec[0], rec[1], rec[2], rec[3], rec[4]
+        cur = best.get(rid)
+        if cur is None or rev >= cur[0]:
+            best[rid] = (rev, i, sku, minute, delta)
+
+    survivors = []
+    for rid, val in best.items():
+        rev, i, sku, minute, delta = val
+        if delta is None:
+            continue
+        survivors.append((minute, rid, sku, delta))
+
+    survivors.sort(key=lambda x: (x[0], x[1]))
+
+    bal = {}
+    for _, _, sku, _ in survivors:
+        if sku not in bal:
+            bal[sku] = 0
+
+    rejected = []
+    for minute, rid, sku, delta in survivors:
+        nb = bal[sku] + delta
+        if nb >= 0:
+            bal[sku] = nb
+        else:
+            rejected.append(rid)
+
+    out = sorted([[s, b] for s, b in bal.items()], key=lambda x: x[0])
+    return [out, rejected]
+```

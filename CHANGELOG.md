@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1.0 · Code Duel 01 · 29 December 2026 (Central time)
+
+[Compare the paired attempts](https://keiferkurre.github.io/CheifBench/#arena/coding) or [verify the results offline](coding/README.md).
+
+- Four matched Python assignments with three single-turn attempts per route.
+- Published protocol, reference programs, frozen fixtures, separate validation implementations, raw answer text, and scoring scripts.
+- New Arena score sheet, per-task intervals, repeat differences and downloadable result card. The existing leagues and Relay 12 remain separate.
+
 ## v1.0.0 · 29 December 2026 (Central time)
 
 First tagged snapshot. [Explore the Arena](https://keiferkurre.github.io/CheifBench/#arena/team) or [run Relay 12](challenge/README.md).
