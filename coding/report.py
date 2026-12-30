@@ -31,6 +31,56 @@ def filename(r):
     return BASE / "answers" / f"{r['track']}-{r['task']}-{r['repeat']}.txt"
 
 
+INTERRUPTED = {"infrastructure", "quota", "identity", "cancelled"}
+
+
+def coverage(records):
+    tasks = load("prompts.json")["tasks"]
+    expected = {(t, k, i) for t in MODELS for k in tasks for i in range(1, 4)}
+    seen = set()
+    interrupted = []
+    for r in records:
+        key = (r["track"], r["task"], r["repeat"])
+        if key in seen or key not in expected or type(key[2]) != int:
+            raise ValueError("unexpected or repeated attempt")
+        seen.add(key)
+        if r["status"] in INTERRUPTED:
+            interrupted.append([*key, r["status"]])
+    return dict(
+        complete=not interrupted and seen == expected,
+        missing=sorted(expected - seen),
+        interrupted=interrupted,
+    )
+
+
+def paired(records):
+    pairs = []
+    index = {
+        (r["task"], r["repeat"], r["track"]): int(r["status"] == "pass")
+        for r in records
+        if r["status"] not in INTERRUPTED
+    }
+    for i in range(1, 4):
+        for task in load("prompts.json")["tasks"]:
+            a = index.get((task, i, "local"))
+            b = index.get((task, i, "cloud"))
+            if a is not None and b is not None:
+                pairs.append(
+                    dict(task=task, repeat=i, local=a, cloud=b, cloud_minus_local=b - a)
+                )
+    return pairs
+
+
+def replayable(row):
+    # A sandbox timeout is on a received answer. A client timeout has no answer.
+    return row["status"] not in INTERRUPTED and row["status"] != "client_timeout"
+
+
+def completed_median(rows):
+    times = [r["client_s"] for r in rows if replayable(r)]
+    return round(statistics.median(times), 4) if times else None
+
+
 def summarize(records):
     prompts = load("prompts.json")["tasks"]
     keys = {(t, k, i) for t in MODELS for k in prompts for i in range(1, 4)}
@@ -46,9 +96,24 @@ def summarize(records):
         if (
             datetime.fromisoformat(r["start_utc"]).tzinfo is None
             or type(r["client_s"]) not in (int, float)
-            or not (0 < r["client_s"] < 181)
+            or not math.isfinite(r["client_s"])
+            or r["client_s"] <= 0
         ):
             raise ValueError("invalid timing")
+        if r["status"] == "client_timeout":
+            if (
+                r["finish"] != "client_timeout"
+                or r["client_s"] < 180
+                or r["answer_bytes"] != 0
+                or r["answer_sha256"] != digest(b"")
+                or r["passed"] != 0
+                or r["total"] != 64
+                or r["first_miss"] is not None
+            ):
+                raise ValueError("invalid client timeout")
+            continue
+        if r["finish"] == "client_timeout":
+            raise ValueError("timeout mislabeled")
         ans = filename(r).read_bytes()
         if len(ans) != r["answer_bytes"] or digest(ans) != r["answer_sha256"]:
             raise ValueError("answer mismatch")
@@ -71,6 +136,7 @@ def summarize(records):
     if seen != keys:
         raise ValueError("incomplete run")
     results = {"pairs": len(keys) // 2, "tasks": {}, "routes": {}}
+    results["paired"] = paired(records)
     for k in prompts:
         results["tasks"][k] = {}
         for t in MODELS:
@@ -86,20 +152,24 @@ def summarize(records):
         results["routes"][t] = dict(
             model=model,
             passes=sum(r["status"] == "pass" for r in part),
-            median_s=round(statistics.median(r["client_s"] for r in part), 4),
+            median_s=completed_median(part),
+            completed=sum(map(replayable, part)),
         )
     return results
 
 
 if __name__ == "__main__":
     data = load()
+    if sys.argv[1:] == ["--coverage"] or not coverage(data)["complete"]:
+        print(json.dumps(coverage(data), indent=2))
+        sys.exit(0 if coverage(data)["complete"] else 2)
     result = summarize(data)
     if sys.argv[1:] == ["--replay"]:
         import grade
 
-        for r in data:
+        for r in filter(replayable, data):
             scored = grade.score(r["task"], filename(r).read_bytes().decode())
             if any(r[k] != v for k, v in scored.items()):
                 sys.exit("Replay mismatch: " + filename(r).name)
-        print("Replayed", len(data), "responses", file=sys.stderr)
+        print("Replayed", sum(map(replayable, data)), "responses", file=sys.stderr)
     print(json.dumps(result, indent=2))

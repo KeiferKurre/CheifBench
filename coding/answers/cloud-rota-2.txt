@@ -1,0 +1,47 @@
+def solve(data):
+    travel, jobs = data
+    jobs = sorted(jobs, key=lambda j: (j[1], j[2], j[0]))
+    n = len(jobs)
+    ok = []
+    for a in jobs:
+        bits = 0
+        for k, b in enumerate(jobs):
+            if b[1] >= a[2] + (travel if a[3] != b[3] else 0):
+                bits |= 1 << k
+        ok.append(bits)
+
+    size = 1 << n
+    # info[mask] = (-value, -count, ids) for feasible masks, else None
+    info = [None] * size
+    info[0] = (0, 0, [])
+    best = [info[0]] * size
+    for m in range(1, size):
+        h = m.bit_length() - 1
+        rest = m ^ (1 << h)
+        prev = info[rest]
+        top = None
+        if prev is not None and (not rest or ok[rest.bit_length() - 1] >> h & 1):
+            job = jobs[h]
+            top = info[m] = (prev[0] - job[4], prev[1] - 1, prev[2] + [job[0]])
+        x = m
+        while x:
+            low = x & -x
+            x ^= low
+            cand = best[m ^ low]
+            if top is None or cand < top:
+                top = cand
+        best[m] = top
+
+    full = size - 1
+    result = None
+    for m, a in enumerate(info):
+        if a is None:
+            continue
+        b = best[full ^ m]
+        value = a[0] + b[0]
+        if result is not None and value > result[0]:
+            continue
+        cand = (value, a[1] + b[1], a[2], b[2])
+        if result is None or cand < result:
+            result = cand
+    return [-result[0], list(result[2]), list(result[3])]

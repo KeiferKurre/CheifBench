@@ -93,6 +93,21 @@ const assert = require("node:assert/strict"),
     await go("coding");
     assert.equal(await p.locator("#ledger tbody tr").count(), 12);
     assert.equal(await p.locator("#code-scores tbody tr").count(), 4);
+    assert.equal(await p.locator("#repeat-delta tbody td").count(), 16);
+    assert.ok(
+      await p.evaluate(() =>
+        D.duel.summary.paired.every((pair) => {
+          const rows = D.duel.rows.filter(
+            (x) => x.task === pair.task && x.repeat === pair.repeat,
+          );
+          return (
+            pair.cloud_minus_local ===
+            Number(rows.find((x) => x.track === "cloud").status === "pass") -
+              Number(rows.find((x) => x.track === "local").status === "pass")
+          );
+        }),
+      ),
+    );
     assert.equal(await p.locator("#attempts-log tbody tr").count(), 24);
     assert.match(await text(), /Wilson/);
     assert.match(await text(), /4,096 tokens/);

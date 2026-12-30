@@ -285,6 +285,17 @@ async function share(names, scores, total, label, summary, pic) {
     );
   });
   ink(summary, 598, 26);
+  if (route()[0] === "coding") {
+    const empty = D.duel.rows.filter(
+      (r) => r.track === "local" && r.finish === "length" && !r.answer_bytes,
+    ).length;
+    ink(
+      `${empty} local runs hit the 4,096-token limit with no code. Cloud cap unknown.`,
+      642,
+      23,
+      "#ffcf78",
+    );
+  }
   ink("DEC 2026   /   v1.1.0", 689, 21, "#bfabff");
   ink("keiferkurre.github.io/CheifBench/", 744, 29);
   const a = document.createElement("a");
@@ -319,11 +330,13 @@ function coding(node) {
   const perTask = (x) => `${x.passes}/3 · ${x.interval_pct.join("–")}%`;
   const capNote = ["local", "cloud"]
     .map((t) => {
-      const group = rows.filter((r) => r.track === t && r.finish === "length");
+      const group = rows.filter(
+        (r) => r.track === t && ["length", "max_tokens"].includes(r.finish),
+      );
       return `${t}: ${group.length} hit the limit, ${group.filter((r) => r.answer_bytes === 0).length} with no code`;
     })
     .join(" · ");
-  const explanation = `Only 64/64 checks earns a pass. Median client time: ${local.median_s.toFixed(2)}s local vs ${cloud.median_s.toFixed(2)}s hosted. Local generation was capped at 4,096 tokens including reasoning; the cloud cap was undisclosed. Finish reports — ${capNote}. Not a model speed ranking.`;
+  const explanation = `Only 64/64 checks earns a pass. Median client time: ${local.median_s == null ? "n/a" : local.median_s.toFixed(2) + "s"} local vs ${cloud.median_s == null ? "n/a" : cloud.median_s.toFixed(2) + "s"} hosted. Local generation was capped at 4,096 tokens including reasoning; the cloud cap was undisclosed. Finish reports — ${capNote}. Not a model speed ranking.`;
   node.innerHTML = `<div class="strip"><h2>01 · Matched Python assignments</h2><a href="#arena/relay">Original Relay 12 pilot →</a></div>
  <div id="scoreline"></div>
  <section id="code-scores"><h2>How often did the code work?</h2>
@@ -335,6 +348,22 @@ function coding(node) {
      perTask(v.local),
      perTask(v.cloud),
      v.local.distinct_sources + " / " + v.cloud.distinct_sources,
+   ]),
+ )}</section>
+ <section id="repeat-delta"><h2>Pass difference by repeat</h2><p>Cloud minus local on the same job. +1 means only hosted passed, −1 means only local passed, and 0 means both had the same verdict.</p>${grid(
+   ["Job", "Run 1", "Run 2", "Run 3"],
+   Object.entries(titles).map(([key, name]) => [
+     name,
+     ...[1, 2, 3].map((i) => {
+       const p = summary.paired.find(
+         (row) => row.task === key && row.repeat === i,
+       );
+       return p.cloud_minus_local > 0
+         ? "+1"
+         : p.cloud_minus_local < 0
+           ? "−1"
+           : "0";
+     }),
    ]),
  )}</section>
  <details id="attempts-log"><summary>Attempt log · checks, timing and failures</summary>
@@ -355,7 +384,7 @@ function coding(node) {
      r.repeat,
      r.track,
      r.passed + "/" + r.total,
-     r.finish === "length" && r.answer_bytes === 0
+     ["length", "max_tokens"].includes(r.finish) && r.answer_bytes === 0
        ? "Limit · no code"
        : r.status,
      r.first_miss ?? "—",

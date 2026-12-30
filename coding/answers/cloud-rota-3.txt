@@ -1,0 +1,44 @@
+def solve(data):
+    travel, jobs = data
+    jobs = sorted(jobs, key=lambda j: j[1])
+    n = len(jobs)
+    size = 1 << n
+    # entries are (-value, -count, ids) for feasible single-technician sets
+    own = [None] * size
+    own[0] = (0, 0, ())
+    for h in range(n):
+        ident, start, end, site, value = jobs[h]
+        bit = 1 << h
+        for rest in range(bit):
+            prev = own[rest]
+            if prev is None:
+                continue
+            if rest:
+                last = jobs[rest.bit_length() - 1]
+                if start - last[2] < (travel if last[3] != site else 0):
+                    continue
+            own[rest | bit] = (prev[0] - value, prev[1] - 1, prev[2] + (ident,))
+    best = own[:]
+    for mask in range(1, size):
+        current = best[mask]
+        bits = mask
+        while bits:
+            low = bits & -bits
+            other = best[mask ^ low]
+            if current is None or other < current:
+                current = other
+            bits ^= low
+        best[mask] = current
+    full = size - 1
+    answer = (0, 0, (), ())
+    for mask, a in enumerate(own):
+        if a is None:
+            continue
+        b = best[full ^ mask]
+        value = a[0] + b[0]
+        if value > answer[0]:
+            continue
+        candidate = (value, a[1] + b[1], a[2], b[2])
+        if candidate < answer:
+            answer = candidate
+    return [-answer[0], list(answer[2]), list(answer[3])]

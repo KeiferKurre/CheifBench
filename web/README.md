@@ -19,3 +19,7 @@ The rankings are taken directly from `rankings/standings.csv`. Screen order come
 Font sources: Fontsource variable Manrope and Space Grotesk Latin subsets. Their OFL notices are in `media` and in both pages via Font licenses.
 
 Run `node web/arena-test.cjs` with the same NODE_PATH, file argument and optional SHOTS directory to test comparisons, share cards, team filters, hardware, cost scenarios, history and responsive layouts. Use a different screenshot directory for each edition. Run `python3 challenge/test_runner.py` to check the offline scorer.
+
+## Code Duel
+
+Run `python3 coding/test_report.py` at repository root before building. The site embeds the prompts, sanitized attempt ledger and paired summary from `coding/`. It does not embed or execute the model-written Python. The illustrated edition links back to the frozen protocol and replay instructions. Run the browser suites against both editions; verify the Code Duel card and the original Relay 12 independently.
