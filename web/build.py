@@ -40,6 +40,13 @@ def load():
         with (repo/source).open(newline='',encoding='utf8') as f:data['library'][key]=list(csv.reader(f))
     data['retrieval']=read('../results/language/rerankers.md');data['nlp']=read('../results/language/RESULTS.md')
     data['pocket']=read('../results/speech/Pocket.md');data['notes']=read('../results/README.md')
+    data['repairs']=rows('results/repair/configurations.csv')
+    data['duos']=rows('results/atlas/review-pairs.csv')
+    data['swarm']=rows('results/team/Screen.csv')
+    data['relay']={k:json.loads(read('../challenge/'+k+'.json')) for k in ('local','cloud','key')}
+    data['relay']['questions']=read('../challenge/packet.txt').splitlines()[1:]
+    data['relay']['prompt']=read('../challenge/packet.txt')
+    data['engines']={k:cfg.get('case') or cfg['kind'] for k,cfg in configs.items()}
     return data
 
 def build(out,plain=True):
@@ -59,9 +66,9 @@ def build(out,plain=True):
         raise SystemExit('Non-public data detected; review source')
     payload=b64(gzip.compress(raw.encode(),mtime=0))
     art={} if plain else {f.stem:'data:image/webp;base64,'+b64(f.read_bytes()) for f in sorted(media.glob('*.webp'))}
-    style=read('style.css')
+    style=read('style.css')+'\n'+read('arena.css')
     for f in media.glob('*.woff2'):style=style.replace('@@'+f.stem+'@@',b64(f.read_bytes()))
-    page=read('shell.html').replace('@@style@@',style).replace('@@payload@@',payload).replace('@@art@@',json.dumps(art)).replace('@@app@@',read('app.js'))
+    page=read('shell.html').replace('@@style@@',style).replace('@@payload@@',payload).replace('@@art@@',json.dumps(art)).replace('@@app@@',read('app.js')+'\n'+read('arena.js'))
     if plain:
         page=page.replace('https://github.com/KeiferKurre/CheifBench','#lab').replace('img-src data:',"img-src 'none'")
         if 'data:image/' in page or 'const ART={};' not in page:raise SystemExit('Unexpected art in release')

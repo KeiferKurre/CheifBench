@@ -26,7 +26,7 @@ Each table is a separate view, often of the same work. The field guide includes 
 |---|---:|---|---|
 | [Field guide](atlas/field-guide.csv) | 90 | Compare within a task. Rows describe routes or setups, not unique weights. Guided observations and smoke tests are not benchmarks. | Per row |
 | [Full 144](atlas/full-144.csv) | 14 | RTX-3090 · Dec 23 onward · Repeated assignments on one RTX 3090. Includes the 38-task screen. Handoffs measure keeping good work intact, not repairing broken code. GPU Wh excludes the host. Rate = accepted assignments per active hour. New rows: rounded telemetry; blank cap means unknown. | D X R |
-| [Screen 38](atlas/screen-38.csv) | 42 | RTX-3090 · Dec 23 onward · Same ten builds, twenty reviews and eight long audits. No handoff test. Check output cap and shell versus normal tools before comparing. GPU Wh excludes the host. Rate = accepted assignments per active hour. New rows: rounded telemetry; blank cap means unknown. | D X R |
+| [Screen 38](atlas/screen-38.csv) | 42 | RTX-3090 · Dec 23 onward · Same ten builds, twenty reviews and eight long audits. No handoff test. Check output cap and shell versus normal tools before comparing. GPU Wh excludes the host. Rate = accepted assignments per active hour. New rows: rounded telemetry. Heretic’s 4,096 cap comes from both [phase records](league/phases.csv) and its [preset](../environment/league-presets.json). | D X R |
 | [Screen exceptions](atlas/screen-exceptions.csv) | 6 | Historical partial or interrupted screens, not ranks. Completed screens appear only in Screen 38. | X D |
 
 ### Hosted and field trials

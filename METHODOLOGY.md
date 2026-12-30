@@ -56,4 +56,10 @@ The [historical dictionary](hive-matrix/03-evidence/README.md) specifies externa
 
 ## Scope of this release
 
-This is a results archive, not a runnable harness. It contains sanitized measurements, study protocols and supporting evidence. It omits image-generation workflows, account inventories, private prompts, transcripts, audio, source repositories, weights, provider receipts and planned experiments as scores. No leaderboard substitutes for a controlled retest on a changed setup.
+The historical campaigns are results archives, not runnable harnesses. The separate [Relay 12 pilot](challenge/README.md) includes its own public packet and offline scorer. It contains sanitized measurements, study protocols and supporting evidence. It omits image-generation workflows, account inventories, private prompts, transcripts, audio, source repositories, weights, provider receipts and planned experiments as scores. No leaderboard substitutes for a controlled retest on a changed setup.
+
+## Arena comparisons
+
+Local comparisons intersect phase, kind, task and seed. Cap, engine, parallelism, review pipeline and sampling can differ. Only the common rows enter both denominators. Hosted comparisons use complete routes and matching packet names and check denominators. Counts do not identify which individual checks passed. The Strix Halo screen uses the two outcomes on each shared row. Its separate reviewer table counts lost passes as before + rescues − after. Neither trial is combined with another leaderboard.
+
+Report cards select the highest acceptance fraction, then largest sample. They describe observed roles, not confidence bounds. GPU lookup filters the tested machine classes by stated memory and shows sampled free memory, not minimum VRAM. History distinguishes models, phases, presets, dated repair builds and system inventory. Unmeasured driver changes have no inferred effect. Cost per pass = (sum of sampled GPU Wh × tariff / 1,000 + entered total fees) / accepted. Include all trials in the numerator. Zero passes yields no finite estimate.

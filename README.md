@@ -10,6 +10,16 @@ CheifBench tests what AI models and agents can finish, how long they take, and w
 
 [Top 5](rankings/README.md) · [Model Atlas](results/README.md) · [Hive Matrix](hive-matrix/README.md) · [Test methods](METHODOLOGY.md) · [Hardware & drivers](environment/README.md)
 
+## [Hive Arena](https://keiferkurre.github.io/CheifBench/#arena/team) · v1.0
+
+<a href="https://keiferkurre.github.io/CheifBench/#arena/team"><img src="web/media/queen.webp" width="32%" alt="Hive Arena"></a> <a href="https://keiferkurre.github.io/CheifBench/#arena/gpu"><img src="web/media/gamer.webp" width="32%" alt="GPU finder"></a> <a href="https://keiferkurre.github.io/CheifBench/#arena/cost"><img src="web/media/finance.webp" width="32%" alt="Cost calculator"></a>
+
+**Same score, different misses.** Solo and team each passed 35/38, but six assignments changed hands. [See the differences](https://keiferkurre.github.io/CheifBench/#arena/team) or [pit two setups against each other](https://keiferkurre.github.io/CheifBench/#arena/battle) and save the result as a PNG.
+
+[GPU finder](https://keiferkurre.github.io/CheifBench/#arena/gpu) · [Cost per pass](https://keiferkurre.github.io/CheifBench/#arena/cost) · [Report cards](https://keiferkurre.github.io/CheifBench/#arena/reports) · [Run history](https://keiferkurre.github.io/CheifBench/#arena/history) · [Hall of Shame](https://keiferkurre.github.io/CheifBench/#arena/misses)
+
+**Local vs cloud:** [Relay 12](challenge/README.md) put one identical synthetic packet to both routes. It’s separate from the coding standings. [Run it yourself](challenge/README.md#run-on-your-own-setup) · [Submit a result](https://github.com/KeiferKurre/CheifBench/issues/new?template=run.yml) · [Request a test](https://github.com/KeiferKurre/CheifBench/issues/new?template=request.yml) · [Discuss](https://github.com/KeiferKurre/CheifBench/discussions) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+
 ## Five findings from the lab
 
 ### 01 · What a tie hides

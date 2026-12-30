@@ -1,6 +1,8 @@
 file,data_rows_if_csv,bytes
-METHODOLOGY.md,,9534
-README.md,,5467
+CHANGELOG.md,,934
+METHODOLOGY.md,,10733
+README.md,,7126
+ROADMAP.md,,1409
 assets/calli-01-network-stopwatch.jpg,,646573
 assets/calli-02-linus-review.jpg,,665982
 assets/calli-03-network-audio.jpg,,568361
@@ -10,8 +12,16 @@ assets/hive-matrix.jpg,,88330
 assets/league.svg,,22475
 assets/model-atlas.jpg,,95272
 assets/scientist-calli.jpg,,574731
+assets/social-preview.jpg,,194351
 assets/top-five.jpg,,88739
 assets/welcome.jpg,,391732
+challenge/README.md,,4977
+challenge/cloud.json,,460
+challenge/key.json,,167
+challenge/local.json,,477
+challenge/packet.txt,,1731
+challenge/run.py,,5686
+challenge/test_runner.py,,2449
 environment/README.md,,4932
 environment/league-presets.json,,12622
 environment/repair-cases.json,,4764
@@ -62,7 +72,7 @@ rankings/04-evidence.jpg,,681158
 rankings/05-speed.jpg,,673762
 rankings/README.md,,7146
 rankings/standings.csv,122,10890
-results/README.md,,7602
+results/README.md,,7704
 results/atlas/atlas-measurements.csv,4,721
 results/atlas/card-detail.csv,24,1383
 results/atlas/card-trial.csv,6,294
@@ -86,7 +96,7 @@ results/atlas/repair-modes.csv,53,5842
 results/atlas/repo-league.csv,6,726
 results/atlas/rerankers.csv,7,527
 results/atlas/review-pairs.csv,9,786
-results/atlas/screen-38.csv,42,3403
+results/atlas/screen-38.csv,42,3407
 results/atlas/screen-exceptions.csv,6,614
 results/atlas/selective-replay.csv,6,453
 results/atlas/sources.csv,36,2533

@@ -1,0 +1,23 @@
+{
+  "suite": "relay-12-v1",
+  "prompt_sha256": "88fc8b06adb4c9800a43ce0094671191b5a49ad9b54945a31a3851df3c40ed38",
+  "track": "cloud",
+  "model": "claude-sonnet-5-6",
+  "hardware": "Hosted / hardware undisclosed",
+  "duration_s": 3.312,
+  "answers": {
+    "A": "BYGR",
+    "B": "65",
+    "C": "MLJ",
+    "D": "9",
+    "E": "21",
+    "F": "dacb",
+    "G": "4",
+    "H": "118",
+    "I": "QSRP",
+    "J": "7",
+    "K": "00:44",
+    "L": "28"
+  },
+  "score": 12
+}

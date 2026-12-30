@@ -1,0 +1,13 @@
+Answer independently without tools. Return only a JSON object with keys A through L, all values strings. No markdown. Use decimal integers without units for counts and times. For ordered lists concatenate the labels without separators.
+A. In the stream R G R B B Y G R, list each label once in order of its last appearance (earliest last appearance first).
+B. An implementation accepts ages 18 through 65 inclusive; policy accepts 18 through 64 inclusive. Give the smallest nonnegative integer where they differ.
+C. A queue starts with JK. Append L; move the front to the back twice; delete the back; prepend M. Give the final queue from front to back.
+D. Jobs X, Y and Z take 6, 4 and 3 minutes. Two workers start X and Y at minute 0. Z waits for both. What minute does Z finish?
+E. Runs at 3, 6, 9, 12, 15 and 18 seconds have flags PASS, FAIL, PASS, PASS, FAIL and PASS respectively. Give the sum of times for all failed runs.
+F. Four files a,b,c,d must be copied. d precedes a and b; c follows a; b immediately follows c. Give the order in lowercase.
+G. Count overlapping occurrences of ANA in BANANANANA.
+H. State starts at 2. For each digit in 31415, add it to state and then double state if the new state is odd. Give the final state.
+I. Sort P,Q,R,S by descending score, then ascending time, then alphabetically. (score,time) pairs: P(8,4), Q(9,8), R(8,2), S(9,8). Give the order.
+J. Each box holds 7. There are 53 parts, of which 4 are discarded before packing. How many boxes are needed?
+K. A job starts at 23:47 UTC. It runs for 38 minutes, pauses for 7 minutes and runs for 12 more. Give the ending UTC time as HH:MM.
+L. A reviewer rescues 5 of 9 misses and loses 8 of 31 initial passes. Give the final count of passes.

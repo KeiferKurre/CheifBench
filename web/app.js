@@ -60,6 +60,7 @@ const logo = `<svg width="35" height="38" viewBox="0 0 36 40" aria-hidden="true"
 const repo = "https://github.com/KeiferKurre/CheifBench";
 const views = {
   board: ["Leaderboard", "trophy"],
+  arena: ["Arena", "grid"],
   hive: ["Hive Matrix", "hive"],
   lab: ["Lab notes", "lab"],
   hardware: ["Hardware", "chip"],
@@ -107,10 +108,11 @@ function art(key) {
 function mast() {
   const meta =
     {
+      arena: arenaMeta(),
       board: [
         "Benchmark report  /  Dec 2026",
         "Model <em>leaderboard</em>",
-        "Explore coding results from local hardware and cloud models.",
+        'Explore coding results or <a href="#arena/team">enter the Hive Arena →</a>',
         S.cat,
         [
           ["chip", collection("local").length, "local setups"],
@@ -153,7 +155,7 @@ function mast() {
         "Field guide",
         "Test <em>methods</em>",
         "Scoring rules, experiment design and the limits of each comparison.",
-        "review",
+        "overall",
         [],
       ],
     }[page] || null;
@@ -177,7 +179,7 @@ function render() {
         "",
       )}</nav><a href="${repo}" target="_blank" rel="noopener noreferrer" class="right btn git"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.57v-2.2c-3.24.7-3.92-1.36-3.92-1.36-.54-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.8 2.73 1.27 3.4.97.1-.75.41-1.27.75-1.56-2.59-.29-5.32-1.29-5.32-5.76 0-1.27.45-2.31 1.21-3.12-.12-.3-.53-1.49.12-3.08 0 0 .98-.32 3.21 1.19a11.14 11.14 0 0 1 5.85 0c2.23-1.51 3.21-1.19 3.21-1.19.65 1.59.24 2.78.12 3.08.76.81 1.21 1.85 1.21 3.12 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.16v3.21c0 .32.21.68.81.56A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub ${ico("arrow")}</a>`;
   $("#footer").innerHTML =
-    '<strong>CheifBench</strong> December 2026 snapshot <a class="right" href="#methods">Methodology</a><button data-credits>Font licenses</button>';
+    '<strong>CheifBench</strong> v1.0 · December 2026 <a class="right" href="#methods">Methodology</a><button data-credits>Font licenses</button>';
   if (model && page === "board" && !collection().some((r) => r.id === model)) {
     const known = collection("both", "overall").find((r) => r.id === model),
       screen = collection("local", "screen").some((r) => r.id === model);
@@ -198,6 +200,7 @@ function render() {
       ico("export") +
       " Standings CSV</button>";
   if (page === "board") board();
+  else if (page === "arena") arena();
   else if (page === "hive") hive();
   else if (page === "lab") lab();
   else guide();
@@ -249,9 +252,9 @@ function collection(track = S.track, cat = S.cat) {
     const title = r.card_label,
       subtitle = local
         ? cat === "screen"
-          ? name.slice(title.length).replace(/^, /, "") || `Cap ${raw.Cap}`
+          ? name.slice(title.length).replace(/^, /, "") || `Cap ${raw.Cap || "unreported"}`
           : name === title
-            ? `Cap ${raw.Cap}`
+            ? `Cap ${raw.Cap || "unreported"}`
             : name
                 .replace(/^Inkling low, /, "")
                 .replace("mrfakename ", "")
@@ -577,7 +580,7 @@ document.addEventListener("click", (e) => {
 });
 window.addEventListener("hashchange", () => {
   render();
-  if (!location.hash.includes("/"))
+  if (page === "arena" || !location.hash.includes("/"))
     window.scrollTo(0, location.hash === "#board" ? prevScroll : 0);
 });
 window.addEventListener("keydown", (e) => {
@@ -696,7 +699,7 @@ function profile(id) {
       ["Extended", full ? set.Accepted : "Not completed"],
       ["Hardware", "1 × RTX 3090"],
       ["Quantization", r.quant],
-      ["Output cap", set.Cap + " tokens"],
+      ["Output cap", set.Cap ? set.Cap + " tokens" : "Unreported"],
       ["Active time", set.Min + " min"],
       ["GPU energy", set["GPU Wh"] + " Wh"],
       ["Throughput", set.Rate + " passes/h"],
@@ -740,6 +743,7 @@ function profile(id) {
       ]) +
       `<h3>Packet history</h3><p class="note">One recorded trial per packet, not a time series. Hosted hardware and drivers were not disclosed.</p>${ps.map((p) => `<div class="packet"><span>${esc(p.Packet)}</span><span class="rail"><i style="width:${(100 * p.Seconds) / Math.max(...ps.map((k) => +k.Seconds))}%"></i></span><b>${p.Seconds}s</b><span>${p.Passed}/${p.Possible}</span></div>`).join("")}`;
   }
+  body += `<p><a class="btn" href="#arena/reports/${esc(id)}">Read report card ${ico("arrow")}</a></p>`;
   if (allRanks.length)
     body +=
       "<h3>Category results</h3>" +
