@@ -50,7 +50,8 @@ def build(out,plain=True):
         raise SystemExit('Only write directly to an unlinked regular file')
     data=load()
     media=web/'media'
-    for f in media.glob('*.woff2'):
+    # Preserve the release's license ordering across filesystem layouts.
+    for f in sorted(media.glob('*.woff2'),reverse=True):
         data[f.stem+'License']=f.with_suffix('.txt').read_text()
     data['publicEdition']=plain
     raw=json.dumps(data,ensure_ascii=False,separators=(',',':'))
