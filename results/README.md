@@ -8,6 +8,7 @@
 
 | Experiment | Evidence | What to look for |
 |---|---|---|
+| Overnight · 30 Dec | [Speech and CAD](overnight/README.md) · [Conditions](overnight/conditions.csv) · [CAD attempts](overnight/cad-attempts.csv) | Matched repeats only. Normal code completion is not a geometry pass. |
 | RTX 3090 league | [Assignments](league/assignments.csv) · [Phases](league/phases.csv) · [Presets](../environment/league-presets.json) | Join on `setup` and `phase`. Count each acceptance once. |
 | Single-card repair | [Profiles](repair/profiles.csv) · [Matched pairs](repair/matched-pairs.csv) · [Modes](repair/modes.csv) | Compare throughput only after checking accepted tasks. |
 | Repair audit | [Configurations](repair/configurations.csv) · [Attempts](repair/attempts.csv) · [Probes](repair/probes.csv) · [Totals](repair/summary.json) | Join on `cell`. Plans, interruptions and unrun rows are not completed tests. |

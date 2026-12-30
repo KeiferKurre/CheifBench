@@ -14,6 +14,13 @@ const modes = {
     "LTT",
     "Two setups. Only the assignments they actually shared.",
   ],
+  overnight: [
+    "Overnight tests",
+    "Speech <em>&amp; CAD</em>",
+    "evidence",
+    "Professor",
+    "Which recognizer kept the names? Did the generated trays meet the dimensions?",
+  ],
   headroom: [
     "Code Duel 03",
     "Token <em>headroom</em>",
@@ -130,6 +137,7 @@ function arena() {
   ({
     battle,
     team,
+    overnight,
     headroom,
     budget,
     coding,
@@ -326,7 +334,7 @@ async function share(names, scores, total, label, summary, pic) {
       23,
       "#ffcf78",
     );
-  ink("DEC 2026   /   v1.3.0", 689, 21, "#bfabff");
+  ink("DEC 2026   /   v1.4.0", 689, 21, "#bfabff");
   ink("keiferkurre.github.io/CheifBench/", 744, 29);
   const a = document.createElement("a");
   a.download = "CheifBench-" + route()[0] + ".png";
@@ -848,9 +856,141 @@ function reports(node, id) {
   $("#report").onchange = (e) =>
     (location.hash = "arena/reports/" + e.target.value);
 }
+function overnight(node, section, selection) {
+  const { speech, conditions, cad } = D.overnight;
+  const fmt = (n) => Number(n).toLocaleString("en-US");
+  const pct = (n, d, places = 1) => ((100 * n) / d).toFixed(places) + "%";
+  const fraction = (a, b) => fmt(a) + " / " + fmt(b);
+  const link = (file, label) => source("results/overnight/" + file, label);
+  const tabs = `<div class="strip"><h2>30 Dec 2026 · ${section === "cad" ? "PrintForge CAD" : "Speech recognition"}</h2><a href="#arena/overnight${section === "cad" ? "" : "/cad"}">${section === "cad" ? "Speech results" : "PrintForge CAD"} →</a></div>`;
+  if (section === "cad") {
+    const cpu = selection === "cpu",
+      track = cpu ? "cpu" : "gpu",
+      rows = cad.filter((r) => r.track === (cpu ? "CPU edit" : "GPU source"));
+    const total = sum(rows, (r) => r.matched_outputs),
+      hits = sum(rows, (r) => (cpu ? r.geometry_pass : r.finished));
+    node.innerHTML =
+      tabs +
+      `<div class="pick">${field(
+        "cad-track",
+        "Test track",
+        [
+          ["gpu", "GPU · source generation"],
+          ["cpu", "CPU · structured edits"],
+        ],
+        track,
+      )}</div>
+ <section id="night-cad" data-track="${track}"><div class="slab"><strong>${hits} of ${total}</strong><p>${cpu ? "responses passed every geometry check. All produced output, but none met the full tray specification." : "responses reached an end token. The other 20 reached the token cap. No geometry verdict is available for this track."}</p></div>
+ <p>${cpu ? "A 50 mm tray followed by an edit to 60 mm. The checker rejected 104 responses at the cavity, wall or floor check, and 66 at parsing or schema checks." : "Two independent tray widths, 50 and 60 mm. Ending a response normally does not show that the code builds, the part fits or the design is printable."}</p>
+ ${grid(
+   [
+     "Setup",
+     cpu ? "Valid geometry" : "Normal end",
+     "Median tokens",
+     "Median seconds",
+   ],
+   rows.map((r) => [
+     r.system,
+     fraction(cpu ? r.geometry_pass : r.finished, r.matched_outputs),
+     r.median_tokens,
+     (r.median_ms / 1000).toFixed(1),
+   ]),
+ )}</section>
+ <p class="fine">Qwen2.5-Coder-7B-Instruct alone or with one PrintForge adapter. Only complete five-way rounds shown. The full log has 266 GPU responses and 174 CPU responses. Different prompts, precision and caps make the two tracks unsuitable for a speed comparison.</p>
+ <p>${link("README.md", "Method & limitations")} · ${link("cad-attempts.csv", "440 responses · metrics only")}</p>`;
+    $("#cad-track").onchange = (e) =>
+      (location.hash = "arena/overnight/cad/" + e.target.value);
+    return;
+  }
+  const options = conditions.filter((c) => c.system === speech[0].system);
+  const chosen =
+    options.find((x) => x.condition === selection) ||
+    options.find((x) => x.condition === "distant");
+  const label = (k) =>
+    ({
+      room: "Room echo",
+      distant: "Distant voice",
+      background: "Background noise",
+      quiet: "Quiet speech",
+      hum: "Hum only",
+      clicks: "Clicks only",
+      "no-speech": "Noise only",
+      noise: "Noisy speech",
+      clean: "Clean speech",
+      pause: "Pause",
+      slow: "Slowed speech",
+      fast: "Sped-up speech",
+    })[k] ||
+    k.replace(/^snr(\d+)$/, "SNR $1 dB").replace(/^gap(\d+)$/, "Gap · $1 ms");
+  const control = chosen.group === "control",
+    detail = conditions.filter((c) => c.condition === chosen.condition);
+  node.innerHTML =
+    tabs +
+    `<p><b>Selective Whisper was the most accurate. Parakeet was the fastest.</b> Whisper ran on an RTX 3060 with vocabulary hints and a retry path. The other systems ran on CPU without those aids.</p>
+ <section id="night-core">${grid(
+   ["System", "Clean", "Noise", "Pause", "Names kept", "Warm median", "p95"],
+   speech.map((r) => [
+     r.system,
+     r.clean + "/64",
+     r.noise + "/64",
+     r.pause + "/64",
+     r.names + "/" + r.name_cases,
+     r.median_ms + " ms",
+     r.p95_ms + " ms",
+   ]),
+ )}</section>
+ <p class="fine">First run · exact transcripts and case-sensitive names on clean audio. Warm timing excludes the first clean decode. The same 64 synthetic English clips were reused throughout.</p>
+ <h2>Stress tests</h2>${grid(
+   [
+     "System",
+     "Exact transcripts",
+     "Exact %",
+     "Word error rate",
+     "Nonempty on controls",
+   ],
+   speech.map((r) => [
+     r.system,
+     fraction(r.stress_exact, r.speech_trials),
+     pct(r.stress_exact, r.speech_trials),
+     pct(r.stress_errors, r.stress_words, 2),
+     fraction(r.false_speech, r.controls),
+   ]),
+ )}
+ <p class="fine">The 124 stress rounds include speech and separate non-speech controls. A nonempty answer on a control counts even if it contains only punctuation. Fewer is better.</p>
+ <div class="pick">${field(
+   "condition",
+   "Inspect one condition",
+   options.map((r) => [r.condition, label(r.condition)]),
+   chosen.condition,
+ )}</div>
+ <section id="night-detail" data-condition="${chosen.condition}"><h2>${label(chosen.condition)}</h2>
+ ${
+   control
+     ? grid(
+         ["System", "Nonempty outputs", "Rate"],
+         detail.map((x) => [
+           x.system,
+           fraction(x.nonempty, x.outputs),
+           pct(x.nonempty, x.outputs, 2),
+         ]),
+       )
+     : grid(
+         ["System", "Exact", "Exact %", "Word error rate"],
+         detail.map((x) => [
+           x.system,
+           fraction(x.exact, x.outputs),
+           pct(x.exact, x.outputs),
+           pct(x.word_errors, x.ref_words, 2),
+         ]),
+       )
+ }</section>
+ <p class="fine">All matched repeats for this condition. 73,152 of 73,344 decodes had three-way matches. Repeats are not independent speakers or unique recordings.</p><p>${link("README.md", "Method & limitations")} · ${link("conditions.csv", "Condition totals")} · ${link("speech-stages.csv", "Round log")}</p>`;
+  $("#condition").onchange = (e) =>
+    (location.hash = "arena/overnight/speech/" + e.target.value);
+}
 function timeline(node) {
   const list = localList();
-  node.innerHTML = `<h2>Configuration history</h2><p>Track dated phases, then check what changed across the same tasks. Choose any baseline and comparison. Dates are Central time; a phase is not a model release.</p><div class="pick">${choose("older", "Baseline", list, "inkmrf")}${choose("newer", "Comparison", list, "inkmrfo")}</div><div id="changes"></div><h2>Cloud packet runs · December 2026</h2><p>Only clean routes. Time is summed across five packets, not model-only latency.</p>${grid(
+  node.innerHTML = `<p><a href="#arena/overnight">30 Dec 2026 · Speech and CAD trials →</a></p><h2>Configuration history</h2><p>Track dated phases, then check what changed across the same tasks. Choose any baseline and comparison. Dates are Central time; a phase is not a model release.</p><div class="pick">${choose("older", "Baseline", list, "inkmrf")}${choose("newer", "Comparison", list, "inkmrfo")}</div><div id="changes"></div><h2>Cloud packet runs · December 2026</h2><p>Only clean routes. Time is summed across five packets, not model-only latency.</p>${grid(
     ["Run date", "Route", "Core", "Defects", "Seconds"],
     cloudList()
       .sort((a, b) => a.raw.Date.localeCompare(b.raw.Date))

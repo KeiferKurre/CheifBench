@@ -112,7 +112,7 @@ function mast() {
       board: [
         "Benchmark report  /  Dec 2026",
         "Model <em>leaderboard</em>",
-        'Explore the league or <a href="#arena/headroom">see Code Duel 03 →</a>',
+        '<a href="#arena/overnight">Overnight: speech &amp; CAD →</a> · <a href="#arena/headroom">Code Duel 03</a>',
         S.cat,
         [
           ["chip", collection("local").length, "local setups"],
@@ -179,7 +179,7 @@ function render() {
         "",
       )}</nav><a href="${repo}" target="_blank" rel="noopener noreferrer" class="right btn git"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.57v-2.2c-3.24.7-3.92-1.36-3.92-1.36-.54-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.8 2.73 1.27 3.4.97.1-.75.41-1.27.75-1.56-2.59-.29-5.32-1.29-5.32-5.76 0-1.27.45-2.31 1.21-3.12-.12-.3-.53-1.49.12-3.08 0 0 .98-.32 3.21 1.19a11.14 11.14 0 0 1 5.85 0c2.23-1.51 3.21-1.19 3.21-1.19.65 1.59.24 2.78.12 3.08.76.81 1.21 1.85 1.21 3.12 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.16v3.21c0 .32.21.68.81.56A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub ${ico("arrow")}</a>`;
   $("#footer").innerHTML =
-    '<strong>CheifBench</strong> v1.3 · December 2026 <a class="right" href="#methods">Methodology</a><button data-credits>Font licenses</button>';
+    '<strong>CheifBench</strong> v1.4 · December 2026 <a class="right" href="#methods">Methodology</a><button data-credits>Font licenses</button>';
   if (model && page === "board" && !collection().some((r) => r.id === model)) {
     const known = collection("both", "overall").find((r) => r.id === model),
       screen = collection("local", "screen").some((r) => r.id === model);

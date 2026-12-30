@@ -1,8 +1,8 @@
 file,data_rows_if_csv,bytes
-CHANGELOG.md,,2269
-METHODOLOGY.md,,12192
-README.md,,8592
-ROADMAP.md,,1750
+CHANGELOG.md,,2665
+METHODOLOGY.md,,12537
+README.md,,9088
+ROADMAP.md,,1969
 assets/calli-01-network-stopwatch.jpg,,646573
 assets/calli-02-linus-review.jpg,,665982
 assets/calli-03-network-audio.jpg,,568361
@@ -75,7 +75,7 @@ coding/summary.json,,2990
 coding/test_grader.py,,967
 coding/test_report.py,,3315
 coding/trips.jsonl,,15610
-environment/README.md,,4932
+environment/README.md,,5505
 environment/league-presets.json,,12622
 environment/repair-cases.json,,4764
 environment/repair-weights.csv,26,2527
@@ -141,7 +141,7 @@ rankings/04-evidence.jpg,,681158
 rankings/05-speed.jpg,,673762
 rankings/README.md,,7146
 rankings/standings.csv,122,10890
-results/README.md,,7704
+results/README.md,,7927
 results/atlas/atlas-measurements.csv,4,721
 results/atlas/card-detail.csv,24,1383
 results/atlas/card-trial.csv,6,294
@@ -175,6 +175,13 @@ results/language/RESULTS.md,,5389
 results/language/rerankers.md,,8741
 results/league/assignments.csv,3080,214998
 results/league/phases.csv,168,29368
+results/overnight/README.md,,6798
+results/overnight/cad-attempts.csv,440,30090
+results/overnight/cad.csv,10,887
+results/overnight/conditions.csv,63,3787
+results/overnight/speech-stages.csv,1146,55814
+results/overnight/speech.csv,3,463
+results/overnight/verify.py,,4502
 results/repair/attempts.csv,630,62712
 results/repair/configurations.csv,87,19905
 results/repair/matched-pairs.csv,9,1287
