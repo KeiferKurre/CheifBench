@@ -27,3 +27,7 @@ Run `python3 coding/test_report.py` at repository root before building. The site
 ## Qwen4 budget sweep
 
 Run `python3 budget/compare.py | cmp - budget/summary.json` before building. The site embeds the 96 numeric receipts and the derived summary. No local answer directory or reasoning text is needed.
+
+## Code Duel 03
+
+Run `python3 headroom/trial.py --verify headroom` to validate the published summary. The `#arena/headroom` view embeds the receipts and summary only. The browser suite checks all three comparisons against the 32K control.

@@ -90,6 +90,41 @@ const assert = require("node:assert/strict"),
     assert.equal(await p.inputValue("#rival"), "iq3");
     await p.selectOption("#division", "cloud");
     assert.equal(await p.locator("#ledger tr").count(), 6);
+    await go("headroom");
+    assert.deepEqual(
+      await p.locator("#scoreline .slab strong").allTextContents(),
+      ["11/12", "11/12"],
+    );
+    assert.equal(await p.locator("#headroom-matrix tbody tr").count(), 4);
+    assert.equal(await p.locator("#headroom-log tbody tr").count(), 12);
+    await snap("headroom");
+    await p.check("#delta");
+    assert.equal(await p.locator("#ledger tbody tr").count(), 2);
+    assert.match(await text(), /Crate packing/);
+    assert.match(await text(), /Grant allocation/);
+    const [headImage] = await Promise.all([
+      p.waitForEvent("download"),
+      p.click("#shareCard"),
+    ]);
+    if (process.env.SHOTS)
+      await headImage.saveAs(path.join(process.env.SHOTS, "headroom.png"));
+    for (const [cap, score, count] of [
+      ["18432", "9/12", 2],
+      ["24576", "11/12", 2],
+      ["20480", "11/12", 2],
+    ]) {
+      await p.selectOption("#head-cap", cap);
+      await p.waitForSelector(`#headroom-log[data-cap="${cap}"]`);
+      assert.deepEqual(
+        await p.locator("#scoreline .slab strong").allTextContents(),
+        [score, "11/12"],
+      );
+      await p.check("#delta");
+      assert.equal(await p.locator("#ledger tbody tr").count(), count);
+    }
+    await p.reload();
+    await p.waitForSelector("#head-cap");
+    assert.equal(await p.inputValue("#head-cap"), "20480");
     await go("budget");
     assert.equal(await p.locator("#matrix tbody tr").count(), 8);
     assert.equal(await p.locator("#budget-log tbody tr").count(), 12);
@@ -279,6 +314,7 @@ const assert = require("node:assert/strict"),
     for (const width of [320, 390, 768, 1024, 1360]) {
       await p.setViewportSize({ width, height: 850 });
       for (const s of [
+        "headroom",
         "budget",
         "coding",
         "battle",
@@ -306,7 +342,7 @@ const assert = require("node:assert/strict"),
         );
         if (
           width === 390 &&
-          ["team", "battle", "cost", "coding", "budget"].includes(s)
+          ["team", "battle", "cost", "coding", "budget", "headroom"].includes(s)
         )
           await snap(s + "-phone");
       }

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.3.0 · Code Duel 03 · 30 December 2026
+
+- [Compare Qwen4 at 18K, 20K, 24K and 32K](https://keiferkurre.github.io/CheifBench/#arena/headroom) on four new Python assignments. Reasoning stayed on with its own 16K ceiling.
+- Added [48 sanitized receipts and analysis](headroom/README.md), paired outcomes, first missed fixtures and downloadable score cards. Prior trial results remain unchanged.
+
 ## v1.2.0 · Code Duel 02 · 30 December 2026
 
 - [Qwen4 token budgets](budget/README.md): 96 local attempts, four generation caps and two reasoning modes, on the same four coding jobs.

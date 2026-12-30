@@ -71,3 +71,7 @@ Report cards select the highest acceptance fraction, then largest sample. They d
 ## Code Duel 02
 
 [Results](budget/README.md) · [Frozen design](budget/PROTOCOL.md). This local-only sensitivity test changed the total generation cap and template thinking mode. It reused Code Duel 01 tasks with a new schedule, a larger client timeout and shared concurrency. Its baseline is measured anew. Do not substitute it for the earlier local result or compare the new timings directly with cloud responses.
+
+## Code Duel 03
+
+[Protocol](headroom/PROTOCOL.md) · [Results](headroom/README.md). A fresh local-only comparison of 18K, 20K and 24K against 32K, reasoning on. Each candidate must match the control on each job, pass every job at least once, and avoid blanks and length stops. This screening rule is not a statistical equivalence test. Neither prior trial is pooled with this one.
