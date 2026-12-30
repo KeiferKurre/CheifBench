@@ -19,13 +19,39 @@ Inkling missed `plugins` twice on seed 8012, once in parallel and once alone. Qw
 
 [42 screening results](results/atlas/screen-38.csv) · [14 extended results](results/atlas/full-144.csv) · [3,080 assignment outcomes](results/league/assignments.csv) · [Timing and energy](results/league/phases.csv)
 
-## Three more comparisons
+## Four findings from the lab
 
-| Question | What happened | Inspect |
-|---|---|---|
-| Did a team beat one model? | On Strix Halo, Q8 alone and a Q8/Q4 team each passed **35/38**. Active time was **75.4 vs 160.5 minutes**. Cooling and background load differed. | [Matched screen](results/team/Screen.md) |
-| Did review rescue more than it lost? | In a separate patch experiment, reviewers rescued **11** failed assignments but lost **14** prior acceptances. No functional regressions were recorded. | [All nine pairings](results/atlas/review-pairs.csv) |
-| What happened when speech paused mid-word? | With artificial gaps, selective Whisper matched **61/64** utterances, TinyASR **7/64**. On clean clips they matched **62/64** and **42/64**. | [Per-clip results](results/speech/recognition.numeric.csv) |
+### 02 · Did the team beat the solo model?
+
+![Calli times a solo Q8 model and a Q8/Q4 team. Both passed 35 of 38 assignments, in 75.4 and 160.5 active minutes respectively.](assets/calli-01-network-stopwatch.jpg)
+
+The team passed one more review but missed one more build. Active time includes cooldowns, and hardware load differed across runs. The experiment doesn’t isolate the cost of coordination.
+
+[Matched trial](results/team/Screen.md) · [Assignment outcomes](results/team/Screen.csv)
+
+### 03 · What did the reviewer undo?
+
+![Calli inspects a motherboard. Across 54 code handoffs, review rescued 11 submissions but lost 14 previously accepted ones.](assets/calli-02-linus-review.jpg)
+
+Of 12 rejected submissions, reviewers rescued **11**. But **14 of 42** previously accepted submissions no longer passed the full grading rules. None lost functional correctness. The same patches went to multiple reviewers, so these weren’t 54 independent builds.
+
+[Nine review pairings](results/atlas/review-pairs.csv) · [Acceptance rules](METHODOLOGY.md)
+
+### 04 · What if a pause splits a word?
+
+![Calli listens through headphones. With artificial pauses, exact transcripts fell from 62 to 61 for selective Whisper and from 42 to 7 for TinyASR, each out of 64.](assets/calli-03-network-audio.jpg)
+
+We inserted artificial gaps into the same 64 synthetic clips. Selective Whisper had vocabulary hints and a confidence-based retry option. TinyASR used greedy English decoding. This compares two complete systems, not just their model weights.
+
+[Per-clip scores](results/speech/recognition.numeric.csv) · [Speech study](hive-matrix/evidence/F/report.md)
+
+### 05 · Can drafting less make generation faster?
+
+![Calli presents a graphics card. On AMD Strix Halo, limiting speculative drafting to two slots increased total throughput from 32.55 to 51.55 tokens per second with four writers.](assets/calli-04-jensen-gpu.jpg)
+
+All four writers stayed active. The cap stopped new speculative drafts while more than two slots were generating. **All four matched pairs** of short four-writer runs favored the cap. With one or two writers the change was under 1%. The test ran on **AMD Strix Halo**, not the illustrated card.
+
+[Throughput measurements](results/team/draft-scaling.md) · [Hardware and drivers](environment/README.md)
 
 ## Explore the evidence
 
