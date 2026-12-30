@@ -1,12 +1,16 @@
 # CheifBench web edition
 
-`python3 web/build.py` rebuilds **only `docs/index.html`**, the art-free edition. The committed CSVs and study files are the data source. There is no application server, telemetry, remote font request or client API. Open in a recent browser supporting DecompressionStream. The public bundle includes readable source results even where compressed; review the data itself before every release. Never serve the repository root or a preview folder.
+[Open the interactive leaderboard](https://keiferkurre.github.io/CheifBench/)
 
-`python3 web/build.py --illustrated --out ../CheifBench-preview/index.html` creates the separate private review version. Do not deploy its output, images, artwork history or the web source tree. The public release branch must contain only a verified art-free `index.html` and `.nojekyll` and must never be based on the private branch.
+GitHub Pages serves the illustrated edition from the **root of `gh-pages`**. That branch contains only `index.html` and `.nojekyll`. `main` contains the source, the benchmark archive, and the optional art-free build at `docs/index.html`. The illustrated release embeds the ten CheifBench illustrations in `web/media`. No external assets or application server are required.
+
+## Build
+
+Use Python 3.10+ from the repository root. `python3 web/build.py` rebuilds the art-free version. `python3 web/build.py --illustrated --out ../CheifBench-release/index.html` builds the illustrated site outside the source tree. Test that exact file before copying it into a separate `gh-pages` checkout. Publish only the tested HTML and empty `.nojekyll`, not the build folder. Compressed data is readable: review both the inputs and the decoded payload before release.
 
 ## Checks
 
-Run `python3 web/test_site.py`. Run `node web/browser.cjs` against the output with Playwright Core 1.66.1 on NODE_PATH and Chrome installed (`CHROME` overrides the executable). Set `ILLUSTRATED=1` and pass `../CheifBench-preview/index.html` as the first argument to exercise the private version. Set `SHOTS` to an existing screenshot folder for viewport captures. The browser suite uses offline file URLs, no development port.
+Run `python3 web/test_site.py`. Run `node web/browser.cjs` against the output with Playwright Core 1.66.1 on NODE_PATH and Chrome installed (`CHROME` overrides the executable). Set `ILLUSTRATED=1` and pass `../CheifBench-release/index.html` as the first argument to exercise the private version. Set `SHOTS` to an existing screenshot folder for viewport captures. The browser suite uses offline file URLs, no development port.
 
 ## Evidence
 
