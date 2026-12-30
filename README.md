@@ -1,16 +1,18 @@
-![CheifBench — Scientist Calli presents two 142/144 results: Inkling low in 50.4 minutes and Qwen4 Q5 in 58.0 minutes.](assets/scientist-calli.jpg)
+[![CheifBench — Which models finish the job? Calli invites you to explore the interactive leaderboard.](assets/welcome.jpg)](https://keiferkurre.github.io/CheifBench/)
 
-<p align="center"><a href="https://keiferkurre.github.io/CheifBench/"><strong>Interactive leaderboard ↗</strong></a>　 · 　<a href="rankings/README.md"><strong>Top 5</strong></a>　 · 　<a href="results/README.md"><strong>Browse results</strong></a>　 · 　<a href="hive-matrix/README.md"><strong>Hive Matrix</strong></a>　 · 　<a href="METHODOLOGY.md"><strong>Methods</strong></a>　 · 　<a href="environment/README.md"><strong>Hardware &amp; drivers</strong></a></p>
+<p align="center">
+  <a href="rankings/README.md"><img src="assets/top-five.jpg" width="32%" alt="Top 5: local and cloud rankings"></a>
+  <a href="results/README.md"><img src="assets/model-atlas.jpg" width="32%" alt="Model Atlas: browse the data"></a>
+  <a href="hive-matrix/README.md"><img src="assets/hive-matrix.jpg" width="32%" alt="Hive Matrix: explore 14 studies"></a>
+</p>
 
-CheifBench tracks what AI models and agents finish, how long they take, and where they fail. The December 2026 snapshot covers local hardware, hosted tools and multi-agent workflows. Each comparison keeps its own scoring rules.
+CheifBench tests what AI models and agents can finish, how long they take, and where they fail. **[Open the leaderboard](https://keiferkurre.github.io/CheifBench/)** to compare setups, or follow the results below back to the individual assignments. Local and cloud runs use different tests, so we rank them separately.
 
-## [Local vs. cloud · Five Top 5s](rankings/README.md)
+[Top 5](rankings/README.md) · [Model Atlas](results/README.md) · [Hive Matrix](hive-matrix/README.md) · [Test methods](METHODOLOGY.md) · [Hardware & drivers](environment/README.md)
 
-[![Calli presents the overall coding leaders. Local and cloud results are ranked separately.](rankings/01-overall.jpg)](rankings/README.md)
+## Five findings from the lab
 
-[Builds](rankings/README.md#code-builds) · [Review](rankings/README.md#code-review) · [Evidence](rankings/README.md#evidence-checks) · [Speed](rankings/README.md#median-response-time) · [Full standings](rankings/standings.csv)
-
-## What a tie hides
+### 01 · What a tie hides
 
 **Inkling and Qwen4 both passed 142 of 144 assignments on one RTX 3090.** Inkling finished sooner and used less GPU energy. Qwen4 passed every build. The two setups missed different assignments.
 
@@ -23,9 +25,7 @@ CheifBench tracks what AI models and agents finish, how long they take, and wher
 
 Inkling missed `plugins` twice on seed 8012, once in parallel and once alone. Qwen4 missed `blind22` and the `qcpp--cart` handoff. The chart lines up the same tasks by role, phase and seed. It does not measure how a team combining the two would perform.
 
-[42 screening results](results/atlas/screen-38.csv) · [14 extended results](results/atlas/full-144.csv) · [3,080 assignment outcomes](results/league/assignments.csv) · [Timing and energy](results/league/phases.csv)
-
-## Four findings from the lab
+[Timing graphic](assets/scientist-calli.jpg) · [42 screening results](results/atlas/screen-38.csv) · [14 extended results](results/atlas/full-144.csv) · [3,080 assignment outcomes](results/league/assignments.csv) · [Timing and energy](results/league/phases.csv)
 
 ### 02 · Did the team beat the solo model?
 
