@@ -1,0 +1,117 @@
+{
+  "completed": 48,
+  "missing": 0,
+  "task_order": [
+    "cache",
+    "patches",
+    "crates",
+    "grants"
+  ],
+  "table": [
+    {
+      "cap": 18432,
+      "room": 2048,
+      "attempts": 12,
+      "passes": 9,
+      "length": 0,
+      "blank": 0,
+      "ceiling": 1,
+      "max_tokens_used": 16959,
+      "tasks": [
+        3,
+        2,
+        3,
+        1
+      ],
+      "median_tokens": 5497.0,
+      "median_reasoning_tokens": 5147.0,
+      "median_seconds": 443.66,
+      "vs_control": {
+        "both": 9,
+        "gained": 0,
+        "lost": 2,
+        "neither": 1
+      },
+      "qualifies": false
+    },
+    {
+      "cap": 20480,
+      "room": 4096,
+      "attempts": 12,
+      "passes": 11,
+      "length": 0,
+      "blank": 0,
+      "ceiling": 2,
+      "max_tokens_used": 16936,
+      "tasks": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "median_tokens": 5581.0,
+      "median_reasoning_tokens": 5241.5,
+      "median_seconds": 456.789,
+      "vs_control": {
+        "both": 10,
+        "gained": 1,
+        "lost": 1,
+        "neither": 0
+      },
+      "qualifies": false
+    },
+    {
+      "cap": 24576,
+      "room": 8192,
+      "attempts": 12,
+      "passes": 11,
+      "length": 0,
+      "blank": 0,
+      "ceiling": 3,
+      "max_tokens_used": 16896,
+      "tasks": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "median_tokens": 5249.0,
+      "median_reasoning_tokens": 4830.5,
+      "median_seconds": 416.76,
+      "vs_control": {
+        "both": 10,
+        "gained": 1,
+        "lost": 1,
+        "neither": 0
+      },
+      "qualifies": false
+    },
+    {
+      "cap": 32768,
+      "room": 16384,
+      "attempts": 12,
+      "passes": 11,
+      "length": 0,
+      "blank": 0,
+      "ceiling": 2,
+      "max_tokens_used": 17064,
+      "tasks": [
+        3,
+        3,
+        3,
+        2
+      ],
+      "median_tokens": 7295.0,
+      "median_reasoning_tokens": 6846.5,
+      "median_seconds": 580.1,
+      "vs_control": {
+        "both": 11,
+        "gained": 0,
+        "lost": 0,
+        "neither": 1
+      },
+      "qualifies": true
+    }
+  ],
+  "smallest_observed": 32768
+}

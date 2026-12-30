@@ -2,7 +2,9 @@
 
 [Current release](CHANGELOG.md) · [Request a benchmark](https://github.com/KeiferKurre/CheifBench/issues/new?template=request.yml) · [Discuss methods](https://github.com/KeiferKurre/CheifBench/discussions)
 
-## Now · v1.2
+## Now · v1.3
+
+- [Code Duel 03](headroom/README.md): compare smaller generation caps against 32K on four fresh tasks.
 
 - [Qwen4 budget sweep](budget/README.md): compare generation caps and reasoning modes on the original Code Duel tasks.
 
@@ -14,7 +16,7 @@
 
 ## Next experiments
 
-1. **Separate the effects of the generation budget.** Re-test a fresh set of assignments with controlled reasoning and output limits. Keep each budget in its own table. Add repository-level fixes with matched tool budgets.
+1. **Test repository-level fixes.** Use matched tool budgets and fresh repositories, with more independent jobs before recommending a default generation limit.
 2. **Reviewer value.** Rotate reviewers on the same blinded submissions. Publish rescues, lost passes, functional regressions, time and energy against a no-review control.
 3. **Version tracking.** Change one driver, engine or model revision at a time on the same hardware. Preserve a dated before/after manifest and publish null results, too.
 4. **Hardware coverage.** Reproduce community submissions across memory tiers. Record separate wall-meter and board energy, service fees and failures.

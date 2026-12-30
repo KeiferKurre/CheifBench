@@ -10,6 +10,10 @@ CheifBench tests what AI models and agents can finish, how long they take, and w
 
 [Top 5](rankings/README.md) · [Model Atlas](results/README.md) · [Hive Matrix](hive-matrix/README.md) · [Test methods](METHODOLOGY.md) · [Hardware & drivers](environment/README.md)
 
+## [Code Duel 03 · Qwen4 headroom](https://keiferkurre.github.io/CheifBench/#arena/headroom)
+
+**20K, 24K and 32K tied at 11/12.** Only 32K matched the control’s pass count on every job. Even 18K left room for the longest response, and all six misses were incorrect results rather than cutoffs. [See the task breakdown](headroom/README.md) · [48 receipts](headroom/receipts.json) · [Frozen rule](headroom/PROTOCOL.md)
+
 ## [Code Duel 02 · Qwen4 token budgets](https://keiferkurre.github.io/CheifBench/#arena/budget)
 
 **4/12 at 4K, 10/12 at 32K** with reasoning enabled. Switching reasoning off eliminated blank answers, but none of the ticket-planning or crew-dispatch attempts passed that way. The server had a separate 16K reasoning ceiling. [See all eight settings](budget/README.md) · [96 receipts](budget/receipts.json) · [Protocol](budget/PROTOCOL.md)
@@ -18,7 +22,7 @@ CheifBench tests what AI models and agents can finish, how long they take, and w
 
 **Claude Sonnet passed 12/12; local Qwen4 passed 3/12.** Both solved inventory replay. Qwen reached its generation limit without returning code on all nine other attempts. The two routes received identical tasks but had different generation budgets. [Inspect the paired outcomes](coding/README.md) · [Frozen protocol](coding/PROTOCOL.md) · [Exact prompts](coding/prompts.json) · [Replay the grading](coding/README.md#verify-offline)
 
-## [Hive Arena](https://keiferkurre.github.io/CheifBench/#arena/team) · v1.2
+## [Hive Arena](https://keiferkurre.github.io/CheifBench/#arena/team) · v1.3
 
 <a href="https://keiferkurre.github.io/CheifBench/#arena/team"><img src="web/media/queen.webp" width="32%" alt="Hive Arena"></a> <a href="https://keiferkurre.github.io/CheifBench/#arena/gpu"><img src="web/media/gamer.webp" width="32%" alt="GPU finder"></a> <a href="https://keiferkurre.github.io/CheifBench/#arena/cost"><img src="web/media/finance.webp" width="32%" alt="Cost calculator"></a>
 

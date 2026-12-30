@@ -14,6 +14,13 @@ const modes = {
     "LTT",
     "Two setups. Only the assignments they actually shared.",
   ],
+  headroom: [
+    "Code Duel 03",
+    "Token <em>headroom</em>",
+    "speed",
+    "Race engineer",
+    "Can a smaller generation budget match 32K on four fresh Python jobs?",
+  ],
   budget: [
     "Token budgets",
     "Token <em>budgets</em>",
@@ -123,6 +130,7 @@ function arena() {
   ({
     battle,
     team,
+    headroom,
     budget,
     coding,
     relay,
@@ -311,12 +319,138 @@ async function share(names, scores, total, label, summary, pic) {
       23,
       "#ffcf78",
     );
-  ink("DEC 2026   /   v1.2.0", 689, 21, "#bfabff");
+  if (route()[0] === "headroom")
+    ink(
+      "No length stops · 16K reasoning ceiling · four jobs × three runs",
+      642,
+      23,
+      "#ffcf78",
+    );
+  ink("DEC 2026   /   v1.3.0", 689, 21, "#bfabff");
   ink("keiferkurre.github.io/CheifBench/", 744, 29);
   const a = document.createElement("a");
   a.download = "CheifBench-" + route()[0] + ".png";
   a.href = c.toDataURL("image/png");
   a.click();
+}
+function headroom(node, choice) {
+  const { rows, summary } = D.headroom,
+    table = summary.table;
+  const details = {
+    cache: "Cache expiry",
+    patches: "Text edits",
+    crates: "Crate packing",
+    grants: "Grant allocation",
+  };
+  const control = table.find((x) => x.cap === 32768),
+    options = table.filter((x) => x !== control);
+  const a =
+    options.find((x) => String(x.cap) === choice) ||
+    options.find((x) => x.cap === 20480);
+  const lab = (x) =>
+    `${x.cap / 1024}K · ${x === control ? "control" : "candidate"}`;
+  const matched = rows
+    .filter((r) => r.cap === a.cap)
+    .sort(
+      (x, y) =>
+        summary.task_order.indexOf(x.task) -
+          summary.task_order.indexOf(y.task) || x.repeat - y.repeat,
+    )
+    .map((x) => [
+      x,
+      rows.find(
+        (y) =>
+          y.cap === control.cap && x.task === y.task && x.repeat === y.repeat,
+      ),
+    ]);
+  const pairs = matched.map(([x, y]) => ({
+    item: details[x.task],
+    group: `Run ${x.repeat} · ${x.passed}/64 vs ${y.passed}/64`,
+    a: +(x.status === "pass"),
+    b: +(y.status === "pass"),
+    n: 1,
+  }));
+  const deltas = summary.task_order
+    .map((k, i) => [details[k], a.tasks[i] - control.tasks[i]])
+    .filter(([name, d]) => d)
+    .map(([name, d]) => name + ": " + (d > 0 ? "+" : "") + d)
+    .join(" · ");
+  node.innerHTML = `<div class="strip"><h2>Code Duel 03 · Qwen4 35B A3B</h2><a href="#arena/budget">Previous budget sweep →</a></div>
+  <p><b>20K, 24K and 32K tied at 11/12.</b> The two smaller settings lost a crate-packing pass and gained a grant-allocation pass. Only 32K met the rule set before testing: match or exceed the control on every job, pass each job at least once and avoid blank or truncated responses.</p>
+  <div class="pick">${field(
+    "head-cap",
+    "Compare against 32K",
+    options.map((x) => [String(x.cap), lab(x)]),
+    String(a.cap),
+  )}</div><div id="scoreline"></div>
+  <section id="headroom-matrix"><h2>Which jobs changed?</h2><p>Each cell counts passes out of three. A pass requires all 64 checks. The control is a reference, not a proven minimum.</p>
+  ${grid(
+    [
+      "Cap",
+      "Overall",
+      "Cache",
+      "Text edits",
+      "Packing",
+      "Grants",
+      "Gained",
+      "Lost",
+    ],
+    table.map((x) => [
+      lab(x),
+      x.passes + "/12",
+      ...x.tasks.map((n) => n + "/3"),
+      x.vs_control.gained,
+      x.vs_control.lost,
+    ]),
+  )}</section>
+  <h2>Did any answer run out of room?</h2><p>No. All 48 attempts returned code and stopped normally. The longest used 17,064 tokens, below the smallest cap. All six misses were wrong answers. The data cannot tell us that a larger cap caused the score differences.</p>
+  ${grid(
+    [
+      "Cap",
+      "Median tokens",
+      "Median reasoning",
+      "Peak tokens",
+      "Reached 16K reasoning",
+      "Median client s",
+    ],
+    table.map((x) => [
+      x.cap / 1024 + "K",
+      x.median_tokens,
+      x.median_reasoning_tokens,
+      x.max_tokens_used,
+      x.ceiling + "/12",
+      x.median_seconds.toFixed(1),
+    ]),
+  )}
+  <details id="headroom-log" data-cap="${a.cap}"><summary>Paired attempts · ${a.cap / 1024}K vs 32K</summary>${grid(
+    [
+      "Task",
+      "Repeat",
+      "Checks A / B",
+      "Tokens A / B",
+      "Seconds A / B",
+      "First missed case A / B",
+    ],
+    matched.map(([x, y]) => [
+      details[x.task],
+      x.repeat,
+      `${x.passed} / ${y.passed}`,
+      `${x.tokens} / ${y.tokens}`,
+      `${x.seconds} / ${y.seconds}`,
+      `${x.first_miss ?? "–"} / ${y.first_miss ?? "–"}`,
+    ]),
+  )}</details>
+  <p class="fine">K = 1,024 generated tokens including reasoning. Reasoning was on with a 16,384-token ceiling. Up to three requests ran concurrently. Timings include queueing. These four new tasks are separate from Duels 01 and 02. ${source("headroom/PROTOCOL.md", "Frozen rule")} · ${source("headroom/prompts.json", "Prompts")} · ${source("headroom/receipts.json", "48 receipts")}</p>`;
+  $("#head-cap").onchange = (e) =>
+    (location.hash = "arena/headroom/" + e.target.value);
+  scoreline(
+    pairs,
+    [lab(a), lab(control)],
+    "Code Duel 03 · Qwen4 · reasoning on",
+    `Compared with 32K: ${deltas}. No length stops or blanks.`,
+    "headroom/README.md",
+    "speed",
+  );
 }
 function budget(node, left, right) {
   const { rows, summary } = D.budget;
