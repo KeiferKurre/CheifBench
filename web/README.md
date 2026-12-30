@@ -23,3 +23,7 @@ Run `node web/arena-test.cjs` with the same NODE_PATH, file argument and optiona
 ## Code Duel
 
 Run `python3 coding/test_report.py` at repository root before building. The site embeds the prompts, sanitized attempt ledger and paired summary from `coding/`. It does not embed or execute the model-written Python. The illustrated edition links back to the frozen protocol and replay instructions. Run the browser suites against both editions; verify the Code Duel card and the original Relay 12 independently.
+
+## Qwen4 budget sweep
+
+Run `python3 budget/compare.py | cmp - budget/summary.json` before building. The site embeds the 96 numeric receipts and the derived summary. No local answer directory or reasoning text is needed.

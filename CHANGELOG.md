@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.2.0 · Code Duel 02 · 30 December 2026
+
+- [Qwen4 token budgets](budget/README.md): 96 local attempts, four generation caps and two reasoning modes, on the same four coding jobs.
+- [Arena](https://keiferkurre.github.io/CheifBench/#arena/budget): compare settings, inspect each attempt and download a PNG. The original coding trial and historical standings are unchanged.
+
 ## v1.1.0 · Code Duel 01 · 29 December 2026 (Central time)
 
 [Compare the paired attempts](https://keiferkurre.github.io/CheifBench/#arena/coding) or [verify the results offline](coding/README.md).

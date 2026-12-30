@@ -14,6 +14,13 @@ const modes = {
     "LTT",
     "Two setups. Only the assignments they actually shared.",
   ],
+  budget: [
+    "Token budgets",
+    "Token <em>budgets</em>",
+    "gamer",
+    "Gamer",
+    "Does more room to reason help Qwen4 deliver working code?",
+  ],
   coding: [
     "Code Duel",
     "Code <em>Duel</em>",
@@ -116,6 +123,7 @@ function arena() {
   ({
     battle,
     team,
+    budget,
     coding,
     relay,
     gpu,
@@ -296,12 +304,138 @@ async function share(names, scores, total, label, summary, pic) {
       "#ffcf78",
     );
   }
-  ink("DEC 2026   /   v1.1.0", 689, 21, "#bfabff");
+  if (route()[0] === "budget")
+    ink(
+      "Qwen4 35B A3B · 16K reasoning ceiling · shared local server",
+      642,
+      23,
+      "#ffcf78",
+    );
+  ink("DEC 2026   /   v1.2.0", 689, 21, "#bfabff");
   ink("keiferkurre.github.io/CheifBench/", 744, 29);
   const a = document.createElement("a");
   a.download = "CheifBench-" + route()[0] + ".png";
   a.href = c.toDataURL("image/png");
   a.click();
+}
+function budget(node, left, right) {
+  const { rows, summary } = D.budget;
+  const groups = summary.table,
+    id = (x) => x.cap + "-" + (x.thinking ? "on" : "off"),
+    label = (x) => `${x.cap / 1024}K · reasoning ${x.thinking ? "on" : "off"}`;
+  const def = (v, d) =>
+    groups.find((x) => id(x) === v) || groups.find((x) => id(x) === d);
+  const a = def(left, "4096-on");
+  let b = def(right, "32768-on");
+  if (a === b) b = def(null, id(a) === "32768-on" ? "4096-on" : "32768-on");
+  const taskNames = {
+    stock: "Inventory replay",
+    slots: "Meeting finder",
+    trips: "Ticket planner",
+    rota: "Crew dispatch",
+  };
+  const get = (x) =>
+    rows
+      .filter((r) => id(r) === id(x))
+      .sort(
+        (p, q) =>
+          Object.keys(taskNames).indexOf(p.task) -
+            Object.keys(taskNames).indexOf(q.task) || p.repeat - q.repeat,
+      );
+  const l = get(a),
+    r = get(b);
+  const describe = (x) =>
+    x.answer_bytes === 0
+      ? "Blank"
+      : x.status === "pass"
+        ? "Pass"
+        : x.status === "wrong"
+          ? `${x.passed}/64`
+          : x.status === "size"
+            ? "Oversize"
+            : x.status;
+  const pairs = l.map((x) => {
+    const y = r.find((z) => z.task === x.task && z.repeat === x.repeat);
+    return {
+      item: taskNames[x.task],
+      group: `Run ${x.repeat} · ${describe(x)} / ${describe(y)}`,
+      a: +(x.status === "pass"),
+      b: +(y.status === "pass"),
+      n: 1,
+    };
+  });
+  const opts = (g) => g.map((x) => [id(x), label(x)]);
+  node.innerHTML = `<div class="strip"><h2>Code Duel 02 · Qwen4 35B A3B</h2><a href="#arena/coding">Original local vs cloud test →</a></div>
+  <p>At 32K with reasoning on, Qwen4 passed 10 of 12 attempts. At 4K, 8K and 16K with reasoning on, it passed four each. All runs used the same four Python jobs, repeated three times.</p>
+  <div class="pick">${field("budgetA", "A · baseline", opts(groups), id(a))}${field("budgetB", "B · comparison", opts(groups.filter((x) => x !== a)), id(b))}</div>
+  <div id="scoreline"></div>
+  <section id="matrix"><h2>All eight settings</h2><p>Each job shows passes out of three. A blank is a request that returned no visible code. A length stop can still return code.</p>
+  ${grid(
+    [
+      "Allowance",
+      "Passed",
+      "Inventory",
+      "Meetings",
+      "Trips",
+      "Dispatch",
+      "Blank",
+      "Length stop",
+      "Median seconds",
+      "Median tokens",
+      "Reasoning tokens¹",
+    ],
+    groups.map((x) => [
+      label(x),
+      x.passes + "/12",
+      ...Object.keys(taskNames).map((k) => x.tasks[k] + "/3"),
+      x.blank,
+      x.length,
+      x.median_seconds.toFixed(1),
+      x.median_tokens,
+      x.median_reasoning_tokens,
+    ]),
+  )}
+  <p class="fine">¹ Median reported reasoning tokens. K means 1,024 total generation tokens, not context size. The server’s separate reasoning limit was 16,384. Five 32K responses used that entire reasoning budget and then delivered code. Three passed.</p></section>
+  <details id="budget-log" data-chosen="${id(b)}"><summary>Attempt log · B · ${label(b)}</summary>${grid(
+    [
+      "Job",
+      "Run",
+      "Verdict",
+      "Checks",
+      "Finish",
+      "Tokens",
+      "Reasoning",
+      "Bytes",
+      "Seconds",
+    ],
+    r.map((x) => [
+      taskNames[x.task],
+      x.repeat,
+      describe(x),
+      x.passed + "/64",
+      x.finish,
+      x.tokens,
+      x.reasoning_tokens,
+      x.answer_bytes,
+      x.seconds,
+    ]),
+  )}</details>
+  <p class="fine">This is a repeat on public tasks, not a blind test. Up to three requests shared the server. Timings include queueing; do not compare them with the original serial trial. ${source("budget/README.md", "Full report")} · ${source("budget/PROTOCOL.md", "Protocol")} · ${source("budget/receipts.json", "96 receipts")}</p>`;
+  function update() {
+    let next = $("#budgetA").value,
+      other = $("#budgetB").value;
+    if (next === other) other = id(a);
+    location.hash = "arena/budget/" + next + "/" + other;
+  }
+  $("#budgetA").onchange = $("#budgetB").onchange = update;
+  scoreline(
+    pairs,
+    [label(a), label(b)],
+    "Qwen4 · Code Duel 02 · 4 jobs × 3 runs",
+    `Blank answers: ${a.blank} vs ${b.blank}. Median client time: ${a.median_seconds.toFixed(1)}s vs ${b.median_seconds.toFixed(1)}s. Reasoning had a separate 16,384-token limit.`,
+    "budget/README.md",
+    "gamer",
+  );
 }
 function coding(node) {
   const { rows, summary, prompts } = D.duel;
@@ -337,7 +471,7 @@ function coding(node) {
     })
     .join(" · ");
   const explanation = `Only 64/64 checks earns a pass. Median client time: ${local.median_s == null ? "n/a" : local.median_s.toFixed(2) + "s"} local vs ${cloud.median_s == null ? "n/a" : cloud.median_s.toFixed(2) + "s"} hosted. Local generation was capped at 4,096 tokens including reasoning; the cloud cap was undisclosed. Finish reports — ${capNote}. Not a model speed ranking.`;
-  node.innerHTML = `<div class="strip"><h2>01 · Matched Python assignments</h2><a href="#arena/relay">Original Relay 12 pilot →</a></div>
+  node.innerHTML = `<div class="strip"><h2>01 · Matched Python assignments</h2><a href="#arena/budget">Explore Qwen4 token budgets →</a><a href="#arena/relay">Original Relay 12 pilot →</a></div>
  <div id="scoreline"></div>
  <section id="code-scores"><h2>How often did the code work?</h2>
  <p>Passes and 95% Wilson intervals by assignment. Three attempts give wide ranges. Distinct responses count unique text, including empty output. Repeats may be identical, so these are descriptive, not independent estimates.</p>

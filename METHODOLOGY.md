@@ -67,3 +67,7 @@ Report cards select the highest acceptance fraction, then largest sample. They d
 ## Code Duel 01
 
 [Protocol](coding/PROTOCOL.md) · [Results and replay instructions](coding/README.md). This new experiment pairs two routes by assignment and scheduled repeat number, with no tools, feedback or resampling. It compares delivery of working Python under the declared route settings. Each submission has one binary verdict across all 64 cases. An empty response at a length limit is a delivery failure, not a wrong answer on each individual case. Generation limits differed and the providers used different wrappers. Unlike the historical leagues, these two routes received the same four coding tasks. No result changes the historical standings.
+
+## Code Duel 02
+
+[Results](budget/README.md) · [Frozen design](budget/PROTOCOL.md). This local-only sensitivity test changed the total generation cap and template thinking mode. It reused Code Duel 01 tasks with a new schedule, a larger client timeout and shared concurrency. Its baseline is measured anew. Do not substitute it for the earlier local result or compare the new timings directly with cloud responses.

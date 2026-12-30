@@ -90,6 +90,42 @@ const assert = require("node:assert/strict"),
     assert.equal(await p.inputValue("#rival"), "iq3");
     await p.selectOption("#division", "cloud");
     assert.equal(await p.locator("#ledger tr").count(), 6);
+    await go("budget");
+    assert.equal(await p.locator("#matrix tbody tr").count(), 8);
+    assert.equal(await p.locator("#budget-log tbody tr").count(), 12);
+    assert.deepEqual(
+      await p.locator("#scoreline .slab strong").allTextContents(),
+      ["4/12", "10/12"],
+    );
+    await snap("budget");
+    await p.check("#delta");
+    assert.equal(await p.locator("#ledger tbody tr").count(), 6);
+    const [sweepImage] = await Promise.all([
+      p.waitForEvent("download"),
+      p.click("#shareCard"),
+    ]);
+    if (process.env.SHOTS)
+      await sweepImage.saveAs(path.join(process.env.SHOTS, "budget.png"));
+    for (const opt of await p
+      .locator("#budgetB option")
+      .evaluateAll((els) => els.map((o) => o.value))) {
+      await p.selectOption("#budgetB", opt);
+      await p.waitForFunction(
+        (id) => document.querySelector("#budget-log")?.dataset.chosen === id,
+        opt,
+      );
+      assert.equal(await p.locator("#ledger tbody tr").count(), 12);
+      assert.equal(await p.locator("#budget-log tbody tr").count(), 12);
+    }
+    await p.selectOption("#budgetA", "32768-on");
+    await p.waitForFunction(
+      () =>
+        document.querySelector("#budgetA")?.value === "32768-on" &&
+        document.querySelector("#budgetB")?.value !== "32768-on",
+    );
+    await p.reload();
+    await p.waitForSelector("#budgetA");
+    assert.equal(await p.inputValue("#budgetA"), "32768-on");
     await go("coding");
     assert.equal(await p.locator("#ledger tbody tr").count(), 12);
     assert.equal(await p.locator("#code-scores tbody tr").count(), 4);
@@ -243,6 +279,7 @@ const assert = require("node:assert/strict"),
     for (const width of [320, 390, 768, 1024, 1360]) {
       await p.setViewportSize({ width, height: 850 });
       for (const s of [
+        "budget",
         "coding",
         "battle",
         "team",
@@ -267,7 +304,10 @@ const assert = require("node:assert/strict"),
           ),
           s + " " + width,
         );
-        if (width === 390 && ["team", "battle", "cost", "coding"].includes(s))
+        if (
+          width === 390 &&
+          ["team", "battle", "cost", "coding", "budget"].includes(s)
+        )
           await snap(s + "-phone");
       }
     }
