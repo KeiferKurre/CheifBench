@@ -46,10 +46,46 @@ const { chromium } = require("playwright-core");
     assert.equal(await val("[data-model]"), 14);
     assert.match(await txt("[data-model]"), /Inkling/);
     await snap("home");
+    if (process.env.ILLUSTRATED !== "1") {
+      assert.equal(await page.evaluate(() => Object.keys(ART).length), 0);
+      assert.equal(await val(".portrait, .report img"), 0);
+      assert.ok(
+        !fs
+          .readFileSync(process.argv[2] || "docs/index.html", "utf8")
+          .includes("data:image/"),
+      );
+    } else assert.equal(await val(".portrait"), 1);
+    await $("#search").fill("inkling nvfp4");
+    assert.equal(await val("[data-model]"), 1);
+    await click('[data-cat="build"]');
+    assert.equal(await $("#search").inputValue(), "inkling nvfp4");
+    await $("#search").fill("");
+    await click('[data-cat="overall"]');
     await click('[data-track="cloud"]');
     assert.equal(await val("[data-model]"), 11);
     await click('[data-track="both"]');
     assert.equal(await val("[data-model]"), 25);
+    await click('.pane:last-child [data-sort="seconds"]');
+    assert.equal(
+      await page.evaluate(
+        () =>
+          document.activeElement.closest(".pane") ===
+          document.querySelector(".pane:last-child"),
+      ),
+      true,
+    );
+    const [pairCsv] = await Promise.all([
+      page.waitForEvent("download"),
+      click("[data-csv]"),
+    ]);
+    const groupCsv = fs
+      .readFileSync(await pairCsv.path(), "utf8")
+      .trim()
+      .split("\n");
+    assert.equal(groupCsv.length, 26);
+    assert.ok(groupCsv[0].includes("score_unit"));
+    assert.ok(groupCsv.slice(1, 15).every((l) => l.startsWith('"Local"')));
+    assert.ok(groupCsv.slice(15).every((l) => l.startsWith('"Cloud"')));
     await click('[data-track="local"]');
     await $("#search").fill("qwen4");
     assert.equal(await val("[data-model]"), 4);
@@ -182,6 +218,8 @@ const { chromium } = require("playwright-core");
     );
     await $("#search").fill("Terra");
     await click('[data-track="cloud"]');
+    assert.equal(await val("[data-model]"), 1);
+    await $("#search").fill("");
     assert.equal(await val("[data-model]"), 11);
     await click('[data-track="local"]');
     const expected = await page.evaluate(() => D.rank);
@@ -209,19 +247,20 @@ const { chromium } = require("playwright-core");
     await click('[data-track="local"]');
     await click('[data-cat="overall"]');
     await click("[data-filter]");
+    assert.equal(await val('#driver option[value="Not disclosed"]'), 0);
+    await click('[data-track="both"]');
     await $("#driver").selectOption("Not disclosed");
     assert.equal(await val("[data-model]"), 11);
     await $("#hardware").selectOption("RTX 3090");
-    assert.equal(
-      await val("[data-model]"),
-      14,
-      "switching hardware should remove incompatible driver",
-    );
+    assert.equal(await val("[data-model]"), 14);
+    await click('[data-track="local"]');
     await click("[data-clear]");
     await click("[data-filter]");
     await click('[data-cat="screen"]');
+    assert.match(await txt(".meta"), /42/);
     await $("#search").fill("Heretic");
     assert.equal(await val("[data-model]"), 1);
+    await $("#search").fill("");
     await click('[data-track="cloud"]');
     await click("[data-model]");
     await page.waitForSelector("dialog[open]");
@@ -239,6 +278,18 @@ const { chromium } = require("playwright-core");
       assert.ok(await val("dialog tbody tr"));
       await page.keyboard.press("Escape");
     }
+    await page.evaluate(() => (location.hash = "board/c99"));
+    await page.waitForSelector("[data-model]");
+    assert.ok((await val("[data-model]")) > 0);
+    assert.equal(await val("dialog[open]"), 0);
+    assert.equal(
+      await page.evaluate(() =>
+        historyPlot([{ accepted: 3, n: 4, phase: "p", date: "2026" }]).includes(
+          "NaN",
+        ),
+      ),
+      false,
+    );
     assert.deepEqual(errors, []);
     console.log("OK", b.version());
   } finally {

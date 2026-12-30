@@ -1,6 +1,6 @@
 """Build offline CheifBench. No network or server required."""
 from pathlib import Path
-import csv,json,gzip,base64,re,argparse,html
+import csv,json,gzip,base64,re,argparse,os
 web=Path(__file__).resolve().parent
 repo=web.parent
 
@@ -20,8 +20,8 @@ def load():
         key=row['setup']; row['date']=dates.get(key+'/'+row['phase'],'')
         cfg=configs.get(key,{})
         src=cfg.get('model','')+' '+cases.get(cfg.get('case'),{}).get('source','')+' '+row['label']
-        match=re.search(r'(?:IQ|Q)[2-8](?:_[A-Z0-9]+)*|NVFP4|BF16',src)
-        row['quant']=match[0] if match else 'Unreported'
+        match=re.search(r'(?:IQ|Q)[2-8](?:_[A-Z0-9]+)*|NVFP4|BF16|FP16|FP8|AWQ|GPTQ',src,re.I)
+        row['quant']=match[0].upper() if match else 'Unreported'
     data['studies']={k:title for k,title in re.findall(r'^\| ([A-N]) \| \[([^\]]+)\]',read('../hive-matrix/README.md'),re.M)}
     coverage={r['test_id']:r for r in rows('hive-matrix/04-studies/coverage.csv')}
     data['criteria']=[{**coverage[r['test_id']],**r} for r in rows('hive-matrix/criteria.csv')]
@@ -31,29 +31,39 @@ def load():
         r.update(claim)
     data['conflicts']=json.loads(read('../hive-matrix/04-studies/conflicts.json'))
     data['methods']=read('../METHODOLOGY.md');data['hardware']=read('../environment/README.md')
-    data['systems']=[[s.strip().replace('**','').replace('`','') for s in line.split('|')[1:-1]] for line in data['hardware'].splitlines() if line.startswith('| ')][1:]
+    data['systems']=[[s.strip().replace('**','').replace('`','') for s in line.split('|')[1:-1]] for line in data['hardware'].split('| System |',1)[1].split('\n\n',1)[0].splitlines()[2:] if line.startswith('| ') and not re.match(r'^\|\s*[:-]',line)]
     data['library']={}
     for p in sorted((repo/'results/atlas').glob('*.csv')):
         with p.open(newline='',encoding='utf8') as f:data['library'][p.stem]=list(csv.reader(f))
     data['team']=read('../results/team/Screen.md');data['scaling']=read('../results/team/draft-scaling.md')
-    data['repair']=rows('results/repair/modes.csv');data['voice']=rows('results/speech/recognition.numeric.csv')
+    for key,source in [('repair-trials','results/repair/modes.csv'),('recognition-by-clip','results/speech/recognition.numeric.csv')]:
+        with (repo/source).open(newline='',encoding='utf8') as f:data['library'][key]=list(csv.reader(f))
     data['retrieval']=read('../results/language/rerankers.md');data['nlp']=read('../results/language/RESULTS.md')
     data['pocket']=read('../results/speech/Pocket.md');data['notes']=read('../results/README.md')
     return data
 
 def build(out,plain=True):
-    if not plain and out.resolve().is_relative_to((repo/"docs").resolve()):
-        raise SystemExit("Private preview cannot be written under docs")
+    absolute=Path(os.path.abspath(out))
+    if not plain and (absolute.is_relative_to(repo) or out.resolve().is_relative_to(repo)):
+        raise SystemExit('Write the illustrated preview outside the repository')
+    if out.is_symlink() or absolute!=out.resolve() or (out.exists() and out.stat().st_nlink!=1):
+        raise SystemExit('Only write directly to an unlinked regular file')
     data=load()
     media=web/'media'
     for f in media.glob('*.woff2'):
         data[f.stem+'License']=f.with_suffix('.txt').read_text()
-    payload=b64(gzip.compress(json.dumps(data,ensure_ascii=False,separators=(',',':')).encode(),mtime=0))
+    data['publicEdition']=plain
+    raw=json.dumps(data,ensure_ascii=False,separators=(',',':'))
+    if plain and re.search(r'(?i)github.com/KeiferKurre|\bcalli\b|openart\.ai|data:image/|/home/|file://',raw):
+        raise SystemExit('Non-public data detected; review source')
+    payload=b64(gzip.compress(raw.encode(),mtime=0))
     art={} if plain else {f.stem:'data:image/webp;base64,'+b64(f.read_bytes()) for f in sorted(media.glob('*.webp'))}
     style=read('style.css')
     for f in media.glob('*.woff2'):style=style.replace('@@'+f.stem+'@@',b64(f.read_bytes()))
     page=read('shell.html').replace('@@style@@',style).replace('@@payload@@',payload).replace('@@art@@',json.dumps(art)).replace('@@app@@',read('app.js'))
-    if plain:page=page.replace('https://github.com/KeiferKurre/CheifBench','#lab')
+    if plain:
+        page=page.replace('https://github.com/KeiferKurre/CheifBench','#lab').replace('img-src data:',"img-src 'none'")
+        if 'data:image/' in page or 'const ART={};' not in page:raise SystemExit('Unexpected art in release')
     assert '@@' not in page
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(page,encoding='utf8')

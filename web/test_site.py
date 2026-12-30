@@ -30,9 +30,11 @@ class Archive(unittest.TestCase):
  def test_public_build_is_art_free(self):
   page=(root/'docs/index.html').read_text()
   self.assertTrue('const ART={};' in page,'public output must have no illustrations')
-  self.assertNotIn('data:image/webp;',page)
+  self.assertNotIn('data:image/',page)
+  self.assertIn("img-src 'none'",page)
   self.assertNotIn('github.com/KeiferKurre',page)
   raw=gzip.decompress(base64.b64decode(re.search(r'id="payload">([^<]+)',page)[1])).decode()
+  self.assertNotIn('github.com/KeiferKurre',raw)
   self.assertNotRegex(raw,r'(?i)\bcalli\b|/home/|/Users/|file://|github_pat_|openart\.ai|comfyui|zargtops|desky|rack gamer|\bflowzy\b|\bcheif\b|\bGPU-[a-f0-9]{8}|[\w.-]+@[\w.-]+\.[a-z]+|t_[0-9a-f]{8}')
   self.assertTrue(all(x.name in {'index.html','.nojekyll'} for x in (root/'docs').iterdir()))
 if __name__=='__main__': unittest.main()

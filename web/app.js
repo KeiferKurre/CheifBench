@@ -113,7 +113,7 @@ function mast() {
         "Explore coding results from local hardware and cloud models.",
         S.cat,
         [
-          ["chip", D.full.length, "local setups"],
+          ["chip", collection("local").length, "local setups"],
           [
             "cloud",
             D.rank.filter(
@@ -178,17 +178,21 @@ function render() {
       )}</nav><a href="${repo}" target="_blank" rel="noopener noreferrer" class="right btn git"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.57v-2.2c-3.24.7-3.92-1.36-3.92-1.36-.54-1.35-1.3-1.7-1.3-1.7-1.06-.73.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.04 1.8 2.73 1.27 3.4.97.1-.75.41-1.27.75-1.56-2.59-.29-5.32-1.29-5.32-5.76 0-1.27.45-2.31 1.21-3.12-.12-.3-.53-1.49.12-3.08 0 0 .98-.32 3.21 1.19a11.14 11.14 0 0 1 5.85 0c2.23-1.51 3.21-1.19 3.21-1.19.65 1.59.24 2.78.12 3.08.76.81 1.21 1.85 1.21 3.12 0 4.48-2.73 5.47-5.33 5.76.42.36.79 1.07.79 2.16v3.21c0 .32.21.68.81.56A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub ${ico("arrow")}</a>`;
   $("#footer").innerHTML =
     '<strong>CheifBench</strong> December 2026 snapshot <a class="right" href="#methods">Methodology</a><button data-credits>Font licenses</button>';
-  if (model && !collection().some((x) => x.id === model)) {
-    reset();
-    S.track =
-      model.startsWith("c") && /^c[0-9]+$/.test(model) ? "cloud" : "local";
-    S.cat = collection(S.track, "overall").some((x) => x.id === model)
-      ? "overall"
-      : "screen";
+  if (model && page === "board" && !collection().some((r) => r.id === model)) {
+    const known = collection("both", "overall").find((r) => r.id === model),
+      screen = collection("local", "screen").some((r) => r.id === model);
+    if (!known && !screen) {
+      model = null;
+      history.replaceState(null, "", "#board");
+    } else {
+      reset();
+      S.track = known?.track.toLowerCase() || "local";
+      S.cat = known ? "overall" : "screen";
+    }
   }
   document.title = "CheifBench · " + views[page][0];
   mast();
-  if (!ART.overall)
+  if (D.publicEdition)
     $(".git").outerHTML =
       '<button class="btn right git" data-standings>' +
       ico("export") +
@@ -201,6 +205,7 @@ function render() {
   else if ($("#detail").open) $("#detail").close();
 }
 function collection(track = S.track, cat = S.cat) {
+  if (track === "cloud" && cat === "screen") return [];
   let list =
     cat === "screen"
       ? D.screen.map((s, i) => ({
@@ -228,13 +233,15 @@ function collection(track = S.track, cat = S.cat) {
         : D.cloud.find((p) => p["Model / route"] === name);
     const family = local
       ? name.split(/[, ]/)[0]
-      : name.startsWith("gpt")
+      : /^(gpt|o[134])/i.test(name)
         ? "OpenAI"
-        : name.startsWith("claude")
+        : /^claude/i.test(name)
           ? "Anthropic"
-          : name.startsWith("gemini")
+          : /^gemini/i.test(name)
             ? "Google"
-            : "Orchestrator";
+            : /^orchestrator/i.test(name)
+              ? "Orchestrator"
+              : "Undisclosed";
     const id = local ? phase.setup : "c" + D.cloud.indexOf(raw),
       quant = local ? phase.quant : "Not disclosed",
       hw = local ? "RTX 3090" : "Hosted",
@@ -295,14 +302,16 @@ function mark(r) {
 }
 function board() {
   const screen = S.cat === "screen";
-  const pool = collection("both", S.cat);
+  const pool = collection();
   const opts = (key, label) =>
     field(
       key,
       label,
       [
         ["", "All"],
-        ...[...new Set(pool.map((r) => r[key]))].sort().map((v) => [v, v]),
+        ...[...new Set(pool.map((r) => (key === "hardware" ? r.hw : r[key])))]
+          .sort()
+          .map((v) => [v, v]),
       ],
       S[key],
     );
@@ -324,16 +333,7 @@ function board() {
       )}</div><div class="tools">${search("search", S.query, "Search models")}<button class="btn" data-filter aria-expanded="${S.filters}">${ico("filter")}Filters${count ? " (" + count + ")" : ""}</button><button class="btn icon" data-csv title="Export visible results" aria-label="Export CSV">${ico("export")}</button></div></div>
  ${
    S.filters
-     ? `<div class="filterbox">${opts("family", "Family / provider")}${opts("quant", "Quantization")}${field(
-         "hardware",
-         "Hardware",
-         [
-           ["", "All"],
-           ["RTX 3090", "RTX 3090"],
-           ["Hosted", "Hosted"],
-         ],
-         S.hardware,
-       )}${opts("driver", "Driver record")}<button class="btn" data-clear>Reset</button><div class="hint" style="width:100%">Hardware and driver filters include both tracks. NVIDIA 621.47 was verified Dec 29, not during the runs.</div></div>`
+     ? `<div class="filterbox">${opts("family", "Family / provider")}${opts("quant", "Quantization")}${opts("hardware", "Hardware")}${opts("driver", "Driver record")}<button class="btn" data-clear>Reset</button><div class="hint" style="width:100%">Filters apply to the selected track. NVIDIA 621.47 was verified Dec 29, not during the runs.</div></div>`
      : ""
  }
  <div class="tabs">${Object.entries(cats)
@@ -352,20 +352,7 @@ function board() {
     (el) =>
       (el.onchange = () => {
         S[el.id] = el.value;
-        if (
-          ["driver", "hardware", "quant", "family"].includes(el.id) &&
-          el.value &&
-          S.track !== "both" &&
-          !collection().some(
-            (r) => (el.id === "hardware" ? r.hw : r[el.id]) === el.value,
-          )
-        ) {
-          const track = S.track === "local" ? "cloud" : "local";
-          reset();
-          S.track = track;
-          S[el.id] = el.value;
-          if (screen) S.cat = "overall";
-        }
+        retainCompatible(el.id);
         board();
       }),
   );
@@ -375,7 +362,29 @@ const timing = (r) =>
   r.local && ["overall", "screen"].includes(r.category)
     ? (r.seconds / 60).toFixed(1) + " min"
     : r.seconds.toFixed(2) + " s";
+const ordering = {
+  local: { sort: "rank", dir: 1 },
+  cloud: { sort: "rank", dir: 1 },
+};
+function retainCompatible(priority) {
+  let pool = collection();
+  for (const key of new Set([
+    priority,
+    "quant",
+    "family",
+    "driver",
+    "hardware",
+  ])) {
+    if (!key || !S[key]) continue;
+    const keep = pool.filter(
+      (r) => (key === "hardware" ? r.hw : r[key]) === S[key],
+    );
+    if (!keep.length) S[key] = "";
+    else pool = keep;
+  }
+}
 function table(track, results) {
+  const order = ordering[track];
   const local = track === "local",
     compact = S.track === "both";
   let list = results.filter((r) => r.local === local),
@@ -415,29 +424,40 @@ function table(track, results) {
       quant: `<span class="pill">${esc(r.quant)}</span>`,
       family: r.family,
     })[k];
-  return `<div class="pane" style="--color:${color}"><div class="head"><span class="hint">${ico(local ? "chip" : "cloud")} ${h} &nbsp;·&nbsp; ${list.length} ${local ? "setups" : "routes"} &nbsp;·&nbsp; ${local ? (S.cat === "screen" ? 38 : 144) + " tasks per setup" : "5 packets per route"}</span><a href="#methods" class="hint">${ico("info")} Scoring</a></div>
- <div class="sheet ${compact ? "compact" : ""}">${list.length ? `<div class="tablebox"><table aria-label="${h} results"><thead><tr>${cols.map(([k, t, cl]) => `<th class="${cl || ""} ${num(k)}" ${k === S.sort ? `aria-sort="${S.dir === 1 ? "ascending" : "descending"}"` : ""}><button class="sort" data-sort="${k}" title="Sort by ${t === "#" ? "rank" : t}">${t}${ico(S.sort === k ? (S.dir > 0 ? "up" : "down") : "sort")}</button></th>`).join("")}<th></th></tr></thead><tbody>${list.map((r) => `<tr data-id="${r.id}">${cols.map(([k, t, cl]) => `<td class="${cl || ""} ${num(k)} ${k === "title" ? "modelcell" : "num"}">${cell(r, k)}</td>`).join("")}<td class="chev">${ico("right")}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty"><h3>No matching ${local ? "setups" : "routes"}</h3><p>Try a broader search.</p><button class="btn" style="margin:auto" data-clear>Clear filters</button></div>`}</div></div>`;
+  return `<div class="pane" data-pane="${track}" style="--color:${color}"><div class="head"><span class="hint">${ico(local ? "chip" : "cloud")} ${h} &nbsp;·&nbsp; ${list.length} ${local ? "setups" : "routes"} &nbsp;·&nbsp; ${local ? (S.cat === "screen" ? 38 : 144) + " tasks per setup" : "5 packets per route"}</span><a href="#methods" class="hint">${ico("info")} Scoring</a></div>
+ <div class="sheet ${compact ? "compact" : ""}">${list.length ? `<div class="tablebox"><table aria-label="${h} results"><thead><tr>${cols.map(([k, t, cl]) => `<th class="${cl || ""} ${num(k)}" ${k === order.sort ? `aria-sort="${order.dir === 1 ? "ascending" : "descending"}"` : ""}><button class="sort" data-sort="${k}" title="Sort by ${t === "#" ? "rank" : t}">${t}${ico(order.sort === k ? (order.dir > 0 ? "up" : "down") : "sort")}</button></th>`).join("")}<th></th></tr></thead><tbody>${list.map((r) => `<tr data-id="${r.id}">${cols.map(([k, t, cl]) => `<td class="${cl || ""} ${num(k)} ${k === "title" ? "modelcell" : "num"}">${cell(r, k)}</td>`).join("")}<td class="chev">${ico("right")}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty"><h3>No matching ${local ? "setups" : "routes"}</h3><p>Try a broader search.</p><button class="btn" style="margin:auto" data-clear>Clear filters</button></div>`}</div></div>`;
 }
 function tables() {
   const list = collection().filter(
     (r) =>
       (!S.hardware || r.hw === S.hardware) &&
       ["driver", "quant", "family"].every((k) => !S[k] || r[k] === S[k]) &&
-      normal([r.name, r.title, r.family, r.quant, r.id].join(" ")).includes(
-        normal(S.query),
-      ),
+      S.query
+        .trim()
+        .split(/\s+/)
+        .every((token) =>
+          normal(
+            [r.name, r.title, r.family, r.quant, r.id, r.hw, r.subtitle].join(
+              " ",
+            ),
+          ).includes(normal(token)),
+        ),
   );
-  list.sort(
-    (a, b) =>
-      S.dir *
-        (typeof a[S.sort] === "string"
-          ? a[S.sort].localeCompare(b[S.sort])
-          : a[S.sort] - b[S.sort]) || a.rank - b.rank,
-  );
-  rows = list;
+  rows = ["local", "cloud"].flatMap((k) => {
+    const { sort, dir } = ordering[k];
+    return list
+      .filter((r) => r.track.toLowerCase() === k)
+      .sort(
+        (a, b) =>
+          dir *
+            (typeof a[sort] === "string"
+              ? a[sort].localeCompare(b[sort])
+              : a[sort] - b[sort]) || a.rank - b.rank,
+      );
+  });
   const both = S.track === "both";
   $("#boardbody").innerHTML =
-    `${both ? '<div class="screenhint">Different tasks and timing boundaries. Compare ranks within each column only.</div>' : ""}<div class="sheets ${both ? "split" : ""}">${(both ? ["local", "cloud"] : [S.track]).map((k) => table(k, list)).join("")}</div><p class="note">${S.cat === "screen" ? "The screen is included in extended runs. Ties follow the recorded screen order." : S.cat === "speed" ? "Median elapsed time. Local: ≥90% accepted. Cloud: five packets, all checks passed." : "Ranked by passes, then elapsed time. Cloud rankings include only clean, complete routes."} ${S.track !== "cloud" && ["overall", "screen"].includes(S.cat) ? "Energy and throughput cover the selected run." : ""} <a href="#lab">Browse all studies →</a></p>`;
+    `${both ? '<div class="screenhint">Different tasks and timing boundaries. Compare ranks within each column only.</div>' : ""}<div class="sheets ${both ? "split" : ""}">${(both ? ["local", "cloud"] : [S.track]).map((k) => table(k, rows)).join("")}</div><p class="note">${S.cat === "screen" ? "The screen is included in extended runs. Ties follow the recorded screen order." : S.cat === "speed" ? "Median elapsed time. Local: ≥90% accepted. Cloud: five packets, all checks passed." : "Ranked by passes, then elapsed time. Cloud rankings include only clean, complete routes."} ${S.track !== "cloud" && ["overall", "screen"].includes(S.cat) ? "Energy and throughput cover the selected run." : ""} <a href="#lab">Browse all studies →</a></p>`;
   $("[data-csv]").disabled = !rows.length;
 }
 function exportRows(name, list) {
@@ -446,7 +466,10 @@ function exportRows(name, list) {
     quote = (v) =>
       '"' +
       String(v ?? "")
-        .replace(/^([=+@-])/, "'$1")
+        .replace(
+          /^(?!-?\d+(?:\.\d+)?(?:e[+-]?\d+)?$)(?=[\t\r\n]|\s*[=+@-])/i,
+          "'",
+        )
         .replaceAll('"', '""') +
       '"';
   const blob = new Blob(
@@ -463,7 +486,12 @@ function exportRows(name, list) {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
+function resetOrder() {
+  for (const order of Object.values(ordering))
+    Object.assign(order, { sort: "rank", dir: 1 });
+}
 function reset() {
+  resetOrder();
   Object.assign(S, {
     sort: "rank",
     dir: 1,
@@ -475,18 +503,25 @@ function reset() {
   });
 }
 document.addEventListener("click", (e) => {
+  if (e.target.closest(".skip")) {
+    e.preventDefault();
+    $("#main").focus();
+    return;
+  }
   const el = e.target.closest("button,[data-id]");
   if (!el) return;
   const d = el.dataset;
   if (d.track) {
-    reset();
+    resetOrder();
     S.track = d.track;
-    if (S.cat === "screen") S.cat = "overall";
+    if (S.cat === "screen" && S.track !== "local") S.cat = "overall";
+    retainCompatible();
     mast();
     board();
   } else if (d.cat) {
-    reset();
+    resetOrder();
     S.cat = d.cat;
+    retainCompatible();
     mast();
     board();
     const active = $('[data-cat="' + S.cat + '"]');
@@ -503,42 +538,38 @@ document.addEventListener("click", (e) => {
   } else if ("csv" in d)
     exportRows(
       S.cat,
-      rows.map(
-        ({
-          track,
-          rank,
-          name,
-          passed,
-          possible,
-          seconds,
-          timing,
-          quant,
-          hw,
-          driver,
-        }) => ({
-          track,
-          rank,
-          name,
-          passed,
-          possible,
-          seconds,
-          timing,
-          quant,
-          hw,
-          driver,
-        }),
-      ),
+      rows.map((r) => ({
+        track: r.track,
+        category: r.category,
+        rank: r.rank,
+        name: r.name,
+        passed: r.passed,
+        possible: r.possible,
+        score_unit: r.score_unit || "assignments",
+        pass_pct: +r.rate.toFixed(3),
+        seconds: r.seconds,
+        timing: r.timing,
+        quant: r.quant,
+        hardware: r.hw,
+        driver: r.driver,
+        passes_per_hour: r.local && r.timing === "total" ? r.throughput : "",
+        gpu_wh: r.local && r.timing === "total" ? r.energy : "",
+      })),
     );
   else if (d.sort) {
-    S.dir =
-      S.sort === d.sort
-        ? -S.dir
+    const track = el.closest("[data-pane]").dataset.pane,
+      order = ordering[track];
+    order.dir =
+      order.sort === d.sort
+        ? -order.dir
         : ["rate", "accepted", "throughput"].includes(d.sort)
           ? -1
           : 1;
-    S.sort = d.sort;
+    order.sort = d.sort;
     tables();
-    $(`[data-sort="${S.sort}"]`)?.focus({ preventScroll: true });
+    $(`[data-pane="${track}"] [data-sort="${d.sort}"]`)?.focus({
+      preventScroll: true,
+    });
   } else if (d.model || d.id) {
     prevScroll = scrollY;
     location.hash = "board/" + (d.model || d.id);
@@ -554,11 +585,12 @@ window.addEventListener("keydown", (e) => {
     e.key === "/" &&
     !e.metaKey &&
     !e.ctrlKey &&
-    !$("#detail").open &&
     !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)
   ) {
     e.preventDefault();
-    $("input[type=search]")?.focus();
+    (dialog.open ? dialog : document)
+      .querySelector("input[type=search]")
+      ?.focus();
   }
 });
 function abstractArt(key) {
@@ -628,17 +660,19 @@ const grid = (headers, body) =>
 function historyPlot(ps) {
   let pass = 0,
     n = 0;
+  if (!ps.length) return "<p>No dated history.</p>";
   const points = ps.map((p, i) => {
     pass += +p.accepted;
     n += +p.n;
     return {
-      x: 52 + (i * 560) / (ps.length - 1),
+      x: ps.length === 1 ? 332 : 52 + (i * 560) / (ps.length - 1),
       y: 148 - (120 * pass) / n,
-      score: pass + "/" + n,
+      score: ((100 * pass) / n).toFixed(1) + "%",
+      detail: esc(`${pass}/${n} · ${p.date || "undated"} CST`),
       label: p.phase,
     };
   });
-  return `<h3>Acceptance over time</h3><p class="note">Cumulative passes across recorded phases, ordered by first assignment start (CST). Task mix changes between phases.</p><div class="chart"><svg class="history" role="img" aria-label="${points.map((p) => p.label + ": " + p.score).join("; ")}" viewBox="0 0 660 195">${[0, 50, 100].map((y) => `<path d="M52 ${148 - 1.2 * y}H617" stroke="#383248"/><text x="4" y="${153 - 1.2 * y}">${y}%</text>`).join("")}<polyline fill="none" stroke="var(--mint)" stroke-width="3" points="${points.map((p) => p.x + "," + p.y).join(" ")}"/>${points.map((p) => `<circle cx="${p.x}" cy="${p.y}" r="5" fill="var(--mint)"><title>${p.label} · ${p.score}</title></circle><text x="${p.x}" y="${p.y - 11}" text-anchor="middle">${p.score}</text><text x="${p.x}" y="175" text-anchor="middle">${p.label}</text>`).join("")}</svg></div>`;
+  return `<h3>Cumulative acceptance by phase</h3><p class="note">Cumulative passes across recorded phases, ordered by first assignment start (CST). Task mix changes between phases.</p><div class="chart"><svg class="history" role="img" aria-label="${points.map((p) => p.label + ": " + p.score).join("; ")}" viewBox="0 0 660 195">${[0, 50, 100].map((y) => `<path d="M52 ${148 - 1.2 * y}H617" stroke="#383248"/><text x="4" y="${153 - 1.2 * y}">${y}%</text>`).join("")}<polyline fill="none" stroke="var(--mint)" stroke-width="3" points="${points.map((p) => p.x + "," + p.y).join(" ")}"/>${points.map((p) => `<circle cx="${p.x}" cy="${p.y}" r="5" fill="var(--mint)"><title>${esc(p.label)} · ${p.score} · ${p.detail}</title></circle><text x="${p.x}" y="${p.y - 11}" text-anchor="middle">${p.score}</text><text x="${p.x}" y="175" text-anchor="middle">${p.label}</text>`).join("")}</svg></div>`;
 }
 function profile(id) {
   const r =
@@ -652,9 +686,11 @@ function profile(id) {
   if (local) {
     const ps = D.phases
       .filter((p) => p.setup === id)
-      .sort((a, b) => a.date.localeCompare(b.date));
-    const full = ps.length > 2;
-    const set = full ? D.full.find((x) => x.Setup === r.name) : r.raw;
+      .sort((a, b) => (a.date || "z").localeCompare(b.date || "z"));
+    const fullSet = D.full.find((x) => x.Setup === r.name),
+      full = !!fullSet,
+      set = fullSet || r.raw;
+    body += `<h3>${full ? "Extended run · 144 assignments" : "Screen · 38 assignments"}</h3>`;
     body += facts([
       ["Screen", D.screen.find((x) => x.Setup === r.name).Accepted],
       ["Extended", full ? set.Accepted : "Not completed"],
@@ -713,7 +749,7 @@ function profile(id) {
           cats[x.category][0],
           "#" + x.rank,
           x.passed + "/" + x.possible,
-          (+x.seconds).toFixed(2) + " s",
+          timing({ ...x, local, seconds: +x.seconds }),
           x.timing,
         ]),
       );
@@ -833,13 +869,26 @@ function rich(md) {
       l.startsWith("[CheifBench]")
     )
       continue;
+    if (l.startsWith("```")) {
+      const block = [];
+      while (++i < lines.length && !lines[i].trim().startsWith("```"))
+        block.push(lines[i]);
+      output.push("<pre>" + esc(block.join("\n")) + "</pre>");
+      continue;
+    }
     if (l.startsWith("|")) {
       let cells = [];
-      while (i < lines.length && lines[i].startsWith("|")) {
+      while (i < lines.length && lines[i].trim().startsWith("|")) {
         const a = lines[i++]
           .split("|")
           .slice(1, -1)
-          .map((t) => t.trim().replaceAll("**", ""));
+          .map((t) =>
+            t
+              .trim()
+              .replaceAll("**", "")
+              .replaceAll("`", "")
+              .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"),
+          );
         if (!/^:?-+/.test(a[0])) cells.push(a);
       }
       i--;
@@ -880,7 +929,7 @@ function guide() {
     return;
   }
   $("#work").innerHTML =
-    `<div id="systems" class="row"><h2>Test systems</h2>${search("hw", "", "Search hardware or drivers")}</div><p class="note">Inventory dates are not run dates. Driver versions are shown only where recorded.</p><div id="rigs"></div><section class="reader panel">${rich(D.hardware.slice(D.hardware.indexOf("## Run-specific")))}</section>`;
+    `<div id="systems" class="row"><h2>Test systems</h2>${search("hw", "", "Search hardware or drivers")}</div><p class="note">Inventory dates are not run dates. Driver versions are shown only where recorded.</p><div id="rigs"></div><section class="reader panel">${rich(D.hardware.includes("## Run-specific") ? D.hardware.slice(D.hardware.indexOf("## Run-specific")) : D.hardware)}</section>`;
   const draw = () => {
     $("#rigs").innerHTML =
       D.systems
