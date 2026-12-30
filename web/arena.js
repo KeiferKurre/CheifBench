@@ -14,8 +14,15 @@ const modes = {
     "LTT",
     "Two setups. Only the assignments they actually shared.",
   ],
+  coding: [
+    "Code Duel",
+    "Code <em>Duel</em>",
+    "gamer",
+    "Gamer",
+    "Local vs cloud. Four Python jobs, three attempts each, no second chances within an attempt.",
+  ],
   relay: [
-    "Local vs cloud",
+    "Relay 12",
     "Local <em>vs cloud</em>",
     "overall",
     "Professor",
@@ -109,6 +116,7 @@ function arena() {
   ({
     battle,
     team,
+    coding,
     relay,
     gpu,
     cost,
@@ -277,16 +285,102 @@ async function share(names, scores, total, label, summary, pic) {
     );
   });
   ink(summary, 598, 26);
-  ink("DEC 2026   /   v1.0.0", 689, 21, "#bfabff");
+  ink("DEC 2026   /   v1.1.0", 689, 21, "#bfabff");
   ink("keiferkurre.github.io/CheifBench/", 744, 29);
   const a = document.createElement("a");
   a.download = "CheifBench-" + route()[0] + ".png";
   a.href = c.toDataURL("image/png");
   a.click();
 }
+function coding(node) {
+  const { rows, summary, prompts } = D.duel;
+  const { local, cloud } = summary.routes;
+  const titles = {
+    stock: "Inventory replay",
+    slots: "Meeting finder",
+    trips: "Ticket planner",
+    rota: "Crew dispatch",
+  };
+  const records = rows
+    .filter((r) => r.track === "local")
+    .map((a) => {
+      const b = rows.find(
+        (r) =>
+          r.track === "cloud" && r.task === a.task && r.repeat === a.repeat,
+      );
+      return {
+        item: titles[a.task],
+        group: `Run ${a.repeat} · ${a.client_s}s / ${b.client_s}s`,
+        a: +(a.status === "pass"),
+        b: +(b.status === "pass"),
+        n: 1,
+      };
+    });
+  const perTask = (x) => `${x.passes}/3 · ${x.interval_pct.join("–")}%`;
+  const capNote = ["local", "cloud"]
+    .map((t) => {
+      const group = rows.filter((r) => r.track === t && r.finish === "length");
+      return `${t}: ${group.length} hit the limit, ${group.filter((r) => r.answer_bytes === 0).length} with no code`;
+    })
+    .join(" · ");
+  const explanation = `Only 64/64 checks earns a pass. Median client time: ${local.median_s.toFixed(2)}s local vs ${cloud.median_s.toFixed(2)}s hosted. Local generation was capped at 4,096 tokens including reasoning; the cloud cap was undisclosed. Finish reports — ${capNote}. Not a model speed ranking.`;
+  node.innerHTML = `<div class="strip"><h2>01 · Matched Python assignments</h2><a href="#arena/relay">Original Relay 12 pilot →</a></div>
+ <div id="scoreline"></div>
+ <section id="code-scores"><h2>How often did the code work?</h2>
+ <p>Passes and 95% Wilson intervals by assignment. Three attempts give wide ranges. Distinct responses count unique text, including empty output. Repeats may be identical, so these are descriptive, not independent estimates.</p>
+ ${grid(
+   ["Assignment", "Local", "Cloud", "Distinct responses · A / B"],
+   Object.entries(summary.tasks).map(([k, v]) => [
+     titles[k],
+     perTask(v.local),
+     perTask(v.cloud),
+     v.local.distinct_sources + " / " + v.cloud.distinct_sources,
+   ]),
+ )}</section>
+ <details id="attempts-log"><summary>Attempt log · checks, timing and failures</summary>
+ <p>All times are end-to-end client seconds, excluding grading. A first miss refers to the numbered fixture. An execution failure, timeout or invalid response earns zero checks.</p>
+ ${grid(
+   [
+     "Assignment",
+     "Attempt",
+     "Route",
+     "Checks",
+     "Verdict",
+     "First miss",
+     "Seconds",
+     "Finish",
+   ],
+   rows.map((r) => [
+     titles[r.task],
+     r.repeat,
+     r.track,
+     r.passed + "/" + r.total,
+     r.finish === "length" && r.answer_bytes === 0
+       ? "Limit · no code"
+       : r.status,
+     r.first_miss ?? "—",
+     r.client_s,
+     r.finish,
+   ]),
+ )}</details>
+ <details id="task-spec"><summary>Read the exact prompts</summary><p>${esc(prompts.system)}</p>${Object.entries(
+   prompts.tasks,
+ )
+   .map(([k, s]) => `<h3>${titles[k]}</h3><p>${esc(s)}</p>`)
+   .join("")}</details>
+ <p class="fine">One turn, no tools or feedback. Python 3.14 · isolated grading · 8,192-byte answer limit. These assignments are separate from the historical league and from Relay 12. ${source("coding/PROTOCOL.md", "Frozen protocol")} · ${source("coding/receipts.json", "Receipts")}</p>`;
+  scoreline(
+    records,
+    ["Local · " + local.model, "Cloud · " + cloud.model],
+    "Code Duel 01 · Python · 4 jobs × 3 runs",
+    explanation,
+    "coding/README.md",
+    "gamer",
+  );
+}
 function relay(node) {
   const { local: a, cloud: b, key, questions } = D.relay;
-  node.innerHTML = `<div class="strip"><h2>Relay 12 · one attempt each</h2><a href="#arena/submit">Run the packet →</a></div><div id="scoreline"></div><details><summary>Read the questions and all answers</summary>${questions
+  node.innerHTML = `<div class="strip"><h2>Relay 12 · one attempt each</h2><a href="#arena/coding">Try Code Duel →</a><a href="#arena/submit">Run the packet →</a></div><div id="scoreline"></div><details><summary>Read the questions and all answers</summary>${questions
     .map((q, i) => {
       const k = q[0];
       return `<p>${esc(q)}<br><b>A:</b> ${esc(a.answers[k])}　<b>B:</b> ${esc(b.answers[k])}　<b>Key:</b> ${esc(key[k])}</p>`;

@@ -90,6 +90,59 @@ const assert = require("node:assert/strict"),
     assert.equal(await p.inputValue("#rival"), "iq3");
     await p.selectOption("#division", "cloud");
     assert.equal(await p.locator("#ledger tr").count(), 6);
+    await go("coding");
+    assert.equal(await p.locator("#ledger tbody tr").count(), 12);
+    assert.equal(await p.locator("#code-scores tbody tr").count(), 4);
+    assert.equal(await p.locator("#attempts-log tbody tr").count(), 24);
+    assert.match(await text(), /Wilson/);
+    assert.match(await text(), /4,096 tokens/);
+    assert.equal(
+      await p
+        .locator("#attempts-log tbody tr")
+        .filter({ hasText: "Limit · no code" })
+        .count(),
+      await p.evaluate(
+        () =>
+          D.duel.rows.filter((r) => r.finish === "length" && !r.answer_bytes)
+            .length,
+      ),
+    );
+    assert.deepEqual(
+      await p.evaluate(() =>
+        Array.from(
+          document.querySelectorAll("#scoreline .slab strong"),
+          (x) => x.textContent,
+        ),
+      ),
+      await p.evaluate(() =>
+        Object.values(D.duel.summary.routes).map((x) => x.passes + "/12"),
+      ),
+    );
+    await snap("coding");
+    await p.check("#delta");
+    assert.equal(
+      await p.locator("#ledger tbody tr").count(),
+      await p.evaluate(
+        () =>
+          D.duel.rows.filter(
+            (r) =>
+              r.track === "local" &&
+              D.duel.rows.some(
+                (b) =>
+                  b.track === "cloud" &&
+                  b.task === r.task &&
+                  b.repeat === r.repeat &&
+                  (b.status === "pass") !== (r.status === "pass"),
+              ),
+          ).length,
+      ),
+    );
+    const [image] = await Promise.all([
+      p.waitForEvent("download"),
+      p.click("#shareCard"),
+    ]);
+    if (process.env.SHOTS)
+      await image.saveAs(path.join(process.env.SHOTS, "coding.png"));
     await go("relay");
     assert.match(await text(), /11\/12/);
     assert.match(await text(), /12\/12/);
@@ -175,6 +228,7 @@ const assert = require("node:assert/strict"),
     for (const width of [320, 390, 768, 1024, 1360]) {
       await p.setViewportSize({ width, height: 850 });
       for (const s of [
+        "coding",
         "battle",
         "team",
         "relay",
@@ -198,7 +252,7 @@ const assert = require("node:assert/strict"),
           ),
           s + " " + width,
         );
-        if (width === 390 && ["team", "battle", "cost"].includes(s))
+        if (width === 390 && ["team", "battle", "cost", "coding"].includes(s))
           await snap(s + "-phone");
       }
     }
