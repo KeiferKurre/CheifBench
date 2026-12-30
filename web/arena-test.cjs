@@ -22,7 +22,9 @@ const assert = require("node:assert/strict"),
     ).href;
     const go = async (s) => {
       await p.goto(base + "#arena/" + s);
-      await p.waitForSelector("#ar-" + s);
+      await p.waitForSelector(
+        s === "overnight/cad" ? "#night-cad" : "#ar-" + s,
+      );
       await p.evaluate(() => document.fonts.ready);
     };
     const text = () => p.innerText("#arena");
@@ -90,6 +92,25 @@ const assert = require("node:assert/strict"),
     assert.equal(await p.inputValue("#rival"), "iq3");
     await p.selectOption("#division", "cloud");
     assert.equal(await p.locator("#ledger tr").count(), 6);
+    await go("overnight");
+    assert.equal(await p.locator("#night-core tbody tr").count(), 3);
+    assert.match(await text(), /17,664/);
+    assert.equal(await p.locator("#night-detail tbody tr").count(), 3);
+    assert.match(await p.innerText("#night-detail"), /819/);
+    await snap("overnight");
+    await p.selectOption("#condition", "clicks");
+    await p.waitForSelector('#night-detail[data-condition="clicks"]');
+    assert.match(await p.innerText("#night-detail"), /16 \/ 1,344/);
+    await p.click('a[href="#arena/overnight/cad"]');
+    await p.waitForSelector("#night-cad");
+    assert.equal(await p.locator("#night-cad tbody tr").count(), 5);
+    assert.match(await text(), /240 of 260/);
+    await p.reload();
+    await p.waitForSelector("#night-cad");
+    await p.selectOption("#cad-track", "cpu");
+    await p.waitForSelector('#night-cad[data-track="cpu"]');
+    assert.match(await text(), /0 of 170/);
+    await snap("cad");
     await go("headroom");
     assert.deepEqual(
       await p.locator("#scoreline .slab strong").allTextContents(),
@@ -314,6 +335,8 @@ const assert = require("node:assert/strict"),
     for (const width of [320, 390, 768, 1024, 1360]) {
       await p.setViewportSize({ width, height: 850 });
       for (const s of [
+        "overnight",
+        "overnight/cad",
         "headroom",
         "budget",
         "coding",
@@ -342,7 +365,15 @@ const assert = require("node:assert/strict"),
         );
         if (
           width === 390 &&
-          ["team", "battle", "cost", "coding", "budget", "headroom"].includes(s)
+          [
+            "team",
+            "battle",
+            "cost",
+            "coding",
+            "budget",
+            "headroom",
+            "overnight",
+          ].includes(s)
         )
           await snap(s + "-phone");
       }

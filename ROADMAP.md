@@ -2,7 +2,9 @@
 
 [Current release](CHANGELOG.md) · [Request a benchmark](https://github.com/KeiferKurre/CheifBench/issues/new?template=request.yml) · [Discuss methods](https://github.com/KeiferKurre/CheifBench/discussions)
 
-## Now · v1.3
+## Now · v1.4
+
+- [Overnight specialist results](results/overnight/README.md): three speech systems, five CAD setups and two separate CAD tests.
 
 - [Code Duel 03](headroom/README.md): compare smaller generation caps against 32K on four fresh tasks.
 
@@ -15,6 +17,8 @@
 - Run the [Relay 12 pilot](challenge/README.md) and submit public receipts for review.
 
 ## Next experiments
+
+- Validate generated CAD source in isolation before reporting geometry or printability.
 
 1. **Test repository-level fixes.** Use matched tool budgets and fresh repositories, with more independent jobs before recommending a default generation limit.
 2. **Reviewer value.** Rotate reviewers on the same blinded submissions. Publish rescues, lost passes, functional regressions, time and energy against a no-review control.

@@ -75,3 +75,7 @@ Report cards select the highest acceptance fraction, then largest sample. They d
 ## Code Duel 03
 
 [Protocol](headroom/PROTOCOL.md) · [Results](headroom/README.md). A fresh local-only comparison of 18K, 20K and 24K against 32K, reasoning on. Each candidate must match the control on each job, pass every job at least once, and avoid blanks and length stops. This screening rule is not a statistical equivalence test. Neither prior trial is pooled with this one.
+
+## Overnight trials · 30 December 2026
+
+[Speech and CAD protocol and coverage](results/overnight/README.md). Use only rounds complete for all systems in a track. Separate the first screen from repeated stress conditions and non-speech controls. An end token is not evidence of valid geometry. These tracks do not enter the coding leaderboard.

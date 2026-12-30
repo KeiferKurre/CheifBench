@@ -1,0 +1,4 @@
+system,hardware,clean,noise,pause,names,name_cases,clean_errors,clean_words,median_ms,p95_ms,peak_rss_gib,stress_exact,speech_trials,stress_errors,stress_words,false_speech,controls
+Selective Whisper,RTX 3060 FP16,62,61,61,34,36,3,473,212,536,2.13,17664,19840,5865,146630,2,3968
+Qwen3-ASR 0.6B,CPU INT8,49,40,43,15,36,20,473,610,683,1.52,12836,19840,11044,146630,22,3968
+Parakeet TDT v2,CPU INT8,46,42,37,18,36,27,473,135,167,0.86,12398,19840,12506,146630,0,3968

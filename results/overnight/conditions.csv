@@ -1,0 +1,64 @@
+system,condition,group,outputs,exact,word_errors,ref_words,nonempty,names_kept,name_cases
+Selective Whisper,clean,core,192,186,9,1419,192,102,108
+Selective Whisper,noise,core,192,183,30,1419,189,99,108
+Selective Whisper,pause,core,192,183,30,1419,189,96,108
+Selective Whisper,room,stress,1344,1193,294,9933,1326,681,756
+Selective Whisper,background,stress,1344,1244,185,9933,1337,675,756
+Selective Whisper,distant,stress,1344,819,1949,9933,1172,465,756
+Selective Whisper,quiet,stress,1344,1263,102,9933,1344,697,756
+Selective Whisper,hum,control,1344,1344,0,0,0,0,0
+Selective Whisper,clicks,control,1344,1344,0,0,0,0,0
+Selective Whisper,snr0,stress,1344,837,1469,9933,1245,468,756
+Selective Whisper,snr5,stress,1344,1149,465,9933,1313,618,756
+Selective Whisper,snr10,stress,1344,1256,260,9933,1319,674,756
+Selective Whisper,snr15,stress,1344,1282,140,9933,1334,686,756
+Selective Whisper,snr20,stress,1344,1281,110,9933,1340,707,756
+Selective Whisper,snr25,stress,1344,1286,79,9933,1344,713,756
+Selective Whisper,gap80,stress,1280,1204,124,9460,1277,671,720
+Selective Whisper,gap160,stress,1280,1215,173,9460,1266,660,720
+Selective Whisper,gap320,stress,1280,1208,214,9460,1259,658,720
+Selective Whisper,slow,stress,1280,1212,109,9460,1279,645,720
+Selective Whisper,fast,stress,1280,1215,192,9460,1260,666,720
+Selective Whisper,no-speech,control,1280,1278,2,0,2,0,0
+Qwen3-ASR 0.6B,clean,core,192,147,60,1419,192,45,108
+Qwen3-ASR 0.6B,noise,core,192,120,108,1419,192,27,108
+Qwen3-ASR 0.6B,pause,core,192,129,87,1419,192,30,108
+Qwen3-ASR 0.6B,room,stress,1344,919,604,9933,1344,235,756
+Qwen3-ASR 0.6B,background,stress,1344,894,594,9933,1344,217,756
+Qwen3-ASR 0.6B,distant,stress,1344,513,1693,9933,1338,87,756
+Qwen3-ASR 0.6B,quiet,stress,1344,984,487,9933,1344,276,756
+Qwen3-ASR 0.6B,hum,control,1344,1344,0,0,0,0,0
+Qwen3-ASR 0.6B,clicks,control,1344,1340,7,0,16,0,0
+Qwen3-ASR 0.6B,snr0,stress,1344,524,1552,9933,1344,79,756
+Qwen3-ASR 0.6B,snr5,stress,1344,765,894,9933,1344,136,756
+Qwen3-ASR 0.6B,snr10,stress,1344,869,668,9933,1344,202,756
+Qwen3-ASR 0.6B,snr15,stress,1344,908,606,9933,1344,240,756
+Qwen3-ASR 0.6B,snr20,stress,1344,954,577,9933,1343,256,756
+Qwen3-ASR 0.6B,snr25,stress,1344,959,549,9933,1344,270,756
+Qwen3-ASR 0.6B,gap80,stress,1280,905,569,9460,1279,258,720
+Qwen3-ASR 0.6B,gap160,stress,1280,901,581,9460,1279,268,720
+Qwen3-ASR 0.6B,gap320,stress,1280,894,664,9460,1280,269,720
+Qwen3-ASR 0.6B,slow,stress,1280,920,503,9460,1279,254,720
+Qwen3-ASR 0.6B,fast,stress,1280,927,503,9460,1280,269,720
+Qwen3-ASR 0.6B,no-speech,control,1280,1280,0,0,6,0,0
+Parakeet TDT v2,clean,core,192,138,81,1419,192,54,108
+Parakeet TDT v2,noise,core,192,126,96,1419,192,42,108
+Parakeet TDT v2,pause,core,192,111,126,1419,192,48,108
+Parakeet TDT v2,room,stress,1344,902,651,9933,1344,325,756
+Parakeet TDT v2,background,stress,1344,923,647,9933,1344,314,756
+Parakeet TDT v2,distant,stress,1344,442,2062,9933,1344,143,756
+Parakeet TDT v2,quiet,stress,1344,936,606,9933,1344,337,756
+Parakeet TDT v2,hum,control,1344,1344,0,0,0,0,0
+Parakeet TDT v2,clicks,control,1344,1344,0,0,0,0,0
+Parakeet TDT v2,snr0,stress,1344,433,1704,9933,1344,123,756
+Parakeet TDT v2,snr5,stress,1344,764,916,9933,1344,230,756
+Parakeet TDT v2,snr10,stress,1344,920,686,9933,1344,325,756
+Parakeet TDT v2,snr15,stress,1344,941,637,9933,1344,343,756
+Parakeet TDT v2,snr20,stress,1344,969,589,9933,1344,351,756
+Parakeet TDT v2,snr25,stress,1344,962,598,9933,1344,358,756
+Parakeet TDT v2,gap80,stress,1280,890,597,9460,1280,338,720
+Parakeet TDT v2,gap160,stress,1280,818,724,9460,1280,325,720
+Parakeet TDT v2,gap320,stress,1280,689,923,9460,1280,310,720
+Parakeet TDT v2,slow,stress,1280,884,603,9460,1280,324,720
+Parakeet TDT v2,fast,stress,1280,925,563,9460,1280,317,720
+Parakeet TDT v2,no-speech,control,1280,1280,0,0,0,0,0

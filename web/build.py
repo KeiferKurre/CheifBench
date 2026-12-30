@@ -50,6 +50,9 @@ def load():
     data['duel']={key:json.loads(read('../coding/'+file+'.json')) for key,file in [('rows','receipts'),('summary','summary'),('prompts','prompts')]}
     data['budget']={key:json.loads(read('../budget/'+file+'.json')) for key,file in [('rows','receipts'),('summary','summary')]}
     data['headroom']={key:json.loads(read('../headroom/'+file+'.json')) for key,file in [('rows','receipts'),('summary','summary')]}
+    data['overnight']={key:rows('results/overnight/'+key+'.csv') for key in ('speech','conditions','cad')}
+    for key in ('speech','conditions','cad','speech-stages','cad-attempts'):
+        with (repo/'results/overnight'/(key+'.csv')).open(newline='',encoding='utf8') as f:data['library']['overnight-'+key]=list(csv.reader(f))
     return data
 
 def build(out,plain=True):

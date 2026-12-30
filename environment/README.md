@@ -30,3 +30,7 @@
 ## Limits on reproduction
 
 Exact historical driver versions, background load, board firmware, power states, model revisions and sampler values were not captured for every row. The data supports re-scoring the exported outcomes, not bit-for-bit reconstruction of every run. No live benchmark, driver update or fresh model inference was performed to assemble this snapshot.
+
+## Overnight · 30 December 2026
+
+[Speech and CAD](../results/overnight/README.md) used the multi-GPU speech system above (RTX 3060 FP16 for selective Whisper; CPU INT8 for both alternatives) and the RTX 3090 coding system. The CAD GPU worker reported RTX 3090, Torch 2.14.1+cu130, Transformers 5.21.0 and BF16. The CPU edit worker reported no GPU, Torch 2.8.0+cpu, Transformers 4.53.3 and FP32. The GPU run stopped on a placement guard; do not infer isolation or use these timings for hardware rankings. The dated driver inventory above is not a run-time driver capture.

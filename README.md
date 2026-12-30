@@ -10,6 +10,10 @@ CheifBench tests what AI models and agents can finish, how long they take, and w
 
 [Top 5](rankings/README.md) · [Model Atlas](results/README.md) · [Hive Matrix](hive-matrix/README.md) · [Test methods](METHODOLOGY.md) · [Hardware & drivers](environment/README.md)
 
+## [Overnight results · Speech and CAD](https://keiferkurre.github.io/CheifBench/#arena/overnight)
+
+Selective Whisper got **89.0% exact** on the synthetic speech stress tests. Parakeet had the fastest warm median at **135 ms**. In the separate [PrintForge trial](https://keiferkurre.github.io/CheifBench/#arena/overnight/cad), no structured tray met the geometry checks. GPU code generation is reported separately, without a geometry score. [Tables and methodology](results/overnight/README.md)
+
 ## [Code Duel 03 · Qwen4 headroom](https://keiferkurre.github.io/CheifBench/#arena/headroom)
 
 **20K, 24K and 32K tied at 11/12.** Only 32K matched the control’s pass count on every job. Even 18K left room for the longest response, and all six misses were incorrect results rather than cutoffs. [See the task breakdown](headroom/README.md) · [48 receipts](headroom/receipts.json) · [Frozen rule](headroom/PROTOCOL.md)
@@ -22,7 +26,7 @@ CheifBench tests what AI models and agents can finish, how long they take, and w
 
 **Claude Sonnet passed 12/12; local Qwen4 passed 3/12.** Both solved inventory replay. Qwen reached its generation limit without returning code on all nine other attempts. The two routes received identical tasks but had different generation budgets. [Inspect the paired outcomes](coding/README.md) · [Frozen protocol](coding/PROTOCOL.md) · [Exact prompts](coding/prompts.json) · [Replay the grading](coding/README.md#verify-offline)
 
-## [Hive Arena](https://keiferkurre.github.io/CheifBench/#arena/team) · v1.3
+## [Hive Arena](https://keiferkurre.github.io/CheifBench/#arena/team) · v1.4
 
 <a href="https://keiferkurre.github.io/CheifBench/#arena/team"><img src="web/media/queen.webp" width="32%" alt="Hive Arena"></a> <a href="https://keiferkurre.github.io/CheifBench/#arena/gpu"><img src="web/media/gamer.webp" width="32%" alt="GPU finder"></a> <a href="https://keiferkurre.github.io/CheifBench/#arena/cost"><img src="web/media/finance.webp" width="32%" alt="Cost calculator"></a>
 
@@ -90,4 +94,4 @@ All four writers stayed active. The cap stopped new speculative drafts while mor
 
 ---
 
-Snapshot · 29 December 2026　 / 　[File inventory](inventory.csv)　 / 　[SHA-256 checksums](SHA256SUMS)
+Updated · 30 December 2026　 / 　[File inventory](inventory.csv)　 / 　[SHA-256 checksums](SHA256SUMS)

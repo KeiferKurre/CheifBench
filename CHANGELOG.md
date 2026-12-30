@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4.0 · Speech and CAD · 30 December 2026
+
+- [Explore the overnight runs](https://keiferkurre.github.io/CheifBench/#arena/overnight): 21 speech conditions, 73,344 verified decodes and 440 CAD responses. Comparisons exclude incomplete rounds.
+- Added [stage counts, CAD metrics and an offline verifier](results/overnight/README.md). No changes to earlier speech scores or coding standings.
+
 ## v1.3.0 · Code Duel 03 · 30 December 2026
 
 - [Compare Qwen4 at 18K, 20K, 24K and 32K](https://keiferkurre.github.io/CheifBench/#arena/headroom) on four new Python assignments. Reasoning stayed on with its own 16K ceiling.

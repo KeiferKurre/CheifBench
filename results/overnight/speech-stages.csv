@@ -1,0 +1,1147 @@
+system,stage,matched,condition,outputs,exact,word_errors,ref_words,nonempty,names_kept,name_cases
+Selective Whisper,0,1,clean,64,62,3,473,64,34,36
+Selective Whisper,0,1,noise,64,61,10,473,63,33,36
+Selective Whisper,0,1,pause,64,61,10,473,63,32,36
+Selective Whisper,1,1,clean,64,62,3,473,64,34,36
+Selective Whisper,1,1,noise,64,61,10,473,63,33,36
+Selective Whisper,1,1,pause,64,61,10,473,63,32,36
+Selective Whisper,2,1,clean,64,62,3,473,64,34,36
+Selective Whisper,2,1,noise,64,61,10,473,63,33,36
+Selective Whisper,2,1,pause,64,61,10,473,63,32,36
+Selective Whisper,3,1,room,64,53,23,473,62,31,36
+Selective Whisper,3,1,background,64,59,6,473,64,33,36
+Selective Whisper,3,1,distant,64,41,82,473,57,22,36
+Selective Whisper,4,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,4,1,hum,64,64,0,0,0,0,0
+Selective Whisper,4,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,5,1,snr0,64,41,64,473,59,25,36
+Selective Whisper,5,1,snr5,64,54,19,473,63,32,36
+Selective Whisper,5,1,snr10,64,61,4,473,64,34,36
+Selective Whisper,6,1,snr15,64,62,3,473,64,33,36
+Selective Whisper,6,1,snr20,64,62,3,473,64,34,36
+Selective Whisper,6,1,snr25,64,62,3,473,64,34,36
+Selective Whisper,7,1,gap80,64,60,6,473,64,33,36
+Selective Whisper,7,1,gap160,64,61,5,473,64,31,36
+Selective Whisper,7,1,gap320,64,59,9,473,64,30,36
+Selective Whisper,8,1,slow,64,61,4,473,64,33,36
+Selective Whisper,8,1,fast,64,61,10,473,63,33,36
+Selective Whisper,8,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,9,1,room,64,58,14,473,63,33,36
+Selective Whisper,9,1,background,64,60,6,473,64,33,36
+Selective Whisper,9,1,distant,64,39,91,473,57,26,36
+Selective Whisper,10,1,quiet,64,60,5,473,64,34,36
+Selective Whisper,10,1,hum,64,64,0,0,0,0,0
+Selective Whisper,10,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,11,1,snr0,64,39,77,473,59,21,36
+Selective Whisper,11,1,snr5,64,56,25,473,62,31,36
+Selective Whisper,11,1,snr10,64,60,11,473,63,33,36
+Selective Whisper,12,1,snr15,64,62,3,473,64,34,36
+Selective Whisper,12,1,snr20,64,62,3,473,64,34,36
+Selective Whisper,12,1,snr25,64,62,3,473,64,35,36
+Selective Whisper,13,1,gap80,64,60,5,473,64,36,36
+Selective Whisper,13,1,gap160,64,61,4,473,64,34,36
+Selective Whisper,13,1,gap320,64,61,4,473,64,33,36
+Selective Whisper,14,1,slow,64,61,5,473,64,33,36
+Selective Whisper,14,1,fast,64,60,10,473,63,33,36
+Selective Whisper,14,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,15,1,room,64,57,10,473,64,33,36
+Selective Whisper,15,1,background,64,59,14,473,63,32,36
+Selective Whisper,15,1,distant,64,37,107,473,54,20,36
+Selective Whisper,16,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,16,1,hum,64,64,0,0,0,0,0
+Selective Whisper,16,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,17,1,snr0,64,43,69,473,59,27,36
+Selective Whisper,17,1,snr5,64,56,16,473,63,31,36
+Selective Whisper,17,1,snr10,64,59,12,473,63,34,36
+Selective Whisper,18,1,snr15,64,61,4,473,64,33,36
+Selective Whisper,18,1,snr20,64,61,4,473,64,33,36
+Selective Whisper,18,1,snr25,64,62,3,473,64,34,36
+Selective Whisper,19,1,gap80,64,60,6,473,64,33,36
+Selective Whisper,19,1,gap160,64,61,4,473,64,34,36
+Selective Whisper,19,1,gap320,64,59,18,473,62,32,36
+Selective Whisper,20,1,slow,64,62,3,473,64,33,36
+Selective Whisper,20,1,fast,64,62,8,473,63,34,36
+Selective Whisper,20,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,21,1,room,64,58,13,473,63,31,36
+Selective Whisper,21,1,background,64,60,5,473,64,33,36
+Selective Whisper,21,1,distant,64,38,99,473,54,20,36
+Selective Whisper,22,1,quiet,64,61,4,473,64,34,36
+Selective Whisper,22,1,hum,64,64,0,0,0,0,0
+Selective Whisper,22,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,23,1,snr0,64,38,83,473,58,21,36
+Selective Whisper,23,1,snr5,64,56,22,473,63,29,36
+Selective Whisper,23,1,snr10,64,60,5,473,64,32,36
+Selective Whisper,24,1,snr15,64,59,18,473,62,32,36
+Selective Whisper,24,1,snr20,64,61,4,473,64,34,36
+Selective Whisper,24,1,snr25,64,61,4,473,64,34,36
+Selective Whisper,25,1,gap80,64,61,4,473,64,35,36
+Selective Whisper,25,1,gap160,64,60,12,473,63,34,36
+Selective Whisper,25,1,gap320,64,61,11,473,63,34,36
+Selective Whisper,26,1,slow,64,60,6,473,64,32,36
+Selective Whisper,26,1,fast,64,61,10,473,63,34,36
+Selective Whisper,26,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,27,1,room,64,54,18,473,63,32,36
+Selective Whisper,27,1,background,64,57,9,473,64,33,36
+Selective Whisper,27,1,distant,64,43,81,473,56,23,36
+Selective Whisper,28,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,28,1,hum,64,64,0,0,0,0,0
+Selective Whisper,28,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,29,1,snr0,64,42,73,473,59,24,36
+Selective Whisper,29,1,snr5,64,58,13,473,63,29,36
+Selective Whisper,29,1,snr10,64,60,10,473,63,32,36
+Selective Whisper,30,1,snr15,64,60,6,473,64,33,36
+Selective Whisper,30,1,snr20,64,61,4,473,64,35,36
+Selective Whisper,30,1,snr25,64,62,3,473,64,34,36
+Selective Whisper,31,1,gap80,64,59,6,473,64,33,36
+Selective Whisper,31,1,gap160,64,60,5,473,64,32,36
+Selective Whisper,31,1,gap320,64,56,24,473,61,29,36
+Selective Whisper,32,1,slow,64,60,6,473,64,33,36
+Selective Whisper,32,1,fast,64,62,8,473,63,34,36
+Selective Whisper,32,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,33,1,room,64,61,10,473,63,34,36
+Selective Whisper,33,1,background,64,59,7,473,64,31,36
+Selective Whisper,33,1,distant,64,39,85,473,56,24,36
+Selective Whisper,34,1,quiet,64,60,5,473,64,34,36
+Selective Whisper,34,1,hum,64,64,0,0,0,0,0
+Selective Whisper,34,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,35,1,snr0,64,35,87,473,59,20,36
+Selective Whisper,35,1,snr5,64,55,26,473,62,29,36
+Selective Whisper,35,1,snr10,64,62,8,473,63,33,36
+Selective Whisper,36,1,snr15,64,61,9,473,63,32,36
+Selective Whisper,36,1,snr20,64,60,5,473,64,33,36
+Selective Whisper,36,1,snr25,64,60,5,473,64,33,36
+Selective Whisper,37,1,gap80,64,61,9,473,63,33,36
+Selective Whisper,37,1,gap160,64,62,8,473,63,34,36
+Selective Whisper,37,1,gap320,64,61,9,473,63,34,36
+Selective Whisper,38,1,slow,64,61,5,473,64,33,36
+Selective Whisper,38,1,fast,64,61,9,473,63,33,36
+Selective Whisper,38,1,no-speech,64,63,1,0,1,0,0
+Selective Whisper,39,1,room,64,59,11,473,63,31,36
+Selective Whisper,39,1,background,64,58,15,473,63,31,36
+Selective Whisper,39,1,distant,64,41,75,473,59,23,36
+Selective Whisper,40,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,40,1,hum,64,64,0,0,0,0,0
+Selective Whisper,40,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,41,1,snr0,64,34,89,473,56,23,36
+Selective Whisper,41,1,snr5,64,54,18,473,63,30,36
+Selective Whisper,41,1,snr10,64,62,8,473,63,34,36
+Selective Whisper,42,1,snr15,64,62,3,473,64,32,36
+Selective Whisper,42,1,snr20,64,61,10,473,63,32,36
+Selective Whisper,42,1,snr25,64,60,5,473,64,34,36
+Selective Whisper,43,1,gap80,64,60,6,473,64,33,36
+Selective Whisper,43,1,gap160,64,61,11,473,63,33,36
+Selective Whisper,43,1,gap320,64,61,11,473,63,34,36
+Selective Whisper,44,1,slow,64,60,6,473,64,32,36
+Selective Whisper,44,1,fast,64,61,9,473,63,33,36
+Selective Whisper,44,1,no-speech,64,63,1,0,1,0,0
+Selective Whisper,45,1,room,64,58,8,473,64,33,36
+Selective Whisper,45,1,background,64,57,23,473,62,30,36
+Selective Whisper,45,1,distant,64,34,104,473,54,21,36
+Selective Whisper,46,1,quiet,64,60,5,473,64,32,36
+Selective Whisper,46,1,hum,64,64,0,0,0,0,0
+Selective Whisper,46,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,47,1,snr0,64,41,63,473,59,23,36
+Selective Whisper,47,1,snr5,64,55,28,473,62,33,36
+Selective Whisper,47,1,snr10,64,61,17,473,62,34,36
+Selective Whisper,48,1,snr15,64,62,3,473,64,34,36
+Selective Whisper,48,1,snr20,64,62,3,473,64,34,36
+Selective Whisper,48,1,snr25,64,61,4,473,64,34,36
+Selective Whisper,49,1,gap80,64,61,9,473,63,33,36
+Selective Whisper,49,1,gap160,64,61,10,473,63,34,36
+Selective Whisper,49,1,gap320,64,60,11,473,63,34,36
+Selective Whisper,50,1,slow,64,61,5,473,64,32,36
+Selective Whisper,50,1,fast,64,60,11,473,63,35,36
+Selective Whisper,50,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,51,1,room,64,59,6,473,64,33,36
+Selective Whisper,51,1,background,64,61,4,473,64,33,36
+Selective Whisper,51,1,distant,64,40,79,473,58,23,36
+Selective Whisper,52,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,52,1,hum,64,64,0,0,0,0,0
+Selective Whisper,52,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,53,1,snr0,64,36,90,473,57,20,36
+Selective Whisper,53,1,snr5,64,51,23,473,63,30,36
+Selective Whisper,53,1,snr10,64,61,9,473,63,33,36
+Selective Whisper,54,1,snr15,64,61,9,473,63,33,36
+Selective Whisper,54,1,snr20,64,60,11,473,63,32,36
+Selective Whisper,54,1,snr25,64,61,4,473,64,34,36
+Selective Whisper,55,1,gap80,64,59,7,473,64,33,36
+Selective Whisper,55,1,gap160,64,59,13,473,63,32,36
+Selective Whisper,55,1,gap320,64,59,12,473,63,33,36
+Selective Whisper,56,1,slow,64,60,6,473,64,31,36
+Selective Whisper,56,1,fast,64,59,13,473,63,32,36
+Selective Whisper,56,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,57,1,room,64,55,23,473,62,32,36
+Selective Whisper,57,1,background,64,61,4,473,64,33,36
+Selective Whisper,57,1,distant,64,39,96,473,56,22,36
+Selective Whisper,58,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,58,1,hum,64,64,0,0,0,0,0
+Selective Whisper,58,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,59,1,snr0,64,42,44,473,62,26,36
+Selective Whisper,59,1,snr5,64,55,30,473,61,30,36
+Selective Whisper,59,1,snr10,64,56,26,473,61,30,36
+Selective Whisper,60,1,snr15,64,62,8,473,63,34,36
+Selective Whisper,60,1,snr20,64,62,3,473,64,34,36
+Selective Whisper,60,1,snr25,64,62,3,473,64,35,36
+Selective Whisper,61,1,gap80,64,61,6,473,64,35,36
+Selective Whisper,61,1,gap160,64,59,9,473,64,35,36
+Selective Whisper,61,1,gap320,64,59,11,473,63,34,36
+Selective Whisper,62,1,slow,64,61,4,473,64,33,36
+Selective Whisper,62,1,fast,64,62,8,473,63,33,36
+Selective Whisper,62,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,63,1,room,64,58,13,473,63,34,36
+Selective Whisper,63,1,background,64,59,6,473,64,32,36
+Selective Whisper,63,1,distant,64,44,70,473,58,23,36
+Selective Whisper,64,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,64,1,hum,64,64,0,0,0,0,0
+Selective Whisper,64,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,65,1,snr0,64,39,81,473,58,19,36
+Selective Whisper,65,1,snr5,64,55,18,473,63,28,36
+Selective Whisper,65,1,snr10,64,59,12,473,63,33,36
+Selective Whisper,66,1,snr15,64,60,5,473,64,32,36
+Selective Whisper,66,1,snr20,64,60,5,473,64,35,36
+Selective Whisper,66,1,snr25,64,60,5,473,64,34,36
+Selective Whisper,67,1,gap80,64,58,8,473,64,33,36
+Selective Whisper,67,1,gap160,64,61,9,473,63,34,36
+Selective Whisper,67,1,gap320,64,61,9,473,63,34,36
+Selective Whisper,68,1,slow,64,60,6,473,64,33,36
+Selective Whisper,68,1,fast,64,61,9,473,63,33,36
+Selective Whisper,68,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,69,1,room,64,53,19,473,63,31,36
+Selective Whisper,69,1,background,64,61,5,473,64,33,36
+Selective Whisper,69,1,distant,64,36,114,473,53,21,36
+Selective Whisper,70,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,70,1,hum,64,64,0,0,0,0,0
+Selective Whisper,70,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,71,1,snr0,64,39,65,473,60,22,36
+Selective Whisper,71,1,snr5,64,52,29,473,62,27,36
+Selective Whisper,71,1,snr10,64,60,11,473,63,32,36
+Selective Whisper,72,1,snr15,64,61,4,473,64,33,36
+Selective Whisper,72,1,snr20,64,61,4,473,64,35,36
+Selective Whisper,72,1,snr25,64,61,4,473,64,34,36
+Selective Whisper,73,1,gap80,64,61,9,473,63,32,36
+Selective Whisper,73,1,gap160,64,62,8,473,63,33,36
+Selective Whisper,73,1,gap320,64,63,7,473,63,35,36
+Selective Whisper,74,1,slow,64,62,3,473,64,34,36
+Selective Whisper,74,1,fast,64,61,9,473,63,32,36
+Selective Whisper,74,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,75,1,room,64,58,14,473,63,33,36
+Selective Whisper,75,1,background,64,58,15,473,63,32,36
+Selective Whisper,75,1,distant,64,41,84,473,56,23,36
+Selective Whisper,76,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,76,1,hum,64,64,0,0,0,0,0
+Selective Whisper,76,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,77,1,snr0,64,44,56,473,61,21,36
+Selective Whisper,77,1,snr5,64,62,2,473,64,34,36
+Selective Whisper,77,1,snr10,64,61,9,473,63,32,36
+Selective Whisper,78,1,snr15,64,60,6,473,64,31,36
+Selective Whisper,78,1,snr20,64,60,5,473,64,33,36
+Selective Whisper,78,1,snr25,64,60,5,473,64,33,36
+Selective Whisper,79,1,gap80,64,61,4,473,64,34,36
+Selective Whisper,79,1,gap160,64,61,10,473,63,34,36
+Selective Whisper,79,1,gap320,64,61,10,473,63,33,36
+Selective Whisper,80,1,slow,64,60,6,473,64,32,36
+Selective Whisper,80,1,fast,64,61,9,473,63,35,36
+Selective Whisper,80,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,81,1,room,64,58,13,473,63,33,36
+Selective Whisper,81,1,background,64,59,8,473,64,31,36
+Selective Whisper,81,1,distant,64,40,100,473,55,22,36
+Selective Whisper,82,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,82,1,hum,64,64,0,0,0,0,0
+Selective Whisper,82,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,83,1,snr0,64,34,98,473,56,22,36
+Selective Whisper,83,1,snr5,64,55,32,473,61,30,36
+Selective Whisper,83,1,snr10,64,61,16,473,62,32,36
+Selective Whisper,84,1,snr15,64,61,9,473,63,33,36
+Selective Whisper,84,1,snr20,64,61,4,473,64,35,36
+Selective Whisper,84,1,snr25,64,61,4,473,64,34,36
+Selective Whisper,85,1,gap80,64,61,4,473,64,33,36
+Selective Whisper,85,1,gap160,64,60,5,473,64,32,36
+Selective Whisper,85,1,gap320,64,63,7,473,63,34,36
+Selective Whisper,86,1,slow,64,61,5,473,64,33,36
+Selective Whisper,86,1,fast,64,61,9,473,63,33,36
+Selective Whisper,86,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,87,1,room,64,56,16,473,63,30,36
+Selective Whisper,87,1,background,64,62,3,473,64,34,36
+Selective Whisper,87,1,distant,64,43,57,473,60,24,36
+Selective Whisper,88,1,quiet,64,61,4,473,64,34,36
+Selective Whisper,88,1,hum,64,64,0,0,0,0,0
+Selective Whisper,88,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,89,1,snr0,64,42,51,473,62,25,36
+Selective Whisper,89,1,snr5,64,53,43,473,60,28,36
+Selective Whisper,89,1,snr10,64,59,18,473,62,32,36
+Selective Whisper,90,1,snr15,64,59,18,473,62,32,36
+Selective Whisper,90,1,snr20,64,59,19,473,62,32,36
+Selective Whisper,90,1,snr25,64,61,4,473,64,34,36
+Selective Whisper,91,1,gap80,64,60,6,473,64,33,36
+Selective Whisper,91,1,gap160,64,61,10,473,63,31,36
+Selective Whisper,91,1,gap320,64,60,10,473,63,31,36
+Selective Whisper,92,1,slow,64,60,6,473,64,31,36
+Selective Whisper,92,1,fast,64,62,8,473,63,36,36
+Selective Whisper,92,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,93,1,room,64,57,10,473,64,34,36
+Selective Whisper,93,1,background,64,60,6,473,64,32,36
+Selective Whisper,93,1,distant,64,38,102,473,56,22,36
+Selective Whisper,94,1,quiet,64,61,4,473,64,34,36
+Selective Whisper,94,1,hum,64,64,0,0,0,0,0
+Selective Whisper,94,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,95,1,snr0,64,42,87,473,57,21,36
+Selective Whisper,95,1,snr5,64,53,24,473,63,30,36
+Selective Whisper,95,1,snr10,64,59,14,473,63,33,36
+Selective Whisper,96,1,snr15,64,61,10,473,63,33,36
+Selective Whisper,96,1,snr20,64,61,5,473,64,34,36
+Selective Whisper,96,1,snr25,64,61,4,473,64,34,36
+Selective Whisper,97,1,gap80,64,59,9,473,64,33,36
+Selective Whisper,97,1,gap160,64,60,18,473,62,31,36
+Selective Whisper,97,1,gap320,64,60,18,473,62,32,36
+Selective Whisper,98,1,slow,64,62,3,473,64,31,36
+Selective Whisper,98,1,fast,64,61,9,473,63,33,36
+Selective Whisper,98,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,99,1,room,64,57,14,473,63,32,36
+Selective Whisper,99,1,background,64,58,13,473,63,33,36
+Selective Whisper,99,1,distant,64,40,105,473,53,21,36
+Selective Whisper,100,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,100,1,hum,64,64,0,0,0,0,0
+Selective Whisper,100,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,101,1,snr0,64,43,54,473,62,18,36
+Selective Whisper,101,1,snr5,64,53,18,473,63,26,36
+Selective Whisper,101,1,snr10,64,58,13,473,63,30,36
+Selective Whisper,102,1,snr15,64,62,3,473,64,32,36
+Selective Whisper,102,1,snr20,64,61,4,473,64,34,36
+Selective Whisper,102,1,snr25,64,62,3,473,64,34,36
+Selective Whisper,103,1,gap80,64,60,7,473,64,34,36
+Selective Whisper,103,1,gap160,64,61,11,473,63,32,36
+Selective Whisper,103,1,gap320,64,61,10,473,63,34,36
+Selective Whisper,104,1,slow,64,59,13,473,63,30,36
+Selective Whisper,104,1,fast,64,58,13,473,63,32,36
+Selective Whisper,104,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,105,1,room,64,59,14,473,63,34,36
+Selective Whisper,105,1,background,64,57,16,473,63,31,36
+Selective Whisper,105,1,distant,64,33,131,473,52,21,36
+Selective Whisper,106,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,106,1,hum,64,64,0,0,0,0,0
+Selective Whisper,106,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,107,1,snr0,64,42,62,473,61,22,36
+Selective Whisper,107,1,snr5,64,56,16,473,63,26,36
+Selective Whisper,107,1,snr10,64,58,14,473,63,31,36
+Selective Whisper,108,1,snr15,64,61,4,473,64,31,36
+Selective Whisper,108,1,snr20,64,61,4,473,64,34,36
+Selective Whisper,108,1,snr25,64,61,4,473,64,33,36
+Selective Whisper,109,1,gap80,64,61,4,473,64,33,36
+Selective Whisper,109,1,gap160,64,62,3,473,64,33,36
+Selective Whisper,109,1,gap320,64,61,4,473,64,33,36
+Selective Whisper,110,1,slow,64,61,5,473,64,32,36
+Selective Whisper,110,1,fast,64,61,9,473,63,32,36
+Selective Whisper,110,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,111,1,room,64,56,15,473,63,31,36
+Selective Whisper,111,1,background,64,60,7,473,64,32,36
+Selective Whisper,111,1,distant,64,43,64,473,59,24,36
+Selective Whisper,112,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,112,1,hum,64,64,0,0,0,0,0
+Selective Whisper,112,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,113,1,snr0,64,39,63,473,60,23,36
+Selective Whisper,113,1,snr5,64,55,17,473,63,27,36
+Selective Whisper,113,1,snr10,64,59,19,473,62,30,36
+Selective Whisper,114,1,snr15,64,62,8,473,63,32,36
+Selective Whisper,114,1,snr20,64,62,3,473,64,34,36
+Selective Whisper,114,1,snr25,64,62,3,473,64,34,36
+Selective Whisper,115,1,gap80,64,60,5,473,64,34,36
+Selective Whisper,115,1,gap160,64,60,10,473,63,34,36
+Selective Whisper,115,1,gap320,64,60,10,473,63,33,36
+Selective Whisper,116,1,slow,64,60,6,473,64,32,36
+Selective Whisper,116,1,fast,64,61,9,473,63,33,36
+Selective Whisper,116,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,117,1,room,64,56,10,473,64,33,36
+Selective Whisper,117,1,background,64,59,7,473,64,31,36
+Selective Whisper,117,1,distant,64,34,126,473,53,20,36
+Selective Whisper,118,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,118,1,hum,64,64,0,0,0,0,0
+Selective Whisper,118,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,119,1,snr0,64,38,69,473,59,24,36
+Selective Whisper,119,1,snr5,64,51,33,473,62,29,36
+Selective Whisper,119,1,snr10,64,61,11,473,63,30,36
+Selective Whisper,120,1,snr15,64,62,3,473,64,34,36
+Selective Whisper,120,1,snr20,64,62,3,473,64,33,36
+Selective Whisper,120,1,snr25,64,62,3,473,64,34,36
+Selective Whisper,121,1,gap80,64,61,4,473,64,35,36
+Selective Whisper,121,1,gap160,64,62,8,473,63,33,36
+Selective Whisper,121,1,gap320,64,62,9,473,63,32,36
+Selective Whisper,122,1,slow,64,60,6,473,64,32,36
+Selective Whisper,122,1,fast,64,59,12,473,63,33,36
+Selective Whisper,122,1,no-speech,64,64,0,0,0,0,0
+Selective Whisper,123,1,room,64,53,20,473,63,33,36
+Selective Whisper,123,1,background,64,60,6,473,64,32,36
+Selective Whisper,123,1,distant,64,36,97,473,56,20,36
+Selective Whisper,124,1,quiet,64,60,5,473,64,33,36
+Selective Whisper,124,1,hum,64,64,0,0,0,0,0
+Selective Whisper,124,1,clicks,64,64,0,0,0,0,0
+Selective Whisper,125,1,snr0,64,44,44,473,62,21,36
+Selective Whisper,125,1,snr5,64,54,13,473,64,29,36
+Selective Whisper,125,1,snr10,64,59,13,473,63,30,36
+Selective Whisper,126,1,snr15,64,61,4,473,64,33,36
+Selective Whisper,126,1,snr20,64,61,4,473,64,33,36
+Selective Whisper,126,1,snr25,64,62,3,473,64,34,36
+Selective Whisper,127,0,gap80,64,62,4,473,64,33,36
+Selective Whisper,127,0,gap160,64,61,15,473,62,34,36
+Selective Whisper,127,0,gap320,64,63,7,473,63,34,36
+Qwen3-ASR 0.6B,0,1,clean,64,49,20,473,64,15,36
+Qwen3-ASR 0.6B,0,1,noise,64,40,36,473,64,9,36
+Qwen3-ASR 0.6B,0,1,pause,64,43,29,473,64,10,36
+Qwen3-ASR 0.6B,1,1,clean,64,49,20,473,64,15,36
+Qwen3-ASR 0.6B,1,1,noise,64,40,36,473,64,9,36
+Qwen3-ASR 0.6B,1,1,pause,64,43,29,473,64,10,36
+Qwen3-ASR 0.6B,2,1,clean,64,49,20,473,64,15,36
+Qwen3-ASR 0.6B,2,1,noise,64,40,36,473,64,9,36
+Qwen3-ASR 0.6B,2,1,pause,64,43,29,473,64,10,36
+Qwen3-ASR 0.6B,3,1,room,64,42,32,473,64,12,36
+Qwen3-ASR 0.6B,3,1,background,64,42,27,473,64,11,36
+Qwen3-ASR 0.6B,3,1,distant,64,28,71,473,64,2,36
+Qwen3-ASR 0.6B,4,1,quiet,64,46,23,473,64,13,36
+Qwen3-ASR 0.6B,4,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,4,1,clicks,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,5,1,snr0,64,25,73,473,64,4,36
+Qwen3-ASR 0.6B,5,1,snr5,64,35,38,473,64,5,36
+Qwen3-ASR 0.6B,5,1,snr10,64,40,34,473,64,8,36
+Qwen3-ASR 0.6B,6,1,snr15,64,45,27,473,64,11,36
+Qwen3-ASR 0.6B,6,1,snr20,64,48,23,473,64,12,36
+Qwen3-ASR 0.6B,6,1,snr25,64,46,26,473,64,13,36
+Qwen3-ASR 0.6B,7,1,gap80,64,41,43,473,64,12,36
+Qwen3-ASR 0.6B,7,1,gap160,64,46,31,473,64,14,36
+Qwen3-ASR 0.6B,7,1,gap320,64,46,27,473,64,14,36
+Qwen3-ASR 0.6B,8,1,slow,64,45,25,473,64,14,36
+Qwen3-ASR 0.6B,8,1,fast,64,48,21,473,64,16,36
+Qwen3-ASR 0.6B,8,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,9,1,room,64,43,31,473,64,11,36
+Qwen3-ASR 0.6B,9,1,background,64,41,32,473,64,9,36
+Qwen3-ASR 0.6B,9,1,distant,64,20,86,473,64,1,36
+Qwen3-ASR 0.6B,10,1,quiet,64,47,22,473,64,12,36
+Qwen3-ASR 0.6B,10,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,10,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,11,1,snr0,64,31,64,473,64,4,36
+Qwen3-ASR 0.6B,11,1,snr5,64,39,33,473,64,7,36
+Qwen3-ASR 0.6B,11,1,snr10,64,43,29,473,64,11,36
+Qwen3-ASR 0.6B,12,1,snr15,64,43,34,473,64,10,36
+Qwen3-ASR 0.6B,12,1,snr20,64,42,29,473,64,12,36
+Qwen3-ASR 0.6B,12,1,snr25,64,45,27,473,64,11,36
+Qwen3-ASR 0.6B,13,1,gap80,64,47,26,473,64,14,36
+Qwen3-ASR 0.6B,13,1,gap160,64,48,26,473,64,13,36
+Qwen3-ASR 0.6B,13,1,gap320,64,47,27,473,64,14,36
+Qwen3-ASR 0.6B,14,1,slow,64,43,31,473,64,11,36
+Qwen3-ASR 0.6B,14,1,fast,64,48,23,473,64,13,36
+Qwen3-ASR 0.6B,14,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,15,1,room,64,44,32,473,64,12,36
+Qwen3-ASR 0.6B,15,1,background,64,42,30,473,64,9,36
+Qwen3-ASR 0.6B,15,1,distant,64,21,74,473,64,1,36
+Qwen3-ASR 0.6B,16,1,quiet,64,46,24,473,64,12,36
+Qwen3-ASR 0.6B,16,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,16,1,clicks,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,17,1,snr0,64,27,72,473,64,3,36
+Qwen3-ASR 0.6B,17,1,snr5,64,41,31,473,64,9,36
+Qwen3-ASR 0.6B,17,1,snr10,64,42,30,473,64,11,36
+Qwen3-ASR 0.6B,18,1,snr15,64,44,26,473,64,11,36
+Qwen3-ASR 0.6B,18,1,snr20,64,46,26,473,64,13,36
+Qwen3-ASR 0.6B,18,1,snr25,64,42,31,473,64,12,36
+Qwen3-ASR 0.6B,19,1,gap80,64,47,32,473,64,16,36
+Qwen3-ASR 0.6B,19,1,gap160,64,45,27,473,64,14,36
+Qwen3-ASR 0.6B,19,1,gap320,64,41,33,473,64,11,36
+Qwen3-ASR 0.6B,20,1,slow,64,43,33,473,63,10,36
+Qwen3-ASR 0.6B,20,1,fast,64,46,26,473,64,12,36
+Qwen3-ASR 0.6B,20,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,21,1,room,64,44,27,473,64,11,36
+Qwen3-ASR 0.6B,21,1,background,64,43,28,473,64,11,36
+Qwen3-ASR 0.6B,21,1,distant,64,24,83,473,63,4,36
+Qwen3-ASR 0.6B,22,1,quiet,64,44,28,473,64,11,36
+Qwen3-ASR 0.6B,22,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,22,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,23,1,snr0,64,25,66,473,64,4,36
+Qwen3-ASR 0.6B,23,1,snr5,64,37,45,473,64,6,36
+Qwen3-ASR 0.6B,23,1,snr10,64,41,35,473,64,9,36
+Qwen3-ASR 0.6B,24,1,snr15,64,43,26,473,64,13,36
+Qwen3-ASR 0.6B,24,1,snr20,64,43,27,473,64,11,36
+Qwen3-ASR 0.6B,24,1,snr25,64,45,27,473,64,13,36
+Qwen3-ASR 0.6B,25,1,gap80,64,46,26,473,64,14,36
+Qwen3-ASR 0.6B,25,1,gap160,64,48,24,473,64,15,36
+Qwen3-ASR 0.6B,25,1,gap320,64,45,61,473,64,16,36
+Qwen3-ASR 0.6B,26,1,slow,64,47,24,473,64,14,36
+Qwen3-ASR 0.6B,26,1,fast,64,48,22,473,64,16,36
+Qwen3-ASR 0.6B,26,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,27,1,room,64,46,24,473,64,12,36
+Qwen3-ASR 0.6B,27,1,background,64,46,22,473,64,12,36
+Qwen3-ASR 0.6B,27,1,distant,64,25,75,473,63,4,36
+Qwen3-ASR 0.6B,28,1,quiet,64,46,22,473,64,13,36
+Qwen3-ASR 0.6B,28,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,28,1,clicks,64,64,0,0,2,0,0
+Qwen3-ASR 0.6B,29,1,snr0,64,24,77,473,64,4,36
+Qwen3-ASR 0.6B,29,1,snr5,64,34,57,473,64,8,36
+Qwen3-ASR 0.6B,29,1,snr10,64,41,32,473,64,8,36
+Qwen3-ASR 0.6B,30,1,snr15,64,42,28,473,64,12,36
+Qwen3-ASR 0.6B,30,1,snr20,64,47,25,473,64,12,36
+Qwen3-ASR 0.6B,30,1,snr25,64,47,25,473,64,12,36
+Qwen3-ASR 0.6B,31,1,gap80,64,45,27,473,64,15,36
+Qwen3-ASR 0.6B,31,1,gap160,64,43,31,473,64,14,36
+Qwen3-ASR 0.6B,31,1,gap320,64,46,28,473,64,15,36
+Qwen3-ASR 0.6B,32,1,slow,64,47,23,473,64,13,36
+Qwen3-ASR 0.6B,32,1,fast,64,47,23,473,64,16,36
+Qwen3-ASR 0.6B,32,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,33,1,room,64,44,25,473,64,9,36
+Qwen3-ASR 0.6B,33,1,background,64,44,26,473,64,11,36
+Qwen3-ASR 0.6B,33,1,distant,64,25,62,473,64,4,36
+Qwen3-ASR 0.6B,34,1,quiet,64,50,20,473,64,14,36
+Qwen3-ASR 0.6B,34,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,34,1,clicks,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,35,1,snr0,64,27,72,473,64,4,36
+Qwen3-ASR 0.6B,35,1,snr5,64,38,38,473,64,8,36
+Qwen3-ASR 0.6B,35,1,snr10,64,40,34,473,64,9,36
+Qwen3-ASR 0.6B,36,1,snr15,64,43,30,473,64,10,36
+Qwen3-ASR 0.6B,36,1,snr20,64,43,29,473,64,10,36
+Qwen3-ASR 0.6B,36,1,snr25,64,44,28,473,64,13,36
+Qwen3-ASR 0.6B,37,1,gap80,64,45,25,473,64,12,36
+Qwen3-ASR 0.6B,37,1,gap160,64,45,30,473,64,13,36
+Qwen3-ASR 0.6B,37,1,gap320,64,45,27,473,64,13,36
+Qwen3-ASR 0.6B,38,1,slow,64,47,25,473,64,12,36
+Qwen3-ASR 0.6B,38,1,fast,64,44,26,473,64,10,36
+Qwen3-ASR 0.6B,38,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,39,1,room,64,41,33,473,64,11,36
+Qwen3-ASR 0.6B,39,1,background,64,43,29,473,64,10,36
+Qwen3-ASR 0.6B,39,1,distant,64,26,72,473,64,5,36
+Qwen3-ASR 0.6B,40,1,quiet,64,45,27,473,64,13,36
+Qwen3-ASR 0.6B,40,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,40,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,41,1,snr0,64,28,71,473,64,4,36
+Qwen3-ASR 0.6B,41,1,snr5,64,38,40,473,64,7,36
+Qwen3-ASR 0.6B,41,1,snr10,64,39,34,473,64,7,36
+Qwen3-ASR 0.6B,42,1,snr15,64,44,28,473,64,13,36
+Qwen3-ASR 0.6B,42,1,snr20,64,44,28,473,64,11,36
+Qwen3-ASR 0.6B,42,1,snr25,64,46,24,473,64,13,36
+Qwen3-ASR 0.6B,43,1,gap80,64,41,35,473,64,8,36
+Qwen3-ASR 0.6B,43,1,gap160,64,39,43,473,64,10,36
+Qwen3-ASR 0.6B,43,1,gap320,64,43,32,473,64,9,36
+Qwen3-ASR 0.6B,44,1,slow,64,45,28,473,64,11,36
+Qwen3-ASR 0.6B,44,1,fast,64,43,28,473,64,10,36
+Qwen3-ASR 0.6B,44,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,45,1,room,64,44,27,473,64,11,36
+Qwen3-ASR 0.6B,45,1,background,64,43,28,473,64,9,36
+Qwen3-ASR 0.6B,45,1,distant,64,23,110,473,63,4,36
+Qwen3-ASR 0.6B,46,1,quiet,64,46,26,473,64,12,36
+Qwen3-ASR 0.6B,46,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,46,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,47,1,snr0,64,25,70,473,64,4,36
+Qwen3-ASR 0.6B,47,1,snr5,64,36,41,473,64,9,36
+Qwen3-ASR 0.6B,47,1,snr10,64,41,33,473,64,11,36
+Qwen3-ASR 0.6B,48,1,snr15,64,46,24,473,64,12,36
+Qwen3-ASR 0.6B,48,1,snr20,64,44,32,473,64,11,36
+Qwen3-ASR 0.6B,48,1,snr25,64,48,19,473,64,15,36
+Qwen3-ASR 0.6B,49,1,gap80,64,47,24,473,64,13,36
+Qwen3-ASR 0.6B,49,1,gap160,64,41,33,473,64,9,36
+Qwen3-ASR 0.6B,49,1,gap320,64,44,60,473,64,11,36
+Qwen3-ASR 0.6B,50,1,slow,64,44,27,473,64,12,36
+Qwen3-ASR 0.6B,50,1,fast,64,45,35,473,64,12,36
+Qwen3-ASR 0.6B,50,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,51,1,room,64,45,27,473,64,11,36
+Qwen3-ASR 0.6B,51,1,background,64,41,32,473,64,10,36
+Qwen3-ASR 0.6B,51,1,distant,64,28,71,473,64,5,36
+Qwen3-ASR 0.6B,52,1,quiet,64,45,26,473,64,12,36
+Qwen3-ASR 0.6B,52,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,52,1,clicks,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,53,1,snr0,64,23,73,473,64,5,36
+Qwen3-ASR 0.6B,53,1,snr5,64,37,39,473,64,2,36
+Qwen3-ASR 0.6B,53,1,snr10,64,42,30,473,64,9,36
+Qwen3-ASR 0.6B,54,1,snr15,64,43,29,473,64,12,36
+Qwen3-ASR 0.6B,54,1,snr20,64,48,19,473,64,13,36
+Qwen3-ASR 0.6B,54,1,snr25,64,45,29,473,64,13,36
+Qwen3-ASR 0.6B,55,1,gap80,64,47,23,473,64,15,36
+Qwen3-ASR 0.6B,55,1,gap160,64,45,26,473,64,11,36
+Qwen3-ASR 0.6B,55,1,gap320,64,42,32,473,64,12,36
+Qwen3-ASR 0.6B,56,1,slow,64,48,22,473,64,14,36
+Qwen3-ASR 0.6B,56,1,fast,64,46,25,473,64,14,36
+Qwen3-ASR 0.6B,56,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,57,1,room,64,48,23,473,64,11,36
+Qwen3-ASR 0.6B,57,1,background,64,41,31,473,64,11,36
+Qwen3-ASR 0.6B,57,1,distant,64,22,81,473,63,1,36
+Qwen3-ASR 0.6B,58,1,quiet,64,47,23,473,64,14,36
+Qwen3-ASR 0.6B,58,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,58,1,clicks,64,63,1,0,1,0,0
+Qwen3-ASR 0.6B,59,1,snr0,64,25,72,473,64,1,36
+Qwen3-ASR 0.6B,59,1,snr5,64,34,45,473,64,5,36
+Qwen3-ASR 0.6B,59,1,snr10,64,44,27,473,64,11,36
+Qwen3-ASR 0.6B,60,1,snr15,64,42,31,473,64,11,36
+Qwen3-ASR 0.6B,60,1,snr20,64,47,29,473,64,11,36
+Qwen3-ASR 0.6B,60,1,snr25,64,45,34,473,64,13,36
+Qwen3-ASR 0.6B,61,1,gap80,64,43,37,473,64,9,36
+Qwen3-ASR 0.6B,61,1,gap160,64,44,27,473,64,13,36
+Qwen3-ASR 0.6B,61,1,gap320,64,47,26,473,64,16,36
+Qwen3-ASR 0.6B,62,1,slow,64,46,25,473,64,13,36
+Qwen3-ASR 0.6B,62,1,fast,64,48,23,473,64,14,36
+Qwen3-ASR 0.6B,62,1,no-speech,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,63,1,room,64,43,34,473,64,13,36
+Qwen3-ASR 0.6B,63,1,background,64,45,26,473,64,12,36
+Qwen3-ASR 0.6B,63,1,distant,64,27,95,473,63,5,36
+Qwen3-ASR 0.6B,64,1,quiet,64,51,17,473,64,15,36
+Qwen3-ASR 0.6B,64,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,64,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,65,1,snr0,64,22,87,473,64,1,36
+Qwen3-ASR 0.6B,65,1,snr5,64,39,40,473,64,6,36
+Qwen3-ASR 0.6B,65,1,snr10,64,43,28,473,64,8,36
+Qwen3-ASR 0.6B,66,1,snr15,64,44,27,473,64,12,36
+Qwen3-ASR 0.6B,66,1,snr20,64,46,33,473,63,14,36
+Qwen3-ASR 0.6B,66,1,snr25,64,45,26,473,64,14,36
+Qwen3-ASR 0.6B,67,1,gap80,64,43,28,473,64,12,36
+Qwen3-ASR 0.6B,67,1,gap160,64,46,25,473,64,15,36
+Qwen3-ASR 0.6B,67,1,gap320,64,46,26,473,64,13,36
+Qwen3-ASR 0.6B,68,1,slow,64,48,22,473,64,16,36
+Qwen3-ASR 0.6B,68,1,fast,64,48,25,473,64,15,36
+Qwen3-ASR 0.6B,68,1,no-speech,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,69,1,room,64,43,27,473,64,12,36
+Qwen3-ASR 0.6B,69,1,background,64,42,27,473,64,12,36
+Qwen3-ASR 0.6B,69,1,distant,64,21,85,473,64,5,36
+Qwen3-ASR 0.6B,70,1,quiet,64,48,23,473,64,13,36
+Qwen3-ASR 0.6B,70,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,70,1,clicks,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,71,1,snr0,64,27,83,473,64,5,36
+Qwen3-ASR 0.6B,71,1,snr5,64,42,36,473,64,9,36
+Qwen3-ASR 0.6B,71,1,snr10,64,41,34,473,64,8,36
+Qwen3-ASR 0.6B,72,1,snr15,64,42,29,473,64,10,36
+Qwen3-ASR 0.6B,72,1,snr20,64,45,25,473,64,15,36
+Qwen3-ASR 0.6B,72,1,snr25,64,44,30,473,64,12,36
+Qwen3-ASR 0.6B,73,1,gap80,64,48,22,473,64,14,36
+Qwen3-ASR 0.6B,73,1,gap160,64,46,29,473,63,15,36
+Qwen3-ASR 0.6B,73,1,gap320,64,45,25,473,64,16,36
+Qwen3-ASR 0.6B,74,1,slow,64,45,26,473,64,11,36
+Qwen3-ASR 0.6B,74,1,fast,64,47,22,473,64,14,36
+Qwen3-ASR 0.6B,74,1,no-speech,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,75,1,room,64,44,28,473,64,11,36
+Qwen3-ASR 0.6B,75,1,background,64,41,28,473,64,11,36
+Qwen3-ASR 0.6B,75,1,distant,64,25,74,473,64,6,36
+Qwen3-ASR 0.6B,76,1,quiet,64,46,22,473,64,11,36
+Qwen3-ASR 0.6B,76,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,76,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,77,1,snr0,64,24,82,473,64,2,36
+Qwen3-ASR 0.6B,77,1,snr5,64,38,39,473,64,4,36
+Qwen3-ASR 0.6B,77,1,snr10,64,42,28,473,64,11,36
+Qwen3-ASR 0.6B,78,1,snr15,64,43,29,473,64,12,36
+Qwen3-ASR 0.6B,78,1,snr20,64,44,28,473,64,12,36
+Qwen3-ASR 0.6B,78,1,snr25,64,45,32,473,64,15,36
+Qwen3-ASR 0.6B,79,1,gap80,64,45,26,473,64,12,36
+Qwen3-ASR 0.6B,79,1,gap160,64,47,30,473,64,14,36
+Qwen3-ASR 0.6B,79,1,gap320,64,42,36,473,64,9,36
+Qwen3-ASR 0.6B,80,1,slow,64,46,27,473,64,12,36
+Qwen3-ASR 0.6B,80,1,fast,64,48,25,473,64,18,36
+Qwen3-ASR 0.6B,80,1,no-speech,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,81,1,room,64,42,31,473,64,13,36
+Qwen3-ASR 0.6B,81,1,background,64,40,30,473,64,8,36
+Qwen3-ASR 0.6B,81,1,distant,64,29,71,473,64,6,36
+Qwen3-ASR 0.6B,82,1,quiet,64,48,22,473,64,14,36
+Qwen3-ASR 0.6B,82,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,82,1,clicks,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,83,1,snr0,64,24,74,473,64,5,36
+Qwen3-ASR 0.6B,83,1,snr5,64,38,39,473,64,8,36
+Qwen3-ASR 0.6B,83,1,snr10,64,42,32,473,64,10,36
+Qwen3-ASR 0.6B,84,1,snr15,64,42,29,473,64,11,36
+Qwen3-ASR 0.6B,84,1,snr20,64,48,24,473,64,15,36
+Qwen3-ASR 0.6B,84,1,snr25,64,47,23,473,64,12,36
+Qwen3-ASR 0.6B,85,1,gap80,64,46,26,473,64,15,36
+Qwen3-ASR 0.6B,85,1,gap160,64,45,32,473,64,13,36
+Qwen3-ASR 0.6B,85,1,gap320,64,46,26,473,64,17,36
+Qwen3-ASR 0.6B,86,1,slow,64,47,23,473,64,12,36
+Qwen3-ASR 0.6B,86,1,fast,64,43,27,473,64,11,36
+Qwen3-ASR 0.6B,86,1,no-speech,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,87,1,room,64,47,23,473,64,14,36
+Qwen3-ASR 0.6B,87,1,background,64,46,23,473,64,11,36
+Qwen3-ASR 0.6B,87,1,distant,64,27,79,473,64,6,36
+Qwen3-ASR 0.6B,88,1,quiet,64,43,33,473,64,10,36
+Qwen3-ASR 0.6B,88,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,88,1,clicks,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,89,1,snr0,64,25,75,473,64,6,36
+Qwen3-ASR 0.6B,89,1,snr5,64,32,49,473,64,4,36
+Qwen3-ASR 0.6B,89,1,snr10,64,43,31,473,64,11,36
+Qwen3-ASR 0.6B,90,1,snr15,64,40,37,473,64,10,36
+Qwen3-ASR 0.6B,90,1,snr20,64,45,25,473,64,12,36
+Qwen3-ASR 0.6B,90,1,snr25,64,48,22,473,64,14,36
+Qwen3-ASR 0.6B,91,1,gap80,64,45,29,473,64,11,36
+Qwen3-ASR 0.6B,91,1,gap160,64,46,26,473,64,14,36
+Qwen3-ASR 0.6B,91,1,gap320,64,47,28,473,64,19,36
+Qwen3-ASR 0.6B,92,1,slow,64,48,21,473,64,13,36
+Qwen3-ASR 0.6B,92,1,fast,64,46,25,473,64,14,36
+Qwen3-ASR 0.6B,92,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,93,1,room,64,44,29,473,64,13,36
+Qwen3-ASR 0.6B,93,1,background,64,45,24,473,64,10,36
+Qwen3-ASR 0.6B,93,1,distant,64,22,96,473,63,4,36
+Qwen3-ASR 0.6B,94,1,quiet,64,49,22,473,64,15,36
+Qwen3-ASR 0.6B,94,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,94,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,95,1,snr0,64,22,72,473,64,4,36
+Qwen3-ASR 0.6B,95,1,snr5,64,33,55,473,64,4,36
+Qwen3-ASR 0.6B,95,1,snr10,64,38,35,473,64,9,36
+Qwen3-ASR 0.6B,96,1,snr15,64,43,28,473,64,12,36
+Qwen3-ASR 0.6B,96,1,snr20,64,46,27,473,64,11,36
+Qwen3-ASR 0.6B,96,1,snr25,64,44,26,473,64,13,36
+Qwen3-ASR 0.6B,97,1,gap80,64,44,30,473,64,13,36
+Qwen3-ASR 0.6B,97,1,gap160,64,46,31,473,64,16,36
+Qwen3-ASR 0.6B,97,1,gap320,64,45,32,473,64,15,36
+Qwen3-ASR 0.6B,98,1,slow,64,47,23,473,64,13,36
+Qwen3-ASR 0.6B,98,1,fast,64,49,20,473,64,14,36
+Qwen3-ASR 0.6B,98,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,99,1,room,64,42,38,473,64,9,36
+Qwen3-ASR 0.6B,99,1,background,64,41,33,473,64,9,36
+Qwen3-ASR 0.6B,99,1,distant,64,29,66,473,64,4,36
+Qwen3-ASR 0.6B,100,1,quiet,64,48,20,473,64,14,36
+Qwen3-ASR 0.6B,100,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,100,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,101,1,snr0,64,29,64,473,64,5,36
+Qwen3-ASR 0.6B,101,1,snr5,64,35,45,473,64,8,36
+Qwen3-ASR 0.6B,101,1,snr10,64,40,33,473,64,8,36
+Qwen3-ASR 0.6B,102,1,snr15,64,42,33,473,64,10,36
+Qwen3-ASR 0.6B,102,1,snr20,64,49,18,473,64,14,36
+Qwen3-ASR 0.6B,102,1,snr25,64,49,23,473,64,15,36
+Qwen3-ASR 0.6B,103,1,gap80,64,48,25,473,64,14,36
+Qwen3-ASR 0.6B,103,1,gap160,64,47,23,473,64,15,36
+Qwen3-ASR 0.6B,103,1,gap320,64,45,28,473,64,13,36
+Qwen3-ASR 0.6B,104,1,slow,64,49,20,473,64,14,36
+Qwen3-ASR 0.6B,104,1,fast,64,45,27,473,64,11,36
+Qwen3-ASR 0.6B,104,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,105,1,room,64,44,26,473,64,11,36
+Qwen3-ASR 0.6B,105,1,background,64,43,28,473,64,10,36
+Qwen3-ASR 0.6B,105,1,distant,64,22,93,473,64,7,36
+Qwen3-ASR 0.6B,106,1,quiet,64,44,26,473,64,15,36
+Qwen3-ASR 0.6B,106,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,106,1,clicks,64,63,2,0,1,0,0
+Qwen3-ASR 0.6B,107,1,snr0,64,24,75,473,64,4,36
+Qwen3-ASR 0.6B,107,1,snr5,64,36,44,473,64,8,36
+Qwen3-ASR 0.6B,107,1,snr10,64,41,33,473,64,11,36
+Qwen3-ASR 0.6B,108,1,snr15,64,43,27,473,64,12,36
+Qwen3-ASR 0.6B,108,1,snr20,64,44,36,473,64,12,36
+Qwen3-ASR 0.6B,108,1,snr25,64,45,27,473,64,11,36
+Qwen3-ASR 0.6B,109,1,gap80,64,45,34,473,63,12,36
+Qwen3-ASR 0.6B,109,1,gap160,64,49,21,473,64,15,36
+Qwen3-ASR 0.6B,109,1,gap320,64,45,54,473,64,12,36
+Qwen3-ASR 0.6B,110,1,slow,64,45,25,473,64,14,36
+Qwen3-ASR 0.6B,110,1,fast,64,48,22,473,64,14,36
+Qwen3-ASR 0.6B,110,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,111,1,room,64,44,27,473,64,8,36
+Qwen3-ASR 0.6B,111,1,background,64,41,29,473,64,9,36
+Qwen3-ASR 0.6B,111,1,distant,64,24,78,473,64,5,36
+Qwen3-ASR 0.6B,112,1,quiet,64,50,20,473,64,15,36
+Qwen3-ASR 0.6B,112,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,112,1,clicks,64,63,2,0,1,0,0
+Qwen3-ASR 0.6B,113,1,snr0,64,22,82,473,64,3,36
+Qwen3-ASR 0.6B,113,1,snr5,64,32,55,473,64,5,36
+Qwen3-ASR 0.6B,113,1,snr10,64,40,36,473,64,10,36
+Qwen3-ASR 0.6B,114,1,snr15,64,46,29,473,64,14,36
+Qwen3-ASR 0.6B,114,1,snr20,64,43,30,473,64,12,36
+Qwen3-ASR 0.6B,114,1,snr25,64,48,20,473,64,15,36
+Qwen3-ASR 0.6B,115,1,gap80,64,46,27,473,64,13,36
+Qwen3-ASR 0.6B,115,1,gap160,64,41,35,473,64,12,36
+Qwen3-ASR 0.6B,115,1,gap320,64,43,29,473,64,11,36
+Qwen3-ASR 0.6B,116,1,slow,64,46,27,473,64,14,36
+Qwen3-ASR 0.6B,116,1,fast,64,45,33,473,64,12,36
+Qwen3-ASR 0.6B,116,1,no-speech,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,117,1,room,64,43,26,473,64,11,36
+Qwen3-ASR 0.6B,117,1,background,64,45,25,473,64,13,36
+Qwen3-ASR 0.6B,117,1,distant,64,21,92,473,64,3,36
+Qwen3-ASR 0.6B,118,1,quiet,64,48,20,473,64,16,36
+Qwen3-ASR 0.6B,118,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,118,1,clicks,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,119,1,snr0,64,24,74,473,64,5,36
+Qwen3-ASR 0.6B,119,1,snr5,64,36,44,473,64,8,36
+Qwen3-ASR 0.6B,119,1,snr10,64,43,30,473,64,10,36
+Qwen3-ASR 0.6B,120,1,snr15,64,45,25,473,64,12,36
+Qwen3-ASR 0.6B,120,1,snr20,64,46,31,473,64,10,36
+Qwen3-ASR 0.6B,120,1,snr25,64,47,23,473,64,12,36
+Qwen3-ASR 0.6B,121,1,gap80,64,46,24,473,64,14,36
+Qwen3-ASR 0.6B,121,1,gap160,64,44,31,473,64,13,36
+Qwen3-ASR 0.6B,121,1,gap320,64,44,27,473,64,13,36
+Qwen3-ASR 0.6B,122,1,slow,64,44,26,473,64,11,36
+Qwen3-ASR 0.6B,122,1,fast,64,45,25,473,64,13,36
+Qwen3-ASR 0.6B,122,1,no-speech,64,64,0,0,1,0,0
+Qwen3-ASR 0.6B,123,1,room,64,42,34,473,64,9,36
+Qwen3-ASR 0.6B,123,1,background,64,39,36,473,64,9,36
+Qwen3-ASR 0.6B,123,1,distant,64,24,79,473,64,5,36
+Qwen3-ASR 0.6B,124,1,quiet,64,47,21,473,64,12,36
+Qwen3-ASR 0.6B,124,1,hum,64,64,0,0,0,0,0
+Qwen3-ASR 0.6B,124,1,clicks,64,63,2,0,2,0,0
+Qwen3-ASR 0.6B,125,1,snr0,64,21,74,473,64,2,36
+Qwen3-ASR 0.6B,125,1,snr5,64,35,41,473,64,6,36
+Qwen3-ASR 0.6B,125,1,snr10,64,43,30,473,64,12,36
+Qwen3-ASR 0.6B,126,1,snr15,64,43,30,473,64,10,36
+Qwen3-ASR 0.6B,126,1,snr20,64,46,33,473,64,13,36
+Qwen3-ASR 0.6B,126,1,snr25,64,44,27,473,64,9,36
+Parakeet TDT v2,0,1,clean,64,46,27,473,64,18,36
+Parakeet TDT v2,0,1,noise,64,42,32,473,64,14,36
+Parakeet TDT v2,0,1,pause,64,37,42,473,64,16,36
+Parakeet TDT v2,1,1,clean,64,46,27,473,64,18,36
+Parakeet TDT v2,1,1,noise,64,42,32,473,64,14,36
+Parakeet TDT v2,1,1,pause,64,37,42,473,64,16,36
+Parakeet TDT v2,2,1,clean,64,46,27,473,64,18,36
+Parakeet TDT v2,2,1,noise,64,42,32,473,64,14,36
+Parakeet TDT v2,2,1,pause,64,37,42,473,64,16,36
+Parakeet TDT v2,3,1,room,64,42,30,473,64,16,36
+Parakeet TDT v2,3,1,background,64,43,31,473,64,13,36
+Parakeet TDT v2,3,1,distant,64,18,109,473,64,8,36
+Parakeet TDT v2,4,1,quiet,64,45,28,473,64,16,36
+Parakeet TDT v2,4,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,4,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,5,1,snr0,64,18,84,473,64,4,36
+Parakeet TDT v2,5,1,snr5,64,35,45,473,64,11,36
+Parakeet TDT v2,5,1,snr10,64,45,31,473,64,15,36
+Parakeet TDT v2,6,1,snr15,64,45,29,473,64,16,36
+Parakeet TDT v2,6,1,snr20,64,46,26,473,64,17,36
+Parakeet TDT v2,6,1,snr25,64,46,28,473,64,18,36
+Parakeet TDT v2,7,1,gap80,64,44,31,473,64,17,36
+Parakeet TDT v2,7,1,gap160,64,43,34,473,64,17,36
+Parakeet TDT v2,7,1,gap320,64,35,47,473,64,17,36
+Parakeet TDT v2,8,1,slow,64,45,28,473,64,16,36
+Parakeet TDT v2,8,1,fast,64,47,28,473,64,16,36
+Parakeet TDT v2,8,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,9,1,room,64,44,29,473,64,15,36
+Parakeet TDT v2,9,1,background,64,45,27,473,64,14,36
+Parakeet TDT v2,9,1,distant,64,15,90,473,64,5,36
+Parakeet TDT v2,10,1,quiet,64,45,28,473,64,16,36
+Parakeet TDT v2,10,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,10,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,11,1,snr0,64,23,71,473,64,7,36
+Parakeet TDT v2,11,1,snr5,64,34,44,473,64,12,36
+Parakeet TDT v2,11,1,snr10,64,42,35,473,64,15,36
+Parakeet TDT v2,12,1,snr15,64,43,32,473,64,16,36
+Parakeet TDT v2,12,1,snr20,64,46,28,473,64,16,36
+Parakeet TDT v2,12,1,snr25,64,46,30,473,64,17,36
+Parakeet TDT v2,13,1,gap80,64,45,29,473,64,17,36
+Parakeet TDT v2,13,1,gap160,64,42,33,473,64,16,36
+Parakeet TDT v2,13,1,gap320,64,37,42,473,64,16,36
+Parakeet TDT v2,14,1,slow,64,44,32,473,64,16,36
+Parakeet TDT v2,14,1,fast,64,49,26,473,64,17,36
+Parakeet TDT v2,14,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,15,1,room,64,45,27,473,64,16,36
+Parakeet TDT v2,15,1,background,64,46,27,473,64,16,36
+Parakeet TDT v2,15,1,distant,64,22,89,473,64,9,36
+Parakeet TDT v2,16,1,quiet,64,44,30,473,64,16,36
+Parakeet TDT v2,16,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,16,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,17,1,snr0,64,26,81,473,64,7,36
+Parakeet TDT v2,17,1,snr5,64,35,43,473,64,10,36
+Parakeet TDT v2,17,1,snr10,64,43,33,473,64,15,36
+Parakeet TDT v2,18,1,snr15,64,45,31,473,64,17,36
+Parakeet TDT v2,18,1,snr20,64,46,28,473,64,18,36
+Parakeet TDT v2,18,1,snr25,64,46,28,473,64,17,36
+Parakeet TDT v2,19,1,gap80,64,42,32,473,64,15,36
+Parakeet TDT v2,19,1,gap160,64,39,37,473,64,14,36
+Parakeet TDT v2,19,1,gap320,64,30,49,473,64,13,36
+Parakeet TDT v2,20,1,slow,64,42,34,473,64,17,36
+Parakeet TDT v2,20,1,fast,64,46,28,473,64,16,36
+Parakeet TDT v2,20,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,21,1,room,64,46,25,473,64,17,36
+Parakeet TDT v2,21,1,background,64,45,30,473,64,16,36
+Parakeet TDT v2,21,1,distant,64,23,88,473,64,8,36
+Parakeet TDT v2,22,1,quiet,64,46,27,473,64,16,36
+Parakeet TDT v2,22,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,22,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,23,1,snr0,64,18,85,473,64,3,36
+Parakeet TDT v2,23,1,snr5,64,37,48,473,64,11,36
+Parakeet TDT v2,23,1,snr10,64,43,34,473,64,15,36
+Parakeet TDT v2,24,1,snr15,64,45,32,473,64,16,36
+Parakeet TDT v2,24,1,snr20,64,44,32,473,64,16,36
+Parakeet TDT v2,24,1,snr25,64,45,27,473,64,16,36
+Parakeet TDT v2,25,1,gap80,64,45,27,473,64,17,36
+Parakeet TDT v2,25,1,gap160,64,39,39,473,64,16,36
+Parakeet TDT v2,25,1,gap320,64,34,50,473,64,15,36
+Parakeet TDT v2,26,1,slow,64,44,30,473,64,15,36
+Parakeet TDT v2,26,1,fast,64,45,28,473,64,15,36
+Parakeet TDT v2,26,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,27,1,room,64,43,32,473,64,17,36
+Parakeet TDT v2,27,1,background,64,43,32,473,64,15,36
+Parakeet TDT v2,27,1,distant,64,21,106,473,64,5,36
+Parakeet TDT v2,28,1,quiet,64,44,29,473,64,16,36
+Parakeet TDT v2,28,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,28,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,29,1,snr0,64,16,81,473,64,6,36
+Parakeet TDT v2,29,1,snr5,64,31,53,473,64,9,36
+Parakeet TDT v2,29,1,snr10,64,43,34,473,64,14,36
+Parakeet TDT v2,30,1,snr15,64,46,29,473,64,17,36
+Parakeet TDT v2,30,1,snr20,64,47,28,473,64,17,36
+Parakeet TDT v2,30,1,snr25,64,46,28,473,64,18,36
+Parakeet TDT v2,31,1,gap80,64,44,31,473,64,17,36
+Parakeet TDT v2,31,1,gap160,64,37,41,473,64,17,36
+Parakeet TDT v2,31,1,gap320,64,32,46,473,64,17,36
+Parakeet TDT v2,32,1,slow,64,44,31,473,64,16,36
+Parakeet TDT v2,32,1,fast,64,47,28,473,64,16,36
+Parakeet TDT v2,32,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,33,1,room,64,45,28,473,64,16,36
+Parakeet TDT v2,33,1,background,64,43,33,473,64,14,36
+Parakeet TDT v2,33,1,distant,64,18,89,473,64,3,36
+Parakeet TDT v2,34,1,quiet,64,44,30,473,64,16,36
+Parakeet TDT v2,34,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,34,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,35,1,snr0,64,22,75,473,64,5,36
+Parakeet TDT v2,35,1,snr5,64,39,43,473,64,13,36
+Parakeet TDT v2,35,1,snr10,64,44,33,473,64,16,36
+Parakeet TDT v2,36,1,snr15,64,44,32,473,64,16,36
+Parakeet TDT v2,36,1,snr20,64,45,30,473,64,16,36
+Parakeet TDT v2,36,1,snr25,64,44,30,473,64,16,36
+Parakeet TDT v2,37,1,gap80,64,45,30,473,64,18,36
+Parakeet TDT v2,37,1,gap160,64,45,31,473,64,17,36
+Parakeet TDT v2,37,1,gap320,64,35,44,473,64,15,36
+Parakeet TDT v2,38,1,slow,64,44,29,473,64,17,36
+Parakeet TDT v2,38,1,fast,64,45,30,473,64,16,36
+Parakeet TDT v2,38,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,39,1,room,64,40,37,473,64,15,36
+Parakeet TDT v2,39,1,background,64,44,30,473,64,15,36
+Parakeet TDT v2,39,1,distant,64,27,88,473,64,6,36
+Parakeet TDT v2,40,1,quiet,64,46,27,473,64,17,36
+Parakeet TDT v2,40,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,40,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,41,1,snr0,64,22,81,473,64,4,36
+Parakeet TDT v2,41,1,snr5,64,35,46,473,64,10,36
+Parakeet TDT v2,41,1,snr10,64,43,33,473,64,15,36
+Parakeet TDT v2,42,1,snr15,64,44,29,473,64,16,36
+Parakeet TDT v2,42,1,snr20,64,46,25,473,64,16,36
+Parakeet TDT v2,42,1,snr25,64,47,25,473,64,17,36
+Parakeet TDT v2,43,1,gap80,64,46,28,473,64,17,36
+Parakeet TDT v2,43,1,gap160,64,42,36,473,64,18,36
+Parakeet TDT v2,43,1,gap320,64,39,44,473,64,16,36
+Parakeet TDT v2,44,1,slow,64,46,29,473,64,17,36
+Parakeet TDT v2,44,1,fast,64,45,31,473,64,15,36
+Parakeet TDT v2,44,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,45,1,room,64,44,30,473,64,15,36
+Parakeet TDT v2,45,1,background,64,43,34,473,64,15,36
+Parakeet TDT v2,45,1,distant,64,20,113,473,64,8,36
+Parakeet TDT v2,46,1,quiet,64,44,29,473,64,16,36
+Parakeet TDT v2,46,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,46,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,47,1,snr0,64,21,76,473,64,5,36
+Parakeet TDT v2,47,1,snr5,64,36,44,473,64,11,36
+Parakeet TDT v2,47,1,snr10,64,47,28,473,64,16,36
+Parakeet TDT v2,48,1,snr15,64,45,30,473,64,17,36
+Parakeet TDT v2,48,1,snr20,64,46,28,473,64,18,36
+Parakeet TDT v2,48,1,snr25,64,48,26,473,64,18,36
+Parakeet TDT v2,49,1,gap80,64,45,30,473,64,17,36
+Parakeet TDT v2,49,1,gap160,64,44,33,473,64,17,36
+Parakeet TDT v2,49,1,gap320,64,37,43,473,64,16,36
+Parakeet TDT v2,50,1,slow,64,42,32,473,64,17,36
+Parakeet TDT v2,50,1,fast,64,47,28,473,64,15,36
+Parakeet TDT v2,50,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,51,1,room,64,44,27,473,64,15,36
+Parakeet TDT v2,51,1,background,64,44,31,473,64,15,36
+Parakeet TDT v2,51,1,distant,64,26,90,473,64,8,36
+Parakeet TDT v2,52,1,quiet,64,44,29,473,64,16,36
+Parakeet TDT v2,52,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,52,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,53,1,snr0,64,14,89,473,64,5,36
+Parakeet TDT v2,53,1,snr5,64,35,41,473,64,9,36
+Parakeet TDT v2,53,1,snr10,64,43,32,473,64,16,36
+Parakeet TDT v2,54,1,snr15,64,45,30,473,64,16,36
+Parakeet TDT v2,54,1,snr20,64,47,28,473,64,17,36
+Parakeet TDT v2,54,1,snr25,64,45,31,473,64,17,36
+Parakeet TDT v2,55,1,gap80,64,42,32,473,64,18,36
+Parakeet TDT v2,55,1,gap160,64,38,38,473,64,18,36
+Parakeet TDT v2,55,1,gap320,64,31,53,473,64,18,36
+Parakeet TDT v2,56,1,slow,64,44,32,473,64,16,36
+Parakeet TDT v2,56,1,fast,64,46,29,473,64,16,36
+Parakeet TDT v2,56,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,57,1,room,64,43,31,473,64,15,36
+Parakeet TDT v2,57,1,background,64,41,33,473,64,14,36
+Parakeet TDT v2,57,1,distant,64,18,105,473,64,5,36
+Parakeet TDT v2,58,1,quiet,64,45,28,473,64,16,36
+Parakeet TDT v2,58,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,58,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,59,1,snr0,64,20,74,473,64,6,36
+Parakeet TDT v2,59,1,snr5,64,38,41,473,64,12,36
+Parakeet TDT v2,59,1,snr10,64,45,32,473,64,15,36
+Parakeet TDT v2,60,1,snr15,64,45,30,473,64,16,36
+Parakeet TDT v2,60,1,snr20,64,46,28,473,64,16,36
+Parakeet TDT v2,60,1,snr25,64,46,28,473,64,17,36
+Parakeet TDT v2,61,1,gap80,64,46,29,473,64,17,36
+Parakeet TDT v2,61,1,gap160,64,43,38,473,64,15,36
+Parakeet TDT v2,61,1,gap320,64,35,49,473,64,14,36
+Parakeet TDT v2,62,1,slow,64,46,27,473,64,16,36
+Parakeet TDT v2,62,1,fast,64,45,25,473,64,17,36
+Parakeet TDT v2,62,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,63,1,room,64,44,30,473,64,14,36
+Parakeet TDT v2,63,1,background,64,42,36,473,64,15,36
+Parakeet TDT v2,63,1,distant,64,19,102,473,64,2,36
+Parakeet TDT v2,64,1,quiet,64,44,29,473,64,16,36
+Parakeet TDT v2,64,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,64,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,65,1,snr0,64,24,73,473,64,6,36
+Parakeet TDT v2,65,1,snr5,64,39,44,473,64,12,36
+Parakeet TDT v2,65,1,snr10,64,45,31,473,64,15,36
+Parakeet TDT v2,66,1,snr15,64,44,33,473,64,17,36
+Parakeet TDT v2,66,1,snr20,64,47,28,473,64,17,36
+Parakeet TDT v2,66,1,snr25,64,47,27,473,64,18,36
+Parakeet TDT v2,67,1,gap80,64,42,34,473,64,16,36
+Parakeet TDT v2,67,1,gap160,64,43,32,473,64,15,36
+Parakeet TDT v2,67,1,gap320,64,34,53,473,64,14,36
+Parakeet TDT v2,68,1,slow,64,43,34,473,64,16,36
+Parakeet TDT v2,68,1,fast,64,48,27,473,64,17,36
+Parakeet TDT v2,68,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,69,1,room,64,42,32,473,64,16,36
+Parakeet TDT v2,69,1,background,64,44,30,473,64,15,36
+Parakeet TDT v2,69,1,distant,64,21,104,473,64,7,36
+Parakeet TDT v2,70,1,quiet,64,45,29,473,64,16,36
+Parakeet TDT v2,70,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,70,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,71,1,snr0,64,22,77,473,64,8,36
+Parakeet TDT v2,71,1,snr5,64,37,42,473,64,11,36
+Parakeet TDT v2,71,1,snr10,64,45,31,473,64,16,36
+Parakeet TDT v2,72,1,snr15,64,46,30,473,64,17,36
+Parakeet TDT v2,72,1,snr20,64,47,27,473,64,17,36
+Parakeet TDT v2,72,1,snr25,64,47,27,473,64,17,36
+Parakeet TDT v2,73,1,gap80,64,46,27,473,64,17,36
+Parakeet TDT v2,73,1,gap160,64,40,37,473,64,17,36
+Parakeet TDT v2,73,1,gap320,64,34,43,473,64,17,36
+Parakeet TDT v2,74,1,slow,64,45,30,473,64,17,36
+Parakeet TDT v2,74,1,fast,64,47,27,473,64,16,36
+Parakeet TDT v2,74,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,75,1,room,64,45,30,473,64,16,36
+Parakeet TDT v2,75,1,background,64,44,30,473,64,15,36
+Parakeet TDT v2,75,1,distant,64,25,85,473,64,9,36
+Parakeet TDT v2,76,1,quiet,64,45,29,473,64,16,36
+Parakeet TDT v2,76,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,76,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,77,1,snr0,64,23,84,473,64,7,36
+Parakeet TDT v2,77,1,snr5,64,38,40,473,64,11,36
+Parakeet TDT v2,77,1,snr10,64,43,33,473,64,16,36
+Parakeet TDT v2,78,1,snr15,64,43,32,473,64,15,36
+Parakeet TDT v2,78,1,snr20,64,46,30,473,64,16,36
+Parakeet TDT v2,78,1,snr25,64,45,30,473,64,16,36
+Parakeet TDT v2,79,1,gap80,64,44,30,473,64,18,36
+Parakeet TDT v2,79,1,gap160,64,40,34,473,64,18,36
+Parakeet TDT v2,79,1,gap320,64,34,40,473,64,16,36
+Parakeet TDT v2,80,1,slow,64,46,28,473,64,16,36
+Parakeet TDT v2,80,1,fast,64,46,30,473,64,14,36
+Parakeet TDT v2,80,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,81,1,room,64,42,32,473,64,16,36
+Parakeet TDT v2,81,1,background,64,45,30,473,64,15,36
+Parakeet TDT v2,81,1,distant,64,23,107,473,64,8,36
+Parakeet TDT v2,82,1,quiet,64,44,29,473,64,16,36
+Parakeet TDT v2,82,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,82,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,83,1,snr0,64,22,80,473,64,7,36
+Parakeet TDT v2,83,1,snr5,64,37,43,473,64,12,36
+Parakeet TDT v2,83,1,snr10,64,43,35,473,64,15,36
+Parakeet TDT v2,84,1,snr15,64,44,33,473,64,16,36
+Parakeet TDT v2,84,1,snr20,64,46,28,473,64,16,36
+Parakeet TDT v2,84,1,snr25,64,46,28,473,64,17,36
+Parakeet TDT v2,85,1,gap80,64,46,28,473,64,16,36
+Parakeet TDT v2,85,1,gap160,64,37,43,473,64,17,36
+Parakeet TDT v2,85,1,gap320,64,32,49,473,64,16,36
+Parakeet TDT v2,86,1,slow,64,45,28,473,64,16,36
+Parakeet TDT v2,86,1,fast,64,45,28,473,64,15,36
+Parakeet TDT v2,86,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,87,1,room,64,42,34,473,64,15,36
+Parakeet TDT v2,87,1,background,64,46,27,473,64,16,36
+Parakeet TDT v2,87,1,distant,64,25,84,473,64,9,36
+Parakeet TDT v2,88,1,quiet,64,45,29,473,64,16,36
+Parakeet TDT v2,88,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,88,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,89,1,snr0,64,16,90,473,64,4,36
+Parakeet TDT v2,89,1,snr5,64,36,40,473,64,10,36
+Parakeet TDT v2,89,1,snr10,64,44,32,473,64,16,36
+Parakeet TDT v2,90,1,snr15,64,46,27,473,64,17,36
+Parakeet TDT v2,90,1,snr20,64,48,25,473,64,17,36
+Parakeet TDT v2,90,1,snr25,64,46,26,473,64,17,36
+Parakeet TDT v2,91,1,gap80,64,46,27,473,64,17,36
+Parakeet TDT v2,91,1,gap160,64,43,35,473,64,15,36
+Parakeet TDT v2,91,1,gap320,64,31,49,473,64,13,36
+Parakeet TDT v2,92,1,slow,64,45,28,473,64,16,36
+Parakeet TDT v2,92,1,fast,64,46,27,473,64,17,36
+Parakeet TDT v2,92,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,93,1,room,64,39,39,473,64,15,36
+Parakeet TDT v2,93,1,background,64,47,25,473,64,17,36
+Parakeet TDT v2,93,1,distant,64,19,109,473,64,7,36
+Parakeet TDT v2,94,1,quiet,64,45,28,473,64,16,36
+Parakeet TDT v2,94,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,94,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,95,1,snr0,64,17,90,473,64,5,36
+Parakeet TDT v2,95,1,snr5,64,35,46,473,64,9,36
+Parakeet TDT v2,95,1,snr10,64,40,38,473,64,13,36
+Parakeet TDT v2,96,1,snr15,64,44,31,473,64,16,36
+Parakeet TDT v2,96,1,snr20,64,45,29,473,64,16,36
+Parakeet TDT v2,96,1,snr25,64,44,32,473,64,17,36
+Parakeet TDT v2,97,1,gap80,64,46,30,473,64,17,36
+Parakeet TDT v2,97,1,gap160,64,41,39,473,64,15,36
+Parakeet TDT v2,97,1,gap320,64,35,50,473,64,15,36
+Parakeet TDT v2,98,1,slow,64,44,30,473,64,16,36
+Parakeet TDT v2,98,1,fast,64,48,27,473,64,16,36
+Parakeet TDT v2,98,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,99,1,room,64,43,31,473,64,15,36
+Parakeet TDT v2,99,1,background,64,43,31,473,64,15,36
+Parakeet TDT v2,99,1,distant,64,20,98,473,64,5,36
+Parakeet TDT v2,100,1,quiet,64,43,32,473,64,16,36
+Parakeet TDT v2,100,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,100,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,101,1,snr0,64,23,82,473,64,8,36
+Parakeet TDT v2,101,1,snr5,64,37,44,473,64,11,36
+Parakeet TDT v2,101,1,snr10,64,44,33,473,64,15,36
+Parakeet TDT v2,102,1,snr15,64,45,31,473,64,17,36
+Parakeet TDT v2,102,1,snr20,64,46,30,473,64,17,36
+Parakeet TDT v2,102,1,snr25,64,46,31,473,64,17,36
+Parakeet TDT v2,103,1,gap80,64,45,30,473,64,18,36
+Parakeet TDT v2,103,1,gap160,64,41,35,473,64,17,36
+Parakeet TDT v2,103,1,gap320,64,37,41,473,64,17,36
+Parakeet TDT v2,104,1,slow,64,45,30,473,64,16,36
+Parakeet TDT v2,104,1,fast,64,46,29,473,64,15,36
+Parakeet TDT v2,104,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,105,1,room,64,44,31,473,64,16,36
+Parakeet TDT v2,105,1,background,64,45,31,473,64,15,36
+Parakeet TDT v2,105,1,distant,64,18,114,473,64,9,36
+Parakeet TDT v2,106,1,quiet,64,44,29,473,64,16,36
+Parakeet TDT v2,106,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,106,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,107,1,snr0,64,24,85,473,64,5,36
+Parakeet TDT v2,107,1,snr5,64,39,39,473,64,10,36
+Parakeet TDT v2,107,1,snr10,64,42,36,473,64,17,36
+Parakeet TDT v2,108,1,snr15,64,44,32,473,64,16,36
+Parakeet TDT v2,108,1,snr20,64,45,30,473,64,17,36
+Parakeet TDT v2,108,1,snr25,64,46,28,473,64,17,36
+Parakeet TDT v2,109,1,gap80,64,45,28,473,64,17,36
+Parakeet TDT v2,109,1,gap160,64,41,35,473,64,15,36
+Parakeet TDT v2,109,1,gap320,64,38,40,473,64,15,36
+Parakeet TDT v2,110,1,slow,64,42,32,473,64,15,36
+Parakeet TDT v2,110,1,fast,64,46,31,473,64,16,36
+Parakeet TDT v2,110,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,111,1,room,64,43,32,473,64,16,36
+Parakeet TDT v2,111,1,background,64,43,37,473,64,13,36
+Parakeet TDT v2,111,1,distant,64,23,90,473,64,6,36
+Parakeet TDT v2,112,1,quiet,64,45,29,473,64,16,36
+Parakeet TDT v2,112,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,112,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,113,1,snr0,64,19,88,473,64,8,36
+Parakeet TDT v2,113,1,snr5,64,40,39,473,64,12,36
+Parakeet TDT v2,113,1,snr10,64,45,31,473,64,16,36
+Parakeet TDT v2,114,1,snr15,64,47,28,473,64,16,36
+Parakeet TDT v2,114,1,snr20,64,48,26,473,64,18,36
+Parakeet TDT v2,114,1,snr25,64,47,29,473,64,18,36
+Parakeet TDT v2,115,1,gap80,64,44,30,473,64,17,36
+Parakeet TDT v2,115,1,gap160,64,40,36,473,64,16,36
+Parakeet TDT v2,115,1,gap320,64,33,48,473,64,15,36
+Parakeet TDT v2,116,1,slow,64,45,28,473,64,17,36
+Parakeet TDT v2,116,1,fast,64,46,27,473,64,16,36
+Parakeet TDT v2,116,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,117,1,room,64,41,31,473,64,16,36
+Parakeet TDT v2,117,1,background,64,43,32,473,64,15,36
+Parakeet TDT v2,117,1,distant,64,21,100,473,64,8,36
+Parakeet TDT v2,118,1,quiet,64,44,29,473,64,16,36
+Parakeet TDT v2,118,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,118,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,119,1,snr0,64,24,70,473,64,8,36
+Parakeet TDT v2,119,1,snr5,64,38,43,473,64,14,36
+Parakeet TDT v2,119,1,snr10,64,45,31,473,64,17,36
+Parakeet TDT v2,120,1,snr15,64,46,27,473,64,17,36
+Parakeet TDT v2,120,1,snr20,64,46,26,473,64,17,36
+Parakeet TDT v2,120,1,snr25,64,45,28,473,64,17,36
+Parakeet TDT v2,121,1,gap80,64,42,34,473,64,15,36
+Parakeet TDT v2,121,1,gap160,64,40,38,473,64,15,36
+Parakeet TDT v2,121,1,gap320,64,36,43,473,64,15,36
+Parakeet TDT v2,122,1,slow,64,43,31,473,64,16,36
+Parakeet TDT v2,122,1,fast,64,45,29,473,64,16,36
+Parakeet TDT v2,122,1,no-speech,64,64,0,0,0,0,0
+Parakeet TDT v2,123,1,room,64,41,33,473,64,13,36
+Parakeet TDT v2,123,1,background,64,44,30,473,64,16,36
+Parakeet TDT v2,123,1,distant,64,20,102,473,64,8,36
+Parakeet TDT v2,124,1,quiet,64,45,29,473,64,16,36
+Parakeet TDT v2,124,1,hum,64,64,0,0,0,0,0
+Parakeet TDT v2,124,1,clicks,64,64,0,0,0,0,0
+Parakeet TDT v2,125,1,snr0,64,19,88,473,64,5,36
+Parakeet TDT v2,125,1,snr5,64,33,48,473,64,10,36
+Parakeet TDT v2,125,1,snr10,64,46,30,473,64,17,36
+Parakeet TDT v2,126,1,snr15,64,45,29,473,64,16,36
+Parakeet TDT v2,126,1,snr20,64,46,29,473,64,16,36
+Parakeet TDT v2,126,1,snr25,64,44,31,473,64,16,36

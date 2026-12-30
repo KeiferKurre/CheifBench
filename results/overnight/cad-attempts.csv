@@ -1,0 +1,441 @@
+track,system,stage,matched,width,seed,sampling,tokens,ms,result,geometry_pass,eos
+GPU source,Qwen2.5-Coder-7B-Instruct,0,1,50,1061,0,353,8495.885,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,0,1,60,1061,0,1536,36202.624,unverified,,0
+GPU source,Qwen2.5-Coder-7B-Instruct,1,1,50,1061,0,327,7915.59,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,1,1,60,1061,0,318,7316.818,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,2,1,50,1061,0,526,12530.306,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,2,1,60,1061,0,402,9270.925,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,3,1,50,1061,0,121,3135.068,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,3,1,60,1061,0,126,2933.81,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,4,1,50,1061,0,453,10802.627,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,4,1,60,1061,0,361,8339.29,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,5,1,50,1061,0,502,11966.116,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,5,1,60,1061,0,462,10703.652,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,6,1,50,1061,0,353,8524.24,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,6,1,60,1061,0,571,13262.716,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,7,1,50,1061,0,280,6845.988,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,7,1,60,1061,0,337,7769.953,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,8,1,50,1061,0,380,9118.244,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,8,1,60,1061,0,393,9091.512,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,9,1,50,1061,0,321,7758.127,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,9,1,60,1061,0,434,10054.557,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,10,1,50,1061,0,437,10509.63,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,10,1,60,1061,0,637,14815.484,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,11,1,50,1061,0,207,5177.735,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,11,1,60,1061,0,219,5060.164,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,12,1,50,1062,1,518,12617.864,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,12,1,60,1062,1,371,8722.05,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,13,1,50,1062,1,425,10390.533,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,13,1,60,1062,1,501,11806.826,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,14,1,50,1062,1,484,11806.24,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,14,1,60,1062,1,418,9841.192,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,15,1,50,1062,1,387,9493.211,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,15,1,60,1062,1,469,11027.324,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,16,1,50,1062,1,710,17310.577,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,16,1,60,1062,1,672,15980.544,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,17,1,50,1062,1,363,8955.708,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,17,1,60,1062,1,656,15596.311,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,18,1,50,1062,1,419,10256.615,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,18,1,60,1062,1,314,7384.586,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,19,1,50,1062,1,316,7820.115,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,19,1,60,1062,1,271,6344.511,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,20,1,50,1062,1,344,8468.156,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,20,1,60,1062,1,315,7377.59,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,21,1,50,1062,1,360,8921.389,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,21,1,60,1062,1,437,10280.769,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,22,1,50,1062,1,321,7918.122,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,22,1,60,1062,1,352,8252.702,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,23,1,50,1062,1,296,7323.695,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,23,1,60,1062,1,240,5639.699,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,24,1,50,1063,1,322,7971.968,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,24,1,60,1063,1,363,8495.463,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,25,1,50,1063,1,348,8580.534,unverified,,1
+GPU source,Qwen2.5-Coder-7B-Instruct,25,1,60,1063,1,489,11480.461,unverified,,1
+GPU source,SFT,0,1,50,1061,0,418,9950.74,unverified,,1
+GPU source,SFT,0,1,60,1061,0,279,6418.586,unverified,,1
+GPU source,SFT,1,1,50,1061,0,522,12390.84,unverified,,1
+GPU source,SFT,1,1,60,1061,0,381,8805.201,unverified,,1
+GPU source,SFT,2,1,50,1061,0,100,2616.337,unverified,,1
+GPU source,SFT,2,1,60,1061,0,121,2793.028,unverified,,1
+GPU source,SFT,3,1,50,1061,0,133,3446.517,unverified,,1
+GPU source,SFT,3,1,60,1061,0,113,2632.65,unverified,,1
+GPU source,SFT,4,1,50,1061,0,1536,36665.802,unverified,,0
+GPU source,SFT,4,1,60,1061,0,390,9035.02,unverified,,1
+GPU source,SFT,5,1,50,1061,0,394,9387.222,unverified,,1
+GPU source,SFT,5,1,60,1061,0,449,10381.674,unverified,,1
+GPU source,SFT,6,1,50,1061,0,169,4237.609,unverified,,1
+GPU source,SFT,6,1,60,1061,0,169,3880.421,unverified,,1
+GPU source,SFT,7,1,50,1061,0,133,3352.295,unverified,,1
+GPU source,SFT,7,1,60,1061,0,133,3066.121,unverified,,1
+GPU source,SFT,8,1,50,1061,0,344,8250.008,unverified,,1
+GPU source,SFT,8,1,60,1061,0,353,8168.639,unverified,,1
+GPU source,SFT,9,1,50,1061,0,507,12056.629,unverified,,1
+GPU source,SFT,9,1,60,1061,0,608,14094.111,unverified,,1
+GPU source,SFT,10,1,50,1061,0,115,2955.838,unverified,,1
+GPU source,SFT,10,1,60,1061,0,115,2646.716,unverified,,1
+GPU source,SFT,11,1,50,1061,0,129,3270.637,unverified,,1
+GPU source,SFT,11,1,60,1061,0,133,3070.074,unverified,,1
+GPU source,SFT,12,1,50,1062,1,472,11483.759,unverified,,1
+GPU source,SFT,12,1,60,1062,1,480,11287.893,unverified,,1
+GPU source,SFT,13,1,50,1062,1,332,8160.009,unverified,,1
+GPU source,SFT,13,1,60,1062,1,502,11823.414,unverified,,1
+GPU source,SFT,14,1,50,1062,1,182,4629.211,unverified,,1
+GPU source,SFT,14,1,60,1062,1,235,5513.691,unverified,,1
+GPU source,SFT,15,1,50,1062,1,220,5554.715,unverified,,1
+GPU source,SFT,15,1,60,1062,1,133,3118.416,unverified,,1
+GPU source,SFT,16,1,50,1062,1,279,6875.186,unverified,,1
+GPU source,SFT,16,1,60,1062,1,365,8580.939,unverified,,1
+GPU source,SFT,17,1,50,1062,1,475,11480.05,unverified,,1
+GPU source,SFT,17,1,60,1062,1,427,10027.35,unverified,,1
+GPU source,SFT,18,1,50,1062,1,430,10449.915,unverified,,1
+GPU source,SFT,18,1,60,1062,1,167,3916.861,unverified,,1
+GPU source,SFT,19,1,50,1062,1,633,15344.375,unverified,,1
+GPU source,SFT,19,1,60,1062,1,133,3125.269,unverified,,1
+GPU source,SFT,20,1,50,1062,1,791,19165.058,unverified,,1
+GPU source,SFT,20,1,60,1062,1,381,8977.581,unverified,,1
+GPU source,SFT,21,1,50,1062,1,351,8582.076,unverified,,1
+GPU source,SFT,21,1,60,1062,1,1536,37012.795,unverified,,0
+GPU source,SFT,22,1,50,1062,1,106,2816.363,unverified,,1
+GPU source,SFT,22,1,60,1062,1,1536,36975.433,unverified,,0
+GPU source,SFT,23,1,50,1062,1,129,3466.5,unverified,,1
+GPU source,SFT,23,1,60,1062,1,127,2985.718,unverified,,1
+GPU source,SFT,24,1,50,1063,1,358,8753.119,unverified,,1
+GPU source,SFT,24,1,60,1063,1,242,5654.968,unverified,,1
+GPU source,SFT,25,1,50,1063,1,286,7074.007,unverified,,1
+GPU source,SFT,25,1,60,1063,1,472,11101.088,unverified,,1
+GPU source,SFT,26,0,50,1063,1,113,2988.589,unverified,,1
+GPU source,SFT,26,0,60,1063,1,121,2840.024,unverified,,1
+GPU source,SFT-X2D,0,1,50,1061,0,366,8753.142,unverified,,1
+GPU source,SFT-X2D,0,1,60,1061,0,379,8721.02,unverified,,1
+GPU source,SFT-X2D,1,1,50,1061,0,267,6421.802,unverified,,1
+GPU source,SFT-X2D,1,1,60,1061,0,347,7981.812,unverified,,1
+GPU source,SFT-X2D,2,1,50,1061,0,1536,36667.227,unverified,,0
+GPU source,SFT-X2D,2,1,60,1061,0,1536,36399.856,unverified,,0
+GPU source,SFT-X2D,3,1,50,1061,0,188,4651.052,unverified,,1
+GPU source,SFT-X2D,3,1,60,1061,0,155,3567.598,unverified,,1
+GPU source,SFT-X2D,4,1,50,1061,0,272,6616.057,unverified,,1
+GPU source,SFT-X2D,4,1,60,1061,0,264,6085.794,unverified,,1
+GPU source,SFT-X2D,5,1,50,1061,0,303,7274.532,unverified,,1
+GPU source,SFT-X2D,5,1,60,1061,0,273,6305.942,unverified,,1
+GPU source,SFT-X2D,6,1,50,1061,0,1536,36820.993,unverified,,0
+GPU source,SFT-X2D,6,1,60,1061,0,1536,36508.509,unverified,,0
+GPU source,SFT-X2D,7,1,50,1061,0,174,4286.513,unverified,,1
+GPU source,SFT-X2D,7,1,60,1061,0,194,4471.282,unverified,,1
+GPU source,SFT-X2D,8,1,50,1061,0,755,17854.979,unverified,,1
+GPU source,SFT-X2D,8,1,60,1061,0,877,20503.284,unverified,,1
+GPU source,SFT-X2D,9,1,50,1061,0,327,7864.505,unverified,,1
+GPU source,SFT-X2D,9,1,60,1061,0,359,8320.83,unverified,,1
+GPU source,SFT-X2D,10,1,50,1061,0,145,3676.042,unverified,,1
+GPU source,SFT-X2D,10,1,60,1061,0,79,1832.299,unverified,,1
+GPU source,SFT-X2D,11,1,50,1061,0,141,3543.248,unverified,,1
+GPU source,SFT-X2D,11,1,60,1061,0,141,3249.146,unverified,,1
+GPU source,SFT-X2D,12,1,50,1062,1,213,6228.425,unverified,,1
+GPU source,SFT-X2D,12,1,60,1062,1,418,9816.982,unverified,,1
+GPU source,SFT-X2D,13,1,50,1062,1,277,6830.489,unverified,,1
+GPU source,SFT-X2D,13,1,60,1062,1,239,5590.537,unverified,,1
+GPU source,SFT-X2D,14,1,50,1062,1,1536,37293.125,unverified,,0
+GPU source,SFT-X2D,14,1,60,1062,1,191,4474.28,unverified,,1
+GPU source,SFT-X2D,15,1,50,1062,1,170,4314.208,unverified,,1
+GPU source,SFT-X2D,15,1,60,1062,1,1536,36931.052,unverified,,0
+GPU source,SFT-X2D,16,1,50,1062,1,382,9319.467,unverified,,1
+GPU source,SFT-X2D,16,1,60,1062,1,445,10483.209,unverified,,1
+GPU source,SFT-X2D,17,1,50,1062,1,359,8798.974,unverified,,1
+GPU source,SFT-X2D,17,1,60,1062,1,501,11847.131,unverified,,1
+GPU source,SFT-X2D,18,1,50,1062,1,190,4786.696,unverified,,1
+GPU source,SFT-X2D,18,1,60,1062,1,1536,36987.899,unverified,,0
+GPU source,SFT-X2D,19,1,50,1062,1,441,10755.559,unverified,,1
+GPU source,SFT-X2D,19,1,60,1062,1,161,3794.421,unverified,,1
+GPU source,SFT-X2D,20,1,50,1062,1,194,4888.905,unverified,,1
+GPU source,SFT-X2D,20,1,60,1062,1,809,19213.307,unverified,,1
+GPU source,SFT-X2D,21,1,50,1062,1,435,10577.214,unverified,,1
+GPU source,SFT-X2D,21,1,60,1062,1,448,10543.414,unverified,,1
+GPU source,SFT-X2D,22,1,50,1062,1,123,3215.012,unverified,,1
+GPU source,SFT-X2D,22,1,60,1062,1,135,3158.193,unverified,,1
+GPU source,SFT-X2D,23,1,50,1062,1,154,3995.271,unverified,,1
+GPU source,SFT-X2D,23,1,60,1062,1,89,2089.239,unverified,,1
+GPU source,SFT-X2D,24,1,50,1063,1,776,18727.772,unverified,,1
+GPU source,SFT-X2D,24,1,60,1063,1,448,10515.285,unverified,,1
+GPU source,SFT-X2D,25,1,50,1063,1,307,7524.505,unverified,,1
+GPU source,SFT-X2D,25,1,60,1063,1,329,7716.956,unverified,,1
+GPU source,SFT-X2D,26,0,50,1063,1,118,3173.367,unverified,,1
+GPU source,SFT-X2D,26,0,60,1063,1,281,6582.247,unverified,,1
+GPU source,RLVR,0,1,50,1061,0,417,9922.196,unverified,,1
+GPU source,RLVR,0,1,60,1061,0,330,7616.462,unverified,,1
+GPU source,RLVR,1,1,50,1061,0,634,14931.533,unverified,,1
+GPU source,RLVR,1,1,60,1061,0,591,13638.741,unverified,,1
+GPU source,RLVR,2,1,50,1061,0,113,2929.964,unverified,,1
+GPU source,RLVR,2,1,60,1061,0,112,2584.588,unverified,,1
+GPU source,RLVR,3,1,50,1061,0,133,3354.962,unverified,,1
+GPU source,RLVR,3,1,60,1061,0,133,3052.454,unverified,,1
+GPU source,RLVR,4,1,50,1061,0,1536,36582.495,unverified,,0
+GPU source,RLVR,4,1,60,1061,0,1194,28027.679,unverified,,1
+GPU source,RLVR,5,1,50,1061,0,321,7748.515,unverified,,1
+GPU source,RLVR,5,1,60,1061,0,229,5282.855,unverified,,1
+GPU source,RLVR,6,1,50,1061,0,169,4180.839,unverified,,1
+GPU source,RLVR,6,1,60,1061,0,296,6819.83,unverified,,1
+GPU source,RLVR,7,1,50,1061,0,133,3354.678,unverified,,1
+GPU source,RLVR,7,1,60,1061,0,133,3063.942,unverified,,1
+GPU source,RLVR,8,1,50,1061,0,304,7300.5,unverified,,1
+GPU source,RLVR,8,1,60,1061,0,418,9657.393,unverified,,1
+GPU source,RLVR,9,1,50,1061,0,407,9732.137,unverified,,1
+GPU source,RLVR,9,1,60,1061,0,533,12399.15,unverified,,1
+GPU source,RLVR,10,1,50,1061,0,115,2971.354,unverified,,1
+GPU source,RLVR,10,1,60,1061,0,115,2657.812,unverified,,1
+GPU source,RLVR,11,1,50,1061,0,133,3333.12,unverified,,1
+GPU source,RLVR,11,1,60,1061,0,127,2927.705,unverified,,1
+GPU source,RLVR,12,1,50,1062,1,591,14263.809,unverified,,1
+GPU source,RLVR,12,1,60,1062,1,1536,36932.297,unverified,,0
+GPU source,RLVR,13,1,50,1062,1,241,6018.228,unverified,,1
+GPU source,RLVR,13,1,60,1062,1,325,7621.608,unverified,,1
+GPU source,RLVR,14,1,50,1062,1,134,3491.216,unverified,,1
+GPU source,RLVR,14,1,60,1062,1,235,5527.17,unverified,,1
+GPU source,RLVR,15,1,50,1062,1,133,3551.257,unverified,,1
+GPU source,RLVR,15,1,60,1062,1,133,3168.852,unverified,,1
+GPU source,RLVR,16,1,50,1062,1,208,5203.626,unverified,,1
+GPU source,RLVR,16,1,60,1062,1,631,14902.839,unverified,,1
+GPU source,RLVR,17,1,50,1062,1,428,10432.052,unverified,,1
+GPU source,RLVR,17,1,60,1062,1,352,8282.461,unverified,,1
+GPU source,RLVR,18,1,50,1062,1,201,5108.199,unverified,,1
+GPU source,RLVR,18,1,60,1062,1,199,4676.88,unverified,,1
+GPU source,RLVR,19,1,50,1062,1,419,10325.024,unverified,,1
+GPU source,RLVR,19,1,60,1062,1,112,2689.028,unverified,,1
+GPU source,RLVR,20,1,50,1062,1,674,16321.924,unverified,,1
+GPU source,RLVR,20,1,60,1062,1,288,6772.039,unverified,,1
+GPU source,RLVR,21,1,50,1062,1,400,9752.55,unverified,,1
+GPU source,RLVR,21,1,60,1062,1,489,11528.167,unverified,,1
+GPU source,RLVR,22,1,50,1062,1,126,3297.302,unverified,,1
+GPU source,RLVR,22,1,60,1062,1,113,2650.159,unverified,,1
+GPU source,RLVR,23,1,50,1062,1,129,3382.73,unverified,,1
+GPU source,RLVR,23,1,60,1062,1,145,3399.379,unverified,,1
+GPU source,RLVR,24,1,50,1063,1,581,14040.916,unverified,,1
+GPU source,RLVR,24,1,60,1063,1,796,18889.71,unverified,,1
+GPU source,RLVR,25,1,50,1063,1,287,7072.807,unverified,,1
+GPU source,RLVR,25,1,60,1063,1,545,12859.173,unverified,,1
+GPU source,RLVR,26,0,50,1063,1,113,3002.865,unverified,,1
+GPU source,RLVR,26,0,60,1063,1,121,2877.182,unverified,,1
+GPU source,RLVR-X2D,0,1,50,1061,0,333,7963.499,unverified,,1
+GPU source,RLVR-X2D,0,1,60,1061,0,263,6049.721,unverified,,1
+GPU source,RLVR-X2D,1,1,50,1061,0,388,9214.733,unverified,,1
+GPU source,RLVR-X2D,1,1,60,1061,0,270,6195.77,unverified,,1
+GPU source,RLVR-X2D,2,1,50,1061,0,481,11444.869,unverified,,1
+GPU source,RLVR-X2D,2,1,60,1061,0,1536,36434.282,unverified,,0
+GPU source,RLVR-X2D,3,1,50,1061,0,188,4615.936,unverified,,1
+GPU source,RLVR-X2D,3,1,60,1061,0,164,3775.38,unverified,,1
+GPU source,RLVR-X2D,4,1,50,1061,0,327,7822.936,unverified,,1
+GPU source,RLVR-X2D,4,1,60,1061,0,268,6180.083,unverified,,1
+GPU source,RLVR-X2D,5,1,50,1061,0,281,6810.168,unverified,,1
+GPU source,RLVR-X2D,5,1,60,1061,0,244,5623.404,unverified,,1
+GPU source,RLVR-X2D,6,1,50,1061,0,200,4911.081,unverified,,1
+GPU source,RLVR-X2D,6,1,60,1061,0,1536,36416.809,unverified,,0
+GPU source,RLVR-X2D,7,1,50,1061,0,162,4005.628,unverified,,1
+GPU source,RLVR-X2D,7,1,60,1061,0,90,2067.446,unverified,,1
+GPU source,RLVR-X2D,8,1,50,1061,0,528,12530.569,unverified,,1
+GPU source,RLVR-X2D,8,1,60,1061,0,408,9442.42,unverified,,1
+GPU source,RLVR-X2D,9,1,50,1061,0,345,8255.47,unverified,,1
+GPU source,RLVR-X2D,9,1,60,1061,0,333,7696.219,unverified,,1
+GPU source,RLVR-X2D,10,1,50,1061,0,79,2122.319,unverified,,1
+GPU source,RLVR-X2D,10,1,60,1061,0,154,3547.369,unverified,,1
+GPU source,RLVR-X2D,11,1,50,1061,0,141,3559.492,unverified,,1
+GPU source,RLVR-X2D,11,1,60,1061,0,195,4491.854,unverified,,1
+GPU source,RLVR-X2D,12,1,50,1062,1,194,4868.252,unverified,,1
+GPU source,RLVR-X2D,12,1,60,1062,1,185,4331.647,unverified,,1
+GPU source,RLVR-X2D,13,1,50,1062,1,511,12415.358,unverified,,1
+GPU source,RLVR-X2D,13,1,60,1062,1,415,9740.549,unverified,,1
+GPU source,RLVR-X2D,14,1,50,1062,1,179,4569.684,unverified,,1
+GPU source,RLVR-X2D,14,1,60,1062,1,1536,36990.005,unverified,,0
+GPU source,RLVR-X2D,15,1,50,1062,1,170,4324.563,unverified,,1
+GPU source,RLVR-X2D,15,1,60,1062,1,134,3146.229,unverified,,1
+GPU source,RLVR-X2D,16,1,50,1062,1,295,7253.555,unverified,,1
+GPU source,RLVR-X2D,16,1,60,1062,1,396,9309.659,unverified,,1
+GPU source,RLVR-X2D,17,1,50,1062,1,1536,37421.356,unverified,,0
+GPU source,RLVR-X2D,17,1,60,1062,1,321,7561.652,unverified,,1
+GPU source,RLVR-X2D,18,1,50,1062,1,1536,37360.142,unverified,,0
+GPU source,RLVR-X2D,18,1,60,1062,1,1536,37039.131,unverified,,0
+GPU source,RLVR-X2D,19,1,50,1062,1,614,14824.088,unverified,,1
+GPU source,RLVR-X2D,19,1,60,1062,1,298,6999.353,unverified,,1
+GPU source,RLVR-X2D,20,1,50,1062,1,294,7317.425,unverified,,1
+GPU source,RLVR-X2D,20,1,60,1062,1,194,4554.767,unverified,,1
+GPU source,RLVR-X2D,21,1,50,1062,1,569,13751.293,unverified,,1
+GPU source,RLVR-X2D,21,1,60,1062,1,440,10349.491,unverified,,1
+GPU source,RLVR-X2D,22,1,50,1062,1,123,3278.794,unverified,,1
+GPU source,RLVR-X2D,22,1,60,1062,1,1536,36892.9,unverified,,0
+GPU source,RLVR-X2D,23,1,50,1062,1,154,3981.571,unverified,,1
+GPU source,RLVR-X2D,23,1,60,1062,1,89,2088.976,unverified,,1
+GPU source,RLVR-X2D,24,1,50,1063,1,590,14431.462,unverified,,1
+GPU source,RLVR-X2D,24,1,60,1063,1,130,3097.38,unverified,,1
+GPU source,RLVR-X2D,25,1,50,1063,1,478,11599.363,unverified,,1
+GPU source,RLVR-X2D,25,1,60,1063,1,305,7162.168,unverified,,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,0,1,50,1061,0,99,101750.908,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,0,1,60,1061,0,99,104119.133,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,1,1,50,1061,0,98,100226.018,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,1,1,60,1061,0,98,103580.143,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,2,1,50,1061,0,99,100930.757,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,2,1,60,1061,0,99,105341.321,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,3,1,50,1061,0,98,99980.119,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,3,1,60,1061,0,98,104716.769,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,4,1,50,1061,0,99,100926.92,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,4,1,60,1061,0,99,105211.566,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,5,1,50,1061,0,98,99570.311,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,5,1,60,1061,0,98,104649.984,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,6,1,50,1062,1,77,80649.956,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,6,1,60,1062,1,77,82375.715,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,7,1,50,1062,1,103,105804.593,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,7,1,60,1062,1,103,109966.872,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,8,1,50,1062,1,77,80181.252,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,8,1,60,1062,1,77,82634.74,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,9,1,50,1062,1,103,105885.112,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,9,1,60,1062,1,103,109376.792,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,10,1,50,1062,1,77,79926.314,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,10,1,60,1062,1,77,83027.476,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,11,1,50,1062,1,103,105621.618,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,11,1,60,1062,1,103,109429.144,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,12,1,50,1063,1,99,101980.674,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,12,1,60,1063,1,99,105532.109,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,13,1,50,1063,1,103,105587.134,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,13,1,60,1063,1,103,109051.443,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,14,1,50,1063,1,109,111815.709,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,14,1,60,1063,1,109,115459.62,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,15,1,50,1063,1,103,105775.166,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,15,1,60,1063,1,103,110258.296,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,16,1,50,1063,1,100,102656.061,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,16,1,60,1063,1,100,106576.162,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,17,0,50,1063,1,103,105731.354,invalid JSON or schema,0,1
+CPU edit,Qwen2.5-Coder-7B-Instruct,17,0,60,1063,1,103,109498.921,invalid JSON or schema,0,1
+CPU edit,SFT,0,1,50,1061,0,92,94564.635,"open cavity, wall or floor",0,1
+CPU edit,SFT,0,1,60,1061,0,92,97940.421,"open cavity, wall or floor",0,1
+CPU edit,SFT,1,1,50,1061,0,105,107455.405,"open cavity, wall or floor",0,1
+CPU edit,SFT,1,1,60,1061,0,99,105272.826,"open cavity, wall or floor",0,1
+CPU edit,SFT,2,1,50,1061,0,92,94159.807,"open cavity, wall or floor",0,1
+CPU edit,SFT,2,1,60,1061,0,92,97776.026,"open cavity, wall or floor",0,1
+CPU edit,SFT,3,1,50,1061,0,102,104409.001,"open cavity, wall or floor",0,1
+CPU edit,SFT,3,1,60,1061,0,96,102985.752,"open cavity, wall or floor",0,1
+CPU edit,SFT,4,1,50,1061,0,107,108954.211,"open cavity, wall or floor",0,1
+CPU edit,SFT,4,1,60,1061,0,105,111662.023,"open cavity, wall or floor",0,1
+CPU edit,SFT,5,1,50,1061,0,94,96408.586,"open cavity, wall or floor",0,1
+CPU edit,SFT,5,1,60,1061,0,94,100665.497,"open cavity, wall or floor",0,1
+CPU edit,SFT,6,1,50,1062,1,86,89807.268,schema,0,1
+CPU edit,SFT,6,1,60,1062,1,86,92064.022,schema,0,1
+CPU edit,SFT,7,1,50,1062,1,163,165339.78,"open cavity, wall or floor",0,1
+CPU edit,SFT,7,1,60,1062,1,163,170236.81,"open cavity, wall or floor",0,1
+CPU edit,SFT,8,1,50,1062,1,95,98031.998,"open cavity, wall or floor",0,1
+CPU edit,SFT,8,1,60,1062,1,95,101335.64,"open cavity, wall or floor",0,1
+CPU edit,SFT,9,1,50,1062,1,163,165003.187,"open cavity, wall or floor",0,1
+CPU edit,SFT,9,1,60,1062,1,163,172389.846,"open cavity, wall or floor",0,1
+CPU edit,SFT,10,1,50,1062,1,80,83417.557,schema,0,1
+CPU edit,SFT,10,1,60,1062,1,80,86236.136,schema,0,1
+CPU edit,SFT,11,1,50,1062,1,163,165002.819,"open cavity, wall or floor",0,1
+CPU edit,SFT,11,1,60,1062,1,163,172768.096,"open cavity, wall or floor",0,1
+CPU edit,SFT,12,1,50,1063,1,95,97929.119,"open cavity, wall or floor",0,1
+CPU edit,SFT,12,1,60,1063,1,95,100723.466,"open cavity, wall or floor",0,1
+CPU edit,SFT,13,1,50,1063,1,137,139712.516,"open cavity, wall or floor",0,1
+CPU edit,SFT,13,1,60,1063,1,137,144141.528,"open cavity, wall or floor",0,1
+CPU edit,SFT,14,1,50,1063,1,95,98373.31,"open cavity, wall or floor",0,1
+CPU edit,SFT,14,1,60,1063,1,95,101433.061,"open cavity, wall or floor",0,1
+CPU edit,SFT,15,1,50,1063,1,135,137000.79,"open cavity, wall or floor",0,1
+CPU edit,SFT,15,1,60,1063,1,135,141909.388,"open cavity, wall or floor",0,1
+CPU edit,SFT,16,1,50,1063,1,78,81373.495,schema,0,1
+CPU edit,SFT,16,1,60,1063,1,78,83747.351,schema,0,1
+CPU edit,SFT,17,0,50,1063,1,139,141806.142,"open cavity, wall or floor",0,1
+CPU edit,SFT,17,0,60,1063,1,137,144663.862,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,0,1,50,1061,0,91,93581.395,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,0,1,60,1061,0,91,96717.09,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,1,1,50,1061,0,93,96365.585,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,1,1,60,1061,0,93,98498.988,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,2,1,50,1061,0,135,136104.222,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,2,1,60,1061,0,135,140906.807,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,3,1,50,1061,0,93,95361.054,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,3,1,60,1061,0,93,99387.438,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,4,1,50,1061,0,91,93268.175,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,4,1,60,1061,0,91,97013.745,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,5,1,50,1061,0,92,94188.468,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,5,1,60,1061,0,92,97994.125,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,6,1,50,1062,1,69,72274.787,schema,0,1
+CPU edit,SFT-X2D,6,1,60,1062,1,69,74262.92,schema,0,1
+CPU edit,SFT-X2D,7,1,50,1062,1,135,138406.676,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,7,1,60,1062,1,135,146553.012,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,8,1,50,1062,1,134,136551.732,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,8,1,60,1062,1,134,140625.023,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,9,1,50,1062,1,135,137217.812,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,9,1,60,1062,1,135,142005.371,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,10,1,50,1062,1,69,72401.801,schema,0,1
+CPU edit,SFT-X2D,10,1,60,1062,1,69,74369.551,schema,0,1
+CPU edit,SFT-X2D,11,1,50,1062,1,135,136998.207,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,11,1,60,1062,1,135,141784.7,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,12,1,50,1063,1,69,72451.47,schema,0,1
+CPU edit,SFT-X2D,12,1,60,1063,1,69,74824.577,schema,0,1
+CPU edit,SFT-X2D,13,1,50,1063,1,135,137837.548,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,13,1,60,1063,1,135,143400.131,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,14,1,50,1063,1,103,106058.058,invalid JSON or schema,0,1
+CPU edit,SFT-X2D,14,1,60,1063,1,103,109509.424,invalid JSON or schema,0,1
+CPU edit,SFT-X2D,15,1,50,1063,1,135,137967.715,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,15,1,60,1063,1,135,142937.101,"open cavity, wall or floor",0,1
+CPU edit,SFT-X2D,16,1,50,1063,1,69,72151.721,schema,0,1
+CPU edit,SFT-X2D,16,1,60,1063,1,69,74349.097,schema,0,1
+CPU edit,RLVR,0,1,50,1061,0,92,94766.744,"open cavity, wall or floor",0,1
+CPU edit,RLVR,0,1,60,1061,0,92,97398.626,"open cavity, wall or floor",0,1
+CPU edit,RLVR,1,1,50,1061,0,105,107906.568,"open cavity, wall or floor",0,1
+CPU edit,RLVR,1,1,60,1061,0,99,105306.12,"open cavity, wall or floor",0,1
+CPU edit,RLVR,2,1,50,1061,0,95,96775.106,"open cavity, wall or floor",0,1
+CPU edit,RLVR,2,1,60,1061,0,95,100361.47,"open cavity, wall or floor",0,1
+CPU edit,RLVR,3,1,50,1061,0,102,103912.796,"open cavity, wall or floor",0,1
+CPU edit,RLVR,3,1,60,1061,0,96,102844.214,"open cavity, wall or floor",0,1
+CPU edit,RLVR,4,1,50,1061,0,107,109313.881,"open cavity, wall or floor",0,1
+CPU edit,RLVR,4,1,60,1061,0,105,111359.236,"open cavity, wall or floor",0,1
+CPU edit,RLVR,5,1,50,1061,0,94,96424.688,"open cavity, wall or floor",0,1
+CPU edit,RLVR,5,1,60,1061,0,94,100561.333,"open cavity, wall or floor",0,1
+CPU edit,RLVR,6,1,50,1062,1,86,89253.884,schema,0,1
+CPU edit,RLVR,6,1,60,1062,1,86,92102.447,schema,0,1
+CPU edit,RLVR,7,1,50,1062,1,163,165223.988,"open cavity, wall or floor",0,1
+CPU edit,RLVR,7,1,60,1062,1,163,171296.017,"open cavity, wall or floor",0,1
+CPU edit,RLVR,8,1,50,1062,1,95,97905.974,"open cavity, wall or floor",0,1
+CPU edit,RLVR,8,1,60,1062,1,95,101408.981,"open cavity, wall or floor",0,1
+CPU edit,RLVR,9,1,50,1062,1,163,165538.401,"open cavity, wall or floor",0,1
+CPU edit,RLVR,9,1,60,1062,1,163,173350.606,"open cavity, wall or floor",0,1
+CPU edit,RLVR,10,1,50,1062,1,80,83428.047,schema,0,1
+CPU edit,RLVR,10,1,60,1062,1,80,86061.268,schema,0,1
+CPU edit,RLVR,11,1,50,1062,1,137,139804.264,"open cavity, wall or floor",0,1
+CPU edit,RLVR,11,1,60,1062,1,137,143850.253,"open cavity, wall or floor",0,1
+CPU edit,RLVR,12,1,50,1063,1,95,98251.895,"open cavity, wall or floor",0,1
+CPU edit,RLVR,12,1,60,1063,1,95,100941.17,"open cavity, wall or floor",0,1
+CPU edit,RLVR,13,1,50,1063,1,137,139517.204,"open cavity, wall or floor",0,1
+CPU edit,RLVR,13,1,60,1063,1,137,144347.341,"open cavity, wall or floor",0,1
+CPU edit,RLVR,14,1,50,1063,1,91,94269.64,"open cavity, wall or floor",0,1
+CPU edit,RLVR,14,1,60,1063,1,91,97222.614,"open cavity, wall or floor",0,1
+CPU edit,RLVR,15,1,50,1063,1,135,137239.541,"open cavity, wall or floor",0,1
+CPU edit,RLVR,15,1,60,1063,1,135,142027.319,"open cavity, wall or floor",0,1
+CPU edit,RLVR,16,1,50,1063,1,78,81078.549,schema,0,1
+CPU edit,RLVR,16,1,60,1063,1,78,83604.936,schema,0,1
+CPU edit,RLVR-X2D,0,1,50,1061,0,91,93852.765,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,0,1,60,1061,0,91,96581.563,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,1,1,50,1061,0,93,95742.216,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,1,1,60,1061,0,93,98296.603,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,2,1,50,1061,0,135,136058.91,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,2,1,60,1061,0,135,140833.341,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,3,1,50,1061,0,93,95530.485,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,3,1,60,1061,0,93,99108.471,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,4,1,50,1061,0,91,93194.813,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,4,1,60,1061,0,91,96996.678,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,5,1,50,1061,0,92,94383.58,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,5,1,60,1061,0,92,98386.013,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,6,1,50,1062,1,69,72264.738,schema,0,1
+CPU edit,RLVR-X2D,6,1,60,1062,1,69,74361.408,schema,0,1
+CPU edit,RLVR-X2D,7,1,50,1062,1,135,137784.092,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,7,1,60,1062,1,135,143093.748,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,8,1,50,1062,1,134,136141.114,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,8,1,60,1062,1,134,140554.477,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,9,1,50,1062,1,135,137247.309,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,9,1,60,1062,1,135,142024.077,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,10,1,50,1062,1,69,72264.81,schema,0,1
+CPU edit,RLVR-X2D,10,1,60,1062,1,69,74790.995,schema,0,1
+CPU edit,RLVR-X2D,11,1,50,1062,1,135,137896.297,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,11,1,60,1062,1,135,142395.843,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,12,1,50,1063,1,69,72587.079,schema,0,1
+CPU edit,RLVR-X2D,12,1,60,1063,1,69,74728.25,schema,0,1
+CPU edit,RLVR-X2D,13,1,50,1063,1,135,137356.987,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,13,1,60,1063,1,135,142001.296,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,14,1,50,1063,1,103,106436.35,invalid JSON or schema,0,1
+CPU edit,RLVR-X2D,14,1,60,1063,1,103,109828.17,invalid JSON or schema,0,1
+CPU edit,RLVR-X2D,15,1,50,1063,1,135,137291.686,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,15,1,60,1063,1,135,142200.131,"open cavity, wall or floor",0,1
+CPU edit,RLVR-X2D,16,1,50,1063,1,69,72497.926,schema,0,1
+CPU edit,RLVR-X2D,16,1,60,1063,1,69,75065.234,schema,0,1
