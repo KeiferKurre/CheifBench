@@ -11,7 +11,7 @@ const modes = {
     "Head-to-head",
     "Head <em>to head</em>",
     "build",
-    "Hardware lab",
+    "LTT",
     "Two setups. Only the assignments they actually shared.",
   ],
   relay: [
@@ -38,7 +38,7 @@ const modes = {
   reports: [
     "Report cards",
     "Model <em>reports</em>",
-    "review",
+    "evidence",
     "Professor",
     "Find a role for a model and the cases to double-check.",
   ],
@@ -52,7 +52,7 @@ const modes = {
   misses: [
     "Hall of Shame",
     "Hall of <em>Shame</em>",
-    "evidence",
+    "review",
     "Detective",
     "A closer look at the misses, with the evidence attached.",
   ],
@@ -186,7 +186,7 @@ function battle(node, division = "local", left, right) {
       (location.hash = `arena/battle/${cloud ? "cloud" : "local"}/${$("#player").value}/${$("#rival").value}`);
   const note = cloud
     ? "Clean routes only. Counts per packet, not individual check identities. Times are per packet."
-    : `Matched by phase, task, kind and seed. Output caps: ${a.raw.Cap} vs ${b.raw.Cap}. Setup and runtime can differ.`;
+    : `Matched by phase, task, kind and seed. Output caps: ${a.raw.Cap || "unreported"} vs ${b.raw.Cap || "unreported"}. Setup and runtime can differ.`;
   scoreline(
     data,
     [a.name, b.name],
@@ -391,7 +391,7 @@ function gpu(node) {
         '<h2>Radeon 8060S · shared memory</h2><p>Solo Q8 and the Q8/Q4 team each passed 35/38. These are different harnesses from the 3090 league.</p><a href="#arena/team">Compare the runs →</a>';
     if (model === "3090" && vram >= 24 && ram >= 64) {
       const list = localList();
-      body = `<h2>${list.length} tested configurations</h2><p>One 24 GiB card · 38-task coding screen. Open a setup for its report.</p><div class="tablebox grid"><table><thead><tr><th>Setup</th><th>Screen</th><th>Cap</th><th>Min free</th></tr></thead><tbody>${list.map((r) => `<tr><td><a href="#arena/reports/${esc(r.id)}">${esc(r.name)}</a></td><td>${r.raw.Accepted}</td><td>${r.raw.Cap}</td><td>${(Math.min(...D.phases.filter((p) => p.setup === r.id).map((p) => +p.min_free)) / 1024).toFixed(2)} GiB</td></tr>`).join("")}</tbody></table></div>`;
+      body = `<h2>${list.length} tested configurations</h2><p>One 24 GiB card · 38-task coding screen. Open a setup for its report.</p><div class="tablebox grid"><table><thead><tr><th>Setup</th><th>Screen</th><th>Cap</th><th>Min free</th></tr></thead><tbody>${list.map((r) => `<tr><td><a href="#arena/reports/${esc(r.id)}">${esc(r.name)}</a></td><td>${r.raw.Accepted}</td><td>${r.raw.Cap || "Unreported"}</td><td>${(Math.min(...D.phases.filter((p) => p.setup === r.id).map((p) => +p.min_free)) / 1024).toFixed(2)} GiB</td></tr>`).join("")}</tbody></table></div>`;
     }
     $("#rigs").innerHTML = body;
   }
@@ -453,14 +453,14 @@ function reports(node, id) {
   metrics.sort((a, b) => b[1] / b[2] - a[1] / a[2] || b[2] - a[2]);
   const misses = jobs.filter((j) => !+j.accepted);
   const [role, good, count] = metrics[0];
-  node.innerHTML = `<div class="pick">${choose("report", "Model or setup", list, r.id)}</div><h2>${esc(r.name)}</h2><div class="duel">${card("Best observed role", `<h3>${esc(role)} · ${good}/${count}</h3><p>Highest acceptance rate, breaking ties by coverage. ${r.local ? "Use the matching preset." : "Ties are common in these short packets."}</p>`)}${card("What to double-check", misses.length ? `<h3>${misses.length} unaccepted</h3><p>${esc([...new Set(misses.map((j) => j.task))].slice(0, 5).join(" · "))}</p>` : "<h3>No recorded miss here</h3><p>Limited coverage. Try a fresh workload before relying on this result.</p>")}</div><p>${r.local ? "One RTX 3090 · 24 GiB, 64 GB system RAM · " + esc(r.quant) + " · " + r.raw.Cap + " output tokens. Tested, not minimum." : "Hosted · provider hardware, quantization and drivers undisclosed."}</p>${grid(["Role", "Passed", "Possible"], metrics)}<p><a href="#board/${r.id}">Full run record →</a>　<a href="#arena/battle/${r.local ? "local" : "cloud"}/${r.id}">Compare →</a></p><details><summary>Analyst notes · browse the field guide</summary>${grid(D.library["field-guide"][0], D.library["field-guide"].slice(1))}</details>`;
+  node.innerHTML = `<div class="pick">${choose("report", "Model or setup", list, r.id)}</div><h2>${esc(r.name)}</h2><div class="duel">${good === 0 ? card("Role assessment", "<h3>No passing role observed</h3><p>No assignments passed. Check this configuration before using it.</p>") : card("Best observed role", `<h3>${esc(role)} · ${good}/${count}</h3><p>Highest acceptance rate, breaking ties by coverage. ${r.local ? "Use the matching preset." : "Ties are common in these short packets."}</p>`)}${card("What to double-check", misses.length ? `<h3>${misses.length} unaccepted</h3><p>${esc([...new Set(misses.map((j) => j.task))].slice(0, 5).join(" · "))}</p>` : "<h3>No recorded miss here</h3><p>Limited coverage. Try a fresh workload before relying on this result.</p>")}</div><p>${r.local ? "One RTX 3090 · 24 GiB, 64 GB system RAM · " + esc(r.quant) + " · " + (r.raw.Cap ? r.raw.Cap + " output tokens" : "Output cap unreported") + ". Tested, not minimum." : "Hosted · provider hardware, quantization and drivers undisclosed."}</p>${grid(["Role", "Passed", "Possible"], metrics)}<p><a href="#board/${r.id}">Full run record →</a>　<a href="#arena/battle/${r.local ? "local" : "cloud"}/${r.id}">Compare →</a></p><details><summary>Analyst notes · browse the field guide</summary>${grid(D.library["field-guide"][0], D.library["field-guide"].slice(1))}</details>`;
   $("#report").onchange = (e) =>
     (location.hash = "arena/reports/" + e.target.value);
 }
 function timeline(node) {
   const list = localList();
-  node.innerHTML = `<h2>Configuration history</h2><p>Track dated phases, then check what changed across the same tasks. Choose any baseline and comparison. Dates are Central time; a phase is not a model release.</p><div class="pick">${choose("older", "Baseline", list, "inkmrf")}${choose("newer", "Comparison", list, "inkmrfo")}</div><div id="changes"></div><h2>Cloud releases · December 2026</h2><p>Only clean routes. Time is summed across five packets, not model-only latency.</p>${grid(
-    ["Date", "Route", "Core", "Defects", "Seconds"],
+  node.innerHTML = `<h2>Configuration history</h2><p>Track dated phases, then check what changed across the same tasks. Choose any baseline and comparison. Dates are Central time; a phase is not a model release.</p><div class="pick">${choose("older", "Baseline", list, "inkmrf")}${choose("newer", "Comparison", list, "inkmrfo")}</div><div id="changes"></div><h2>Cloud packet runs · December 2026</h2><p>Only clean routes. Time is summed across five packets, not model-only latency.</p>${grid(
+    ["Run date", "Route", "Core", "Defects", "Seconds"],
     cloudList()
       .sort((a, b) => a.raw.Date.localeCompare(b.raw.Date))
       .map((r) => [

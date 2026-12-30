@@ -2,7 +2,7 @@ Setup,Accepted,Build,Review,Audit,Handoff,Min,GPU Wh,Rate,Cap,Cap hits
 "Inkling low, mrfakename UD-Q4_K_XL",38/38,10/10,20/20,8/8,,13.3,83.8,171.1,4096,0
 Inkling low,38/38,10/10,20/20,8/8,,13.6,85.2,167.7,4096,0
 "Inkling low, mrfakename UD-Q4_K_XL, 16K cap (control)",38/38,10/10,20/20,8/8,,13.6,85.8,168.2,16384,0
-Glimmer Heretic NVFP4 (Basalt),38/38,10/10,20/20,8/8,,39.9,232.0,57.1,,0
+Glimmer Heretic NVFP4 (Basalt),38/38,10/10,20/20,8/8,,39.9,232.0,57.1,4096,0
 Qwen4 Q5 Basalt d8,37/38,10/10,19/20,8/8,,11.4,74.4,194.7,4096,0
 Inkling minimal,37/38,9/10,20/20,8/8,,11.7,74.6,189.0,4096,0
 "Inkling low, mrfakename IQ4_NL",37/38,9/10,20/20,8/8,,12.4,80.6,179.0,4096,0

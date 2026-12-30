@@ -155,7 +155,7 @@ function mast() {
         "Field guide",
         "Test <em>methods</em>",
         "Scoring rules, experiment design and the limits of each comparison.",
-        "review",
+        "overall",
         [],
       ],
     }[page] || null;
@@ -252,9 +252,9 @@ function collection(track = S.track, cat = S.cat) {
     const title = r.card_label,
       subtitle = local
         ? cat === "screen"
-          ? name.slice(title.length).replace(/^, /, "") || `Cap ${raw.Cap}`
+          ? name.slice(title.length).replace(/^, /, "") || `Cap ${raw.Cap || "unreported"}`
           : name === title
-            ? `Cap ${raw.Cap}`
+            ? `Cap ${raw.Cap || "unreported"}`
             : name
                 .replace(/^Inkling low, /, "")
                 .replace("mrfakename ", "")
@@ -699,7 +699,7 @@ function profile(id) {
       ["Extended", full ? set.Accepted : "Not completed"],
       ["Hardware", "1 × RTX 3090"],
       ["Quantization", r.quant],
-      ["Output cap", set.Cap + " tokens"],
+      ["Output cap", set.Cap ? set.Cap + " tokens" : "Unreported"],
       ["Active time", set.Min + " min"],
       ["GPU energy", set["GPU Wh"] + " Wh"],
       ["Throughput", set.Rate + " passes/h"],

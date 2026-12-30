@@ -128,6 +128,25 @@ const assert = require("node:assert/strict"),
     assert.match(await text(), /Undefined/);
     await go("reports");
     assert.match(await text(), /plugins/);
+    await p.selectOption("#report", "heretic");
+    await p.waitForFunction(
+      () =>
+        location.hash === "#arena/reports/heretic" &&
+        document
+          .querySelector("#ar-reports h2")
+          .textContent.includes("Heretic"),
+    );
+    assert.match(await text(), /4096 output tokens/);
+    await p.selectOption("#report", "cascade3o");
+    await p.waitForFunction(
+      () =>
+        location.hash === "#arena/reports/cascade3o" &&
+        document
+          .querySelector("#ar-reports h2")
+          .textContent.includes("NVIDIA sampling"),
+    );
+    assert.match(await text(), /No passing role observed/);
+    assert.doesNotMatch(await text(), /Use the matching preset/);
     await p.selectOption("#report", "c0");
     await p.waitForFunction(
       () =>
@@ -137,6 +156,9 @@ const assert = require("node:assert/strict"),
           .innerText.includes("provider hardware"),
     );
     await go("history");
+    assert.match(await text(), /Cloud packet runs/);
+    assert.match(await text(), /Run date/i);
+    assert.match(await text(), /version-history|Compare your own driver/);
     assert.match(await text(), /driver/i);
     await p.selectOption("#newer", "q5b");
     assert.match(await text(), /2 gained · 2 lost/);
@@ -145,6 +167,10 @@ const assert = require("node:assert/strict"),
     await p.selectOption("#caseFilter", "q5b");
     assert.equal(await p.locator("#rejects tbody tr").count(), 2);
     await go("submit");
+    assert.match(
+      await text(),
+      /Solve the supplied packet\. Do not use tools\./,
+    );
     assert.match(await text(), /verify/);
     for (const width of [320, 390, 768, 1024, 1360]) {
       await p.setViewportSize({ width, height: 850 });
