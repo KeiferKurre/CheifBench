@@ -1,0 +1,23 @@
+{
+  "suite": "relay-12-v1",
+  "prompt_sha256": "88fc8b06adb4c9800a43ce0094671191b5a49ad9b54945a31a3851df3c40ed38",
+  "track": "local",
+  "model": "qwen4-35b-a3b",
+  "hardware": "Ryzen AI Max+ 395 / Radeon 8060S / 128 GB unified",
+  "duration_s": 28.246,
+  "answers": {
+    "A": "BYGR",
+    "B": "65",
+    "C": "MLJ",
+    "D": "9",
+    "E": "21",
+    "F": "dabc",
+    "G": "4",
+    "H": "118",
+    "I": "QSRP",
+    "J": "7",
+    "K": "00:44",
+    "L": "28"
+  },
+  "score": 11
+}

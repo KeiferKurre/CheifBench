@@ -1,0 +1,21 @@
+name: Benchmark request
+description: Propose a measurable experiment or a hardware match.
+title: "[Benchmark request] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Remove personal data, credentials, private prompts and hardware identifiers."
+  - type: textarea
+    id: question
+    attributes:
+      label: What should we compare?
+      description: Describe the question, models, hardware, workload and relevant constraints.
+    validations:
+      required: true
+  - type: textarea
+    id: metric
+    attributes:
+      label: What should count as success?
+      description: Specify metrics, proposed controls and what would change your decision.
+    validations:
+      required: true
